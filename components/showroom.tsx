@@ -16,14 +16,14 @@ export function Showroom({ cars }: { cars: ShowroomCar[] }) {
 
   useEffect(() => {
     if (!playing || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-    const t = setInterval(() => { if (!document.hidden) setShow((s) => ({ now: (s.now + 1) % cars.length, before: s.now })); }, 4800);
+    const t = setInterval(() => { if (!document.hidden && scrollY < innerHeight / 2) setShow((s) => ({ now: (s.now + 1) % cars.length, before: s.now })); }, 4800);
     return () => clearInterval(t);
   }, [playing, cars.length]);
 
   const { car, brand, model, offers } = cars[now];
   const leaving = before === null ? null : cars[before].car;
   // Fits the name to the screen: one line on desktop, one word per line on phones.
-  const fit = (chars: number) => `min(${(116 / Math.max(chars, 4)).toFixed(1)}vw, 25vw, 40svh)`;
+  const fit = (chars: number) => `min(${(116 / Math.max(chars, 4)).toFixed(1)}vw, 25vw, 27svh)`;
   const size = { "--one": fit(model.length), "--word": fit(Math.max(...model.split(" ").map((w) => w.length))) } as React.CSSProperties;
 
   return (
@@ -35,11 +35,11 @@ export function Showroom({ cars }: { cars: ShowroomCar[] }) {
             <span key={car.key} className="giant name-up inline-block text-(length:--word) max-md:whitespace-normal md:text-(length:--one)" style={size}>{model}</span>
           </span>
         </h1>
-        <div className="relative -mt-[7vw] w-[94vw] max-w-[min(58rem,92svh)] md:-mt-[5vw] md:w-[60vw]">
+        <div className="relative -mt-[7vw] aspect-[15/8] w-[94vw] max-w-[min(58rem,88svh)] md:-mt-[5vw] md:w-[60vw]">
           <div className="absolute inset-x-[6%] -bottom-1 h-[9%] rounded-[50%] bg-foreground/45 blur-xl" aria-hidden="true" />
-          {leaving && <CarImage key={`out-${leaving.key}-${now}`} car={leaving} className={`absolute bottom-0 left-0 w-full ${leaving.faces === "right" ? "drive-out-right" : "drive-out-left"}`} />}
+          {leaving && <CarImage key={`out-${leaving.key}-${now}`} car={leaving} className={`absolute inset-0 size-full object-contain object-bottom ${leaving.faces === "right" ? "drive-out-right" : "drive-out-left"}`} />}
           <CarImage key={car.key} car={car} alt={`${brand} ${model}`} priority={before === null}
-            className={`relative mx-auto max-h-[46svh] w-full object-contain object-bottom ${before === null ? "" : car.faces === "right" ? "drive-in-right" : "drive-in-left"}`} />
+            className={`absolute inset-0 size-full object-contain object-bottom ${before === null ? "" : car.faces === "right" ? "drive-in-right" : "drive-in-left"}`} />
         </div>
       </div>
 

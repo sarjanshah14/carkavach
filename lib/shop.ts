@@ -1,3 +1,4 @@
+import carData from "@/data/cars.json";
 import data from "@/data/products.json";
 
 export type Variant = { finish: string; fit: string; price: number; online: number | null; image: string | null };
@@ -9,6 +10,15 @@ export type Product = {
 };
 
 export const products = data as Product[];
+
+/** A cut-out picture of each car and the background colour that suits its paint. */
+export type Car = { key: string; w: number; h: number; field: string; faces: string };
+const cars = carData as Record<string, Omit<Car, "key">>;
+export const carOf = (p: { brandSlug: string; modelSlug: string }): Car | undefined => {
+  const key = `${p.brandSlug}--${p.modelSlug}`;
+  return cars[key] && { key, ...cars[key] };
+};
+export const FIELD = "#FFB400";
 
 export const KINDS = {
   "screen-guards": { kind: "screen", name: "Screen guards", one: "Screen guard" },
@@ -42,3 +52,21 @@ export const brandsOf = (kind: Kind) =>
 export const carsOf = (list: Product[]) =>
   group(list, (p) => p.modelSlug, (p) => p.model).sort((a, b) => a.name.localeCompare(b.name));
 export const count = (n: number, word: string) => `${n} ${word}${n === 1 ? "" : "s"}`;
+
+/** The car that stands for a company: the brightest one we have. */
+const STARS = ["hyundai--exter", "kia--sonet", "mahindra--thar-roxx", "mg--comet", "tata--punch-ev", "toyota--urban-cruiser-hyryder", "maruti-suzuki--grand-vitara"];
+export const starOf = (items: Product[]) => {
+  const list = items.map(carOf).filter((c) => c !== undefined);
+  return list.find((c) => STARS.includes(c.key)) ?? list[0];
+};
+
+/** One entry per car for the wall of cars. Alternates companies so colours and shapes mix. */
+export function wallOf(kind: KindSlug) {
+  const lists = brandsOf(KINDS[kind].kind).map((b) => carsOf(b.items).map((c) => ({
+    car: carOf(c.items[0]), brand: b.name, brandSlug: b.slug, model: c.name, href: `/${kind}/${b.slug}/${c.slug}/`,
+    from: Math.min(...c.items.map((p) => lowest(p).price)),
+  })));
+  const out = [];
+  for (let i = 0; i < Math.max(...lists.map((l) => l.length)); i++) for (const l of lists) if (l[i]) out.push(l[i]);
+  return out;
+}

@@ -13,8 +13,11 @@ export function Results() {
   const words = q.split(/\s+/).map(plain).filter(Boolean);
   const found = words.length ? index.filter(({ text }) => words.every((w) => text.includes(w))).map(({ p }) => p) : [];
   return (
-    <div className="wrap pt-8">
-      <h1 className="display text-3xl md:text-4xl">{q ? `Results for “${q}”` : "Search for your car"}</h1>
+    <>
+      <section className="under-header bg-[#FFB400]">
+        <h1 className="wrap display py-8 text-4xl md:py-12 md:text-7xl">{q ? `Results for “${q}”` : "Search for your car"}</h1>
+      </section>
+      <div className="wrap pt-6">
       {found.length > 0 ? (
         <><p className="mt-2 mb-7 text-muted-foreground">{count(found.length, "product")}</p><ProductGrid items={found} /></>
       ) : (
@@ -23,6 +26,7 @@ export function Results() {
           {kindSlugs.map((k, i) => <span key={k}>{i > 0 && " or "}<Link href={`/${k}/`} className="font-medium text-primary underline underline-offset-4">{KINDS[k].name.toLowerCase().replace("ppf", "PPF")}</Link></span>)}.
         </p>
       )}
-    </div>
+      </div>
+    </>
   );
 }

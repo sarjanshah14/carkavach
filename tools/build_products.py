@@ -13,11 +13,9 @@ from xml.etree import ElementTree as ET
 ROOT = Path(__file__).resolve().parent.parent
 PHOTOS = ROOT / "public" / "products"
 NS = {"m": "http://schemas.openxmlformats.org/spreadsheetml/2006/main"}
-CHECKED = "2026-12-19"  # the day the online prices were read
+CHECKED = "2026-12-20"  # the day the online prices were read
 
-# The Excel link for this kit has no match in the store's catalog. Same car, kit and years.
-SAME_PRODUCT = {"tata-harrier-full-interior-precut-ppf-kit-automatic-top-model":
-                "tata-harrier-full-interior-precut-ppf-kit-2023-2026"}
+BRANDS = {"TATA": "Tata", "Vinfast": "VinFast", "Mercedes Benz": "Mercedes-Benz"}  # as the makers write them
 
 
 def read_sheet(path):
@@ -114,7 +112,7 @@ def make(kind, handle, rows, catalog, galleries):
         if not re.fullmatch(r"\d+(\.\d+)?", r["Price"]):
             raise SystemExit(f"{kind} row {n}: price '{r['Price']}' is not a number")
     r = rows[0][1]
-    store = catalog.get(SAME_PRODUCT.get(handle, handle))
+    store = catalog.get(handle)
     if store:
         if len(store["variants"]) < len(rows):
             raise SystemExit(f"{handle}: {len(rows)} Excel rows but {len(store['variants'])} store options")
@@ -127,7 +125,7 @@ def make(kind, handle, rows, catalog, galleries):
     if "(Bundle)" in title and len(parts) == 1:  # only the Tucson one; its photo shows both screens
         parts = ["Touch screen", "Instrument cluster"]
     brand, model = r["Brand"], r["Model"]
-    brand = "Tata" if brand == "TATA" else brand
+    brand = BRANDS.get(brand, brand)
     model = re.sub(r"\s*\((EPB|Hand Brake|Automatic Top)\)", "", model)
     note = re.search(r"\(?\b(EPB|Hand Brake|Automatic Top)\b", r["Model"] + " " + title)
     size = re.match(r'(\d+(?:\.\d+)?")', r.get("Details", ""))
@@ -179,11 +177,13 @@ def main():
     galleries = json.loads(g.read_text()) if g.exists() else {}
     products = []
     for kind, pattern in (("screen", "Screen Guards*.xlsx"), ("ppf", "Interior PPF*.xlsx")):
-        files = list(ROOT.glob(pattern))
-        if len(files) != 1:
-            raise SystemExit(f"Expected one file matching '{pattern}', found {len(files)}")
+        files = [f for f in ROOT.glob(pattern) if not f.name.startswith("~$")]
+        if not files:
+            raise SystemExit(f"No file matching '{pattern}'")
+        newest = max(files, key=lambda f: f.stat().st_mtime)
+        print(f"reading {newest.name}")
         groups = {}
-        for n, r in read_sheet(files[0]):
+        for n, r in read_sheet(newest):
             groups.setdefault(r["Product link"].rstrip("/").rsplit("/", 1)[-1], []).append((n, r))
         products += [make(kind, h, rows, catalog, galleries) for h, rows in groups.items()]
     assert len({p["slug"] for p in products}) == len(products), "two products share a page address"
@@ -193,6 +193,10 @@ def main():
                 print(f"  not cheaper than online: {p['name']} {p['what']} {v['finish']} - ours {v['price']}, online {v['online']}")
     (ROOT / "data").mkdir(exist_ok=True)
     combos = {p["slug"]: len(p["parts"]) for p in products if p["model"] in ("Tucson", "Alcazar")}
+    cars = json.loads((ROOT / "data/cars.json").read_text())
+    for p in products:
+        if f"{p['brandSlug']}--{p['modelSlug']}" not in cars:
+            print(f"  no car picture for {p['brand']} {p['model']}")
     assert combos["hyundai-tucson-2023-screen-protector"] == 2 and max(combos.values()) == 3, combos
     (ROOT / "data/products.json").write_text(json.dumps(products, ensure_ascii=False, indent=1) + "\n")
     print(f"{len(products)} products, {sum(len(p['variants']) for p in products)} options, "

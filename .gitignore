@@ -39,3 +39,6 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# price lists stay on this computer; the website only needs data/products.json
+*.xlsx

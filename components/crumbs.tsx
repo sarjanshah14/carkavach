@@ -4,8 +4,8 @@ import { Breadcrumb, BreadcrumbItem, BreadcrumbLink, BreadcrumbList, BreadcrumbP
 
 export function Crumbs({ trail, here }: { trail: [string, string][]; here?: string }) {
   return (
-    <Breadcrumb className="wrap pt-5">
-      <BreadcrumbList>
+    <Breadcrumb className="wrap pt-2">
+      <BreadcrumbList className="text-foreground/80">
         {[["Home", "/"] as [string, string], ...trail].map(([name, href], i) => (
           <Fragment key={href}>
             {i > 0 && <BreadcrumbSeparator />}

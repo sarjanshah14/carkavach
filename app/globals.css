@@ -40,7 +40,7 @@
 
 :root {
   --background: #ffffff;
-  --foreground: #1b1113;
+  --foreground: #140b0c;
   --card: #ffffff;
   --card-foreground: #1b1113;
   --popover: #ffffff;
@@ -54,14 +54,14 @@
   --accent: #f5f1f0;
   --accent-foreground: #1b1113;
   --destructive: #b3171d;
-  --border: #e5dddb;
+  --border: #ddd6d4;
   --input: #cfc4c2;
   --ring: #b3171d;
-  --stage: #1a0d0f;
+  --stage: #140b0c;
   --stage-line: #3b2629;
   --stage-text: #cdbfc0;
   --whatsapp: #0f7a41;
-  --radius: 0.5rem;
+  --radius: 0.75rem;
 }
 
 
@@ -85,11 +85,32 @@
 }
 
 @utility display {
-  font-stretch: 118%;
-  font-weight: 650;
-  letter-spacing: -0.015em;
-  line-height: 1.08;
+  font-stretch: 122%;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  line-height: 0.98;
   text-wrap: balance;
+}
+
+@utility giant {
+  font-stretch: 125%;
+  font-weight: 900;
+  letter-spacing: -0.055em;
+  line-height: 0.82;
+  white-space: nowrap;
+}
+
+/* Room for the header, which sits on top of each page's first section. */
+@utility under-header {
+  padding-top: 8.5rem;
+  @media (width >= 48rem) {
+    padding-top: 6.5rem;
+  }
+}
+
+/* A soft contact shadow so a cut-out car stands on the ground. */
+@utility car-shadow {
+  filter: drop-shadow(0 18px 14px rgb(20 11 12 / 0.32));
 }
 
 @utility no-bar {
@@ -99,8 +120,33 @@
   }
 }
 
+@keyframes drive-in-left {
+  0% { transform: translateX(75vw) rotate(0deg); }
+  72% { transform: translateX(-1.2%) rotate(0deg); }
+  84% { transform: translateX(-0.4%) rotate(-0.9deg); }
+  100% { transform: none; }
+}
+@keyframes drive-in-right {
+  0% { transform: translateX(-75vw) rotate(0deg); }
+  72% { transform: translateX(1.2%) rotate(0deg); }
+  84% { transform: translateX(0.4%) rotate(0.9deg); }
+  100% { transform: none; }
+}
+@keyframes drive-out-left { to { transform: translateX(-130vw); } }
+@keyframes drive-out-right { to { transform: translateX(130vw); } }
+@keyframes name-up { from { transform: translateY(105%); } }
+@keyframes traffic { to { transform: translateX(-50%); } }
+
+@utility drive-in-left { animation: drive-in-left 1s cubic-bezier(0.16, 0.84, 0.3, 1) both; }
+@utility drive-in-right { animation: drive-in-right 1s cubic-bezier(0.16, 0.84, 0.3, 1) both; }
+@utility drive-out-left { animation: drive-out-left 0.55s cubic-bezier(0.6, 0, 0.9, 0.4) both; }
+@utility drive-out-right { animation: drive-out-right 0.55s cubic-bezier(0.6, 0, 0.9, 0.4) both; }
+@utility name-up { animation: name-up 0.7s cubic-bezier(0.16, 1, 0.3, 1) both; }
+@utility traffic { animation: traffic 70s linear infinite; }
+
 @media (prefers-reduced-motion: reduce) {
   * {
+    animation: none !important;
     transition: none !important;
     scroll-behavior: auto !important;
   }

@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { Crumbs } from "@/components/crumbs";
 import { ProductRow } from "@/components/product-row";
 import { ProductView } from "@/components/product-view";
-import { KINDS, kindSlugOf, lowest, products, rupees, titleOf } from "@/lib/shop";
+import { carOf, FIELD, KINDS, kindSlugOf, lowest, products, rupees, titleOf } from "@/lib/shop";
 
 export const dynamicParams = false;
 export const generateStaticParams = () => products.map(({ slug }) => ({ slug }));
@@ -23,8 +23,10 @@ export default async function ProductPage({ params }: PageProps<"/product/[slug]
   const base = `/${kind}/${p.brandSlug}/`;
   return (
     <>
-      <Crumbs trail={[[KINDS[kind].name, `/${kind}/`], [p.brand, base], [p.model, `${base}${p.modelSlug}/`]]} />
-      <ProductView key={p.slug} p={p} />
+      <section className="under-header pb-12 md:pb-20" style={{ backgroundColor: carOf(p)?.field ?? FIELD }}>
+        <Crumbs trail={[[KINDS[kind].name, `/${kind}/`], [p.brand, base], [p.model, `${base}${p.modelSlug}/`]]} />
+        <ProductView key={p.slug} p={p} />
+      </section>
       {more.length > 0 && <ProductRow title={`More for your ${p.model}`} items={more} />}
     </>
   );

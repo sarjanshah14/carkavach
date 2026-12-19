@@ -5,5 +5,5 @@ import { Results } from "./results";
 export const metadata: Metadata = { title: "Search", robots: { index: false } };
 
 export default function SearchPage() {
-  return <Suspense fallback={<p className="wrap pt-8">Loading results</p>}><Results /></Suspense>;
+  return <div><Suspense fallback={<p className="wrap pt-8">Loading results</p>}><Results /></Suspense></div>;
 }

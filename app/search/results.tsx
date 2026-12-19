@@ -14,8 +14,8 @@ export function Results() {
   const found = words.length ? index.filter(({ text }) => words.every((w) => text.includes(w))).map(({ p }) => p) : [];
   return (
     <>
-      <section className="under-header bg-[#FFB400]">
-        <h1 className="wrap display py-8 text-4xl md:py-12 md:text-7xl">{q ? `Results for “${q}”` : "Search for your car"}</h1>
+      <section className="studio under-header">
+        <h1 className="wrap display py-6 text-3xl md:py-10 md:text-5xl">{q ? `Results for “${q}”` : "Search for your car"}</h1>
       </section>
       <div className="wrap pt-6">
       {found.length > 0 ? (

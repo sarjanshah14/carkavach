@@ -8,9 +8,9 @@ import { rupees, type Car } from "@/lib/shop";
 export type WallCar = { car?: Car; brand: string; brandSlug: string; model: string; href: string; from: number };
 export type WallKind = { slug: string; name: string; cars: WallCar[] };
 
-const pill = "shrink-0 cursor-pointer rounded-full border-2 border-foreground px-5 py-2 font-semibold whitespace-nowrap hover:bg-muted aria-pressed:bg-foreground aria-pressed:text-white";
+const pill = "shrink-0 cursor-pointer min-h-11 rounded-full border border-input px-5 py-2 font-medium whitespace-nowrap hover:border-foreground aria-pressed:border-foreground aria-pressed:bg-foreground aria-pressed:text-white";
 
-/** Every car as a colour tile, filtered by product and company. */
+/** Every car in the same studio light, filtered by product and company. */
 export function CarWall({ kinds, title }: { kinds: WallKind[]; title: string }) {
   const [kind, setKind] = useState(kinds[0].slug);
   const [brand, setBrand] = useState("");
@@ -18,13 +18,13 @@ export function CarWall({ kinds, title }: { kinds: WallKind[]; title: string }) 
   const cars = kinds.find((k) => k.slug === kind)!.cars;
   const brands = [...new Map(cars.map((c) => [c.brandSlug, c.brand]))];
   const shown = cars.filter((c) => !brand || c.brandSlug === brand);
-  const open = all || !!brand || shown.length <= 18;
+  const open = all || !!brand || shown.length <= 15;
 
   return (
     <section>
       <div className="wrap">
         <div className="flex flex-wrap items-end justify-between gap-x-8 gap-y-5">
-          <h2 className="display text-4xl md:text-6xl">{title}</h2>
+          <h2 className="display text-3xl md:text-5xl">{title}</h2>
           {kinds.length > 1 && (
             <div className="flex gap-2" role="group" aria-label="Product">
               {kinds.map((k) => <button key={k.slug} className={pill} aria-pressed={k.slug === kind} onClick={() => { setKind(k.slug); setBrand(""); }}>{k.name}</button>)}
@@ -36,19 +36,19 @@ export function CarWall({ kinds, title }: { kinds: WallKind[]; title: string }) 
           {brands.map(([slug, name]) => <button key={slug} className={pill} aria-pressed={brand === slug} onClick={() => setBrand(slug)}>{name}</button>)}
         </div>
       </div>
-      <ul className="mt-8 grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6">
+      <ul className="wrap mt-6 grid grid-cols-2 gap-2.5 sm:grid-cols-3 md:gap-4 lg:grid-cols-4 xl:grid-cols-5">
         {shown.map((c, i) => (
-          <li key={c.href} className={open ? "" : i >= 18 ? "hidden" : i >= 10 ? "max-sm:hidden" : ""}>
-            <Link href={c.href} className="group relative flex aspect-square flex-col overflow-hidden p-4 outline-offset-[-4px] md:p-5" style={{ backgroundColor: c.car?.field }}>
-              <span className="text-sm font-semibold">{c.brand}</span>
-              <span className={`display ${c.model.length > 12 ? "text-base md:text-lg" : "text-xl md:text-2xl"}`}>{c.model}</span>
-              <CarImage car={c.car} small alt="" className={`absolute bottom-[21%] left-1/2 max-h-[50%] w-[86%] -translate-x-1/2 object-contain object-bottom transition-transform duration-500 ease-out group-hover:scale-112 ${c.car?.faces === "right" ? "group-hover:translate-x-[-44%]" : "group-hover:translate-x-[-56%]"}`} />
-              <span className="mt-auto font-bold tabular-nums">From {rupees(c.from)}</span>
+          <li key={c.href} className={open ? "" : i >= 15 ? "hidden" : i >= 10 ? "max-sm:hidden" : ""}>
+            <Link href={c.href} className="group relative flex aspect-[1/1.12] flex-col overflow-hidden rounded-2xl bg-muted p-3.5 md:aspect-[1.08] md:p-5">
+              <span className="text-sm text-muted-foreground">{c.brand}</span>
+              <span className={`font-bold tracking-tight ${c.model.length > 12 ? "text-base" : "text-lg md:text-xl"}`}>{c.model}</span>
+              <CarImage car={c.car} className={`absolute bottom-[19%] left-1/2 max-h-[46%] w-[86%] -translate-x-1/2 object-contain object-bottom transition-transform duration-500 ease-out group-hover:scale-106 ${c.car?.faces === "right" ? "group-hover:translate-x-[-44%]" : "group-hover:translate-x-[-56%]"}`} />
+              <span className="mt-auto text-sm font-medium tabular-nums md:text-base">From {rupees(c.from)}</span>
             </Link>
           </li>
         ))}
       </ul>
-      {!open && <div className="wrap mt-8 text-center"><button className={`${pill} text-lg`} aria-pressed={false} onClick={() => setAll(true)}>Show all {shown.length} cars</button></div>}
+      {!open && <div className="wrap mt-8 text-center"><button className={`${pill}`} aria-pressed={false} onClick={() => setAll(true)}>Show all {shown.length} cars</button></div>}
     </section>
   );
 }

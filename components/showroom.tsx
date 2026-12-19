@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { PauseIcon, PlayIcon } from "lucide-react";
 import { CarImage } from "@/components/car-image";
@@ -8,11 +8,16 @@ import { rupees, type Car } from "@/lib/shop";
 
 export type ShowroomCar = { car: Car; brand: string; model: string; offers: { name: string; href: string; price: number }[] };
 
-/** Full-screen car picker: the chosen car drives in over its own name. */
-export function Showroom({ cars }: { cars: ShowroomCar[] }) {
+const SIZES = "(min-width: 1024px) 740px, 94vw";
+const FILL = "absolute inset-0 size-full object-contain object-bottom";
+
+/** The message on one side, a car driving into the studio on the other. Tap or swipe to change the car. */
+export function Showroom({ cars, children }: { cars: ShowroomCar[]; children: React.ReactNode }) {
   const [{ now, before }, setShow] = useState<{ now: number; before: number | null }>({ now: 0, before: null });
   const [playing, setPlaying] = useState(true);
-  const go = (next: number) => setShow((s) => (s.now === next ? s : { now: next, before: s.now }));
+  const touch = useRef(0);
+  const list = useRef<HTMLUListElement>(null);
+  const go = (next: number) => { setPlaying(false); setShow((s) => (s.now === next ? s : { now: next, before: s.now })); };
 
   useEffect(() => {
     if (!playing || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
@@ -20,52 +25,56 @@ export function Showroom({ cars }: { cars: ShowroomCar[] }) {
     return () => clearInterval(t);
   }, [playing, cars.length]);
 
+  // Keep the chosen car visible in the strip without moving the page.
+  useEffect(() => {
+    const ul = list.current, li = ul?.children[now] as HTMLElement | undefined;
+    if (ul && li) ul.scrollTo({ left: li.offsetLeft - (ul.clientWidth - li.clientWidth) / 2, behavior: "smooth" });
+  }, [now]);
+
   const { car, brand, model, offers } = cars[now];
   const leaving = before === null ? null : cars[before].car;
-  // Fits the name to the screen: one line on desktop, one word per line on phones.
-  const fit = (chars: number) => `min(${(116 / Math.max(chars, 4)).toFixed(1)}vw, 25vw, 27svh)`;
-  const size = { "--one": fit(model.length), "--word": fit(Math.max(...model.split(" ").map((w) => w.length))) } as React.CSSProperties;
 
   return (
-    <section className="under-header relative flex min-h-[min(100svh,60rem)] flex-col overflow-hidden transition-colors duration-700" style={{ backgroundColor: car.field }}>
-      <div className="relative flex flex-1 flex-col items-center justify-center pt-4">
-        <h1 className="w-full text-center">
-          <span className="block px-4 text-lg font-semibold text-balance md:text-2xl">Screen guards and interior PPF, cut for your {brand} </span>
-          <span className="mt-3 block overflow-hidden pb-[0.12em] md:mt-5">
-            <span key={car.key} className="giant name-up inline-block text-(length:--word) max-md:whitespace-normal md:text-(length:--one)" style={size}>{model}</span>
-          </span>
-        </h1>
-        <div className="relative -mt-[7vw] aspect-[15/8] w-[94vw] max-w-[min(58rem,88svh)] md:-mt-[5vw] md:w-[60vw]">
-          <div className="absolute inset-x-[6%] -bottom-1 h-[9%] rounded-[50%] bg-foreground/45 blur-xl" aria-hidden="true" />
-          {leaving && <CarImage key={`out-${leaving.key}-${now}`} car={leaving} className={`absolute inset-0 size-full object-contain object-bottom ${leaving.faces === "right" ? "drive-out-right" : "drive-out-left"}`} />}
-          <CarImage key={car.key} car={car} alt={`${brand} ${model}`} priority={before === null}
-            className={`absolute inset-0 size-full object-contain object-bottom ${before === null ? "" : car.faces === "right" ? "drive-in-right" : "drive-in-left"}`} />
-        </div>
-      </div>
+    <section className="studio under-header overflow-hidden">
+      <div className="wrap grid items-center gap-x-10 gap-y-5 pb-6 lg:min-h-[min(calc(100svh-6.5rem),46rem)] lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] lg:pb-12">
+        <div className="relative z-10 pt-3 lg:pt-0">{children}</div>
 
-      <div className="wrap relative mt-6 flex flex-col gap-5 pb-6 lg:flex-row lg:items-end lg:justify-between">
-        <div className={`grid gap-3 ${offers.length > 1 ? "grid-cols-2" : ""} sm:flex`}>
-          {offers.map((o, i) => (
-            <Link key={o.href} href={o.href} className={`rounded-2xl border-2 border-foreground px-5 py-3 transition-transform hover:-translate-y-1 ${i ? "bg-white" : "bg-foreground text-white"}`}>
-              <span className="block text-sm font-semibold md:text-base">{o.name}</span>
-              <span className="display block pt-1 text-2xl tabular-nums md:text-3xl">{rupees(o.price)}</span>
-            </Link>
-          ))}
-        </div>
-        <div className="flex items-center gap-2">
-          <ul className="no-bar -mx-4 flex gap-1 overflow-x-auto px-4 lg:mx-0 lg:px-0">
-            {cars.map((c, i) => (
-              <li key={c.car.key} className="shrink-0">
-                <button onClick={() => { setPlaying(false); go(i); }} aria-label={`Show ${c.brand} ${c.model}`} aria-pressed={i === now}
-                  className="grid h-16 w-22 place-items-center rounded-xl border-2 border-transparent px-1.5 hover:bg-white/40 aria-pressed:border-foreground aria-pressed:bg-white/70">
-                  <CarImage car={c.car} small className="max-h-12 w-full object-contain" />
-                </button>
-              </li>
-            ))}
-          </ul>
-          <button onClick={() => setPlaying(!playing)} aria-label={playing ? "Pause the cars" : "Play the cars"} className="grid size-11 shrink-0 place-items-center rounded-full hover:bg-white/40">
-            {playing ? <PauseIcon className="size-5" /> : <PlayIcon className="size-5" />}
-          </button>
+        <div className="min-w-0">
+          <div className="relative mx-auto aspect-[2/1] max-h-[46svh] w-full touch-pan-y"
+            onTouchStart={(e) => { touch.current = e.touches[0].clientX; }}
+            onTouchEnd={(e) => { const d = e.changedTouches[0].clientX - touch.current; if (Math.abs(d) > 40) go((now + (d < 0 ? 1 : cars.length - 1)) % cars.length); }}>
+            <div className="absolute inset-x-[8%] -bottom-1 h-[8%] rounded-[50%] bg-foreground/35 blur-lg" aria-hidden="true" />
+            {leaving && <CarImage key={`out-${leaving.key}-${now}`} car={leaving} sizes={SIZES} priority className={`${FILL} ${leaving.faces === "right" ? "drive-out-right" : "drive-out-left"}`} />}
+            <CarImage key={car.key} car={car} alt={`${brand} ${model}`} sizes={SIZES} priority
+              className={`${FILL} ${before === null ? "" : car.faces === "right" ? "drive-in-right" : "drive-in-left"}`} />
+          </div>
+
+          <div className="mt-5 flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1 lg:mt-7">
+            <p className="text-xl font-bold md:text-2xl">{brand} {model}</p>
+            <p className="flex flex-wrap gap-x-5">
+              {offers.map((o) => (
+                <Link key={o.href} href={o.href} className="py-1.5 underline decoration-foreground/30 underline-offset-4 hover:decoration-foreground">
+                  {o.name} <span className="font-bold tabular-nums">{rupees(o.price)}</span>
+                </Link>
+              ))}
+            </p>
+          </div>
+
+          <div className="mt-3 flex items-center gap-1 border-t border-foreground/15 pt-3">
+            <ul ref={list} className="no-bar relative -ml-4 flex flex-1 gap-1 overflow-x-auto pl-4 lg:ml-0 lg:justify-between lg:pl-0">
+              {cars.map((c, i) => (
+                <li key={c.car.key} className="shrink-0">
+                  <button onClick={() => go(i)} aria-label={`Show ${c.brand} ${c.model}`} aria-pressed={i === now}
+                    className="grid h-14 w-19 place-items-center rounded-lg px-1.5 opacity-60 transition-opacity hover:opacity-100 aria-pressed:bg-white aria-pressed:opacity-100">
+                    <CarImage car={c.car} sizes="80px" className="max-h-11 w-full object-contain" />
+                  </button>
+                </li>
+              ))}
+            </ul>
+            <button onClick={() => setPlaying(!playing)} aria-label={playing ? "Pause the cars" : "Play the cars"} className="grid size-11 shrink-0 place-items-center rounded-full hover:bg-white">
+              {playing ? <PauseIcon className="size-4" /> : <PlayIcon className="size-4" />}
+            </button>
+          </div>
         </div>
       </div>
     </section>

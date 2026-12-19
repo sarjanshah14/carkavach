@@ -11,14 +11,13 @@ export type Product = {
 
 export const products = data as Product[];
 
-/** A cut-out picture of each car and the background colour that suits its paint. */
-export type Car = { key: string; w: number; h: number; field: string; faces: string };
+/** A cut-out picture of each car, and which way it faces. */
+export type Car = { key: string; w: number; h: number; faces: string };
 const cars = carData as Record<string, Omit<Car, "key">>;
 export const carOf = (p: { brandSlug: string; modelSlug: string }): Car | undefined => {
   const key = `${p.brandSlug}--${p.modelSlug}`;
   return cars[key] && { key, ...cars[key] };
 };
-export const FIELD = "#FFB400";
 
 export const KINDS = {
   "screen-guards": { kind: "screen", name: "Screen guards", one: "Screen guard" },
@@ -60,7 +59,7 @@ export const starOf = (items: Product[]) => {
   return list.find((c) => STARS.includes(c.key)) ?? list[0];
 };
 
-/** One entry per car for the wall of cars. Alternates companies so colours and shapes mix. */
+/** One entry per car for the wall of cars. Alternates companies so shapes mix. */
 export function wallOf(kind: KindSlug) {
   const lists = brandsOf(KINDS[kind].kind).map((b) => carsOf(b.items).map((c) => ({
     car: carOf(c.items[0]), brand: b.name, brandSlug: b.slug, model: c.name, href: `/${kind}/${b.slug}/${c.slug}/`,

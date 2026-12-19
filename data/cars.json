@@ -1,386 +1,322 @@
 {
  "byd--sealion": {
-  "w": 755,
-  "h": 341,
-  "field": "#FF6B5A",
+  "w": 1501,
+  "h": 677,
   "faces": "left"
  },
  "hyundai--alcazar": {
-  "w": 997,
-  "h": 649,
-  "field": "#FFB400",
+  "w": 1800,
+  "h": 1166,
   "faces": "left"
  },
  "hyundai--aura": {
-  "w": 1200,
-  "h": 659,
-  "field": "#C6EE3D",
+  "w": 1800,
+  "h": 989,
   "faces": "left"
  },
  "hyundai--creta": {
-  "w": 1200,
-  "h": 754,
-  "field": "#FFB400",
+  "w": 1800,
+  "h": 1123,
   "faces": "left"
  },
  "hyundai--creta-ev": {
-  "w": 1200,
-  "h": 697,
-  "field": "#5CC8F5",
+  "w": 1800,
+  "h": 1046,
   "faces": "left"
  },
  "hyundai--exter": {
-  "w": 1200,
-  "h": 586,
-  "field": "#FF7A33",
+  "w": 1800,
+  "h": 880,
   "faces": "left"
  },
  "hyundai--grand-i10-nios": {
-  "w": 1200,
-  "h": 671,
-  "field": "#FF7A33",
+  "w": 1800,
+  "h": 1004,
   "faces": "left"
  },
  "hyundai--i20": {
-  "w": 1200,
-  "h": 596,
-  "field": "#5CC8F5",
+  "w": 1800,
+  "h": 898,
   "faces": "left"
  },
  "hyundai--ioniq-5": {
-  "w": 1126,
-  "h": 618,
-  "field": "#6FE0B5",
+  "w": 1800,
+  "h": 984,
   "faces": "left"
  },
  "hyundai--kona-ev": {
-  "w": 938,
-  "h": 591,
-  "field": "#FF8FBF",
-  "faces": "left"
+  "w": 1800,
+  "h": 1130,
+  "faces": "right"
  },
  "hyundai--santro": {
-  "w": 1092,
-  "h": 628,
-  "field": "#FFD91A",
+  "w": 1800,
+  "h": 999,
   "faces": "left"
  },
  "hyundai--tucson": {
-  "w": 1200,
-  "h": 666,
-  "field": "#B7A2FF",
+  "w": 1800,
+  "h": 998,
   "faces": "left"
  },
  "hyundai--venue": {
-  "w": 1200,
-  "h": 570,
-  "field": "#6FE0B5",
+  "w": 1800,
+  "h": 850,
   "faces": "left"
  },
  "hyundai--verna": {
-  "w": 1200,
-  "h": 602,
-  "field": "#5CC8F5",
+  "w": 1800,
+  "h": 895,
   "faces": "left"
  },
  "kia--carens": {
-  "w": 1180,
-  "h": 602,
-  "field": "#FF6B5A",
+  "w": 1800,
+  "h": 921,
   "faces": "left"
  },
  "kia--carens-clavis": {
-  "w": 857,
-  "h": 666,
-  "field": "#C6EE3D",
+  "w": 1800,
+  "h": 1407,
   "faces": "left"
  },
  "kia--carnival": {
-  "w": 1200,
-  "h": 554,
-  "field": "#FFB400",
+  "w": 1800,
+  "h": 830,
   "faces": "left"
  },
  "kia--ev6": {
-  "w": 1118,
-  "h": 522,
-  "field": "#5CC8F5",
+  "w": 1800,
+  "h": 839,
   "faces": "right"
  },
  "kia--ev9": {
-  "w": 1137,
-  "h": 506,
-  "field": "#FF7A33",
+  "w": 1800,
+  "h": 796,
   "faces": "left"
  },
  "kia--seltos": {
-  "w": 1200,
-  "h": 670,
-  "field": "#6FE0B5",
+  "w": 1800,
+  "h": 1006,
   "faces": "left"
  },
  "kia--sonet": {
-  "w": 1200,
-  "h": 606,
-  "field": "#FFD91A",
+  "w": 1800,
+  "h": 909,
   "faces": "left"
  },
  "kia--sorento": {
-  "w": 651,
-  "h": 351,
-  "field": "#FF8FBF",
+  "w": 1294,
+  "h": 696,
   "faces": "left"
  },
  "kia--syros": {
-  "w": 1161,
-  "h": 626,
-  "field": "#FFD91A",
+  "w": 1800,
+  "h": 971,
   "faces": "left"
  },
  "mahindra--be-6": {
-  "w": 1185,
-  "h": 556,
-  "field": "#B7A2FF",
+  "w": 1800,
+  "h": 843,
   "faces": "right"
  },
  "mahindra--bolero-neo": {
-  "w": 1200,
-  "h": 677,
-  "field": "#FF6B5A",
+  "w": 1800,
+  "h": 1003,
   "faces": "left"
  },
  "mahindra--kuv-100": {
-  "w": 1200,
-  "h": 742,
-  "field": "#FFB400",
+  "w": 1800,
+  "h": 1121,
   "faces": "left"
  },
  "mahindra--scorpio-classic-s": {
-  "w": 1200,
-  "h": 720,
-  "field": "#C6EE3D",
+  "w": 1800,
+  "h": 1078,
   "faces": "left"
  },
  "mahindra--scorpio-classic-s11": {
-  "w": 1181,
-  "h": 802,
-  "field": "#FFB400",
+  "w": 1800,
+  "h": 1220,
   "faces": "right"
  },
  "mahindra--scorpio-n": {
-  "w": 1114,
-  "h": 686,
-  "field": "#5CC8F5",
+  "w": 1800,
+  "h": 1101,
   "faces": "right"
  },
  "mahindra--scorpio-n-facelift": {
-  "w": 713,
-  "h": 399,
-  "field": "#FF7A33",
-  "faces": "left"
+  "w": 1415,
+  "h": 808,
+  "faces": "right"
  },
  "mahindra--thar": {
-  "w": 1134,
-  "h": 638,
-  "field": "#B7A2FF",
+  "w": 1800,
+  "h": 1007,
   "faces": "right"
  },
  "mahindra--thar-roxx": {
-  "w": 1071,
-  "h": 608,
-  "field": "#6FE0B5",
+  "w": 1800,
+  "h": 1063,
   "faces": "right"
  },
  "mahindra--xev-9e": {
-  "w": 1083,
-  "h": 509,
-  "field": "#5CC8F5",
+  "w": 1800,
+  "h": 838,
   "faces": "left"
  },
  "mahindra--xev-9s": {
-  "w": 370,
-  "h": 181,
-  "field": "#6FE0B5",
+  "w": 1473,
+  "h": 738,
   "faces": "left"
  },
  "mahindra--xuv-3xo": {
-  "w": 1095,
-  "h": 633,
-  "field": "#FF6B5A",
+  "w": 1800,
+  "h": 1040,
   "faces": "left"
  },
  "mahindra--xuv-500": {
-  "w": 1200,
-  "h": 680,
-  "field": "#FFD91A",
+  "w": 1800,
+  "h": 1073,
   "faces": "left"
  },
  "mahindra--xuv-7xo": {
-  "w": 372,
-  "h": 181,
-  "field": "#FF8FBF",
+  "w": 1475,
+  "h": 717,
   "faces": "left"
  },
  "mahindra--xuv400-ev": {
-  "w": 1130,
-  "h": 732,
-  "field": "#FFD91A",
+  "w": 1800,
+  "h": 1120,
   "faces": "right"
  },
  "mahindra--xuv700": {
-  "w": 1200,
-  "h": 717,
-  "field": "#FFD91A",
+  "w": 1800,
+  "h": 1078,
   "faces": "left"
  },
  "maruti-suzuki--e-vitara": {
-  "w": 759,
-  "h": 376,
-  "field": "#B7A2FF",
+  "w": 1505,
+  "h": 759,
   "faces": "left"
  },
  "maruti-suzuki--fronx": {
-  "w": 633,
-  "h": 333,
-  "field": "#FF6B5A",
+  "w": 1257,
+  "h": 659,
   "faces": "left"
  },
  "maruti-suzuki--grand-vitara": {
-  "w": 607,
-  "h": 392,
-  "field": "#C6EE3D",
+  "w": 1211,
+  "h": 776,
   "faces": "left"
  },
  "mercedes-benz--e-class": {
-  "w": 809,
-  "h": 385,
-  "field": "#FFB400",
+  "w": 1611,
+  "h": 763,
   "faces": "left"
  },
  "mercedes-benz--eqs": {
-  "w": 715,
-  "h": 319,
-  "field": "#5CC8F5",
+  "w": 1423,
+  "h": 624,
   "faces": "left"
  },
  "mercedes-benz--gle": {
-  "w": 723,
-  "h": 386,
-  "field": "#FF7A33",
-  "faces": "left"
+  "w": 1440,
+  "h": 765,
+  "faces": "right"
  },
  "mg--astor": {
-  "w": 1200,
-  "h": 726,
-  "field": "#6FE0B5",
+  "w": 1800,
+  "h": 1099,
   "faces": "left"
  },
  "mg--comet": {
-  "w": 1083,
-  "h": 731,
-  "field": "#FF8FBF",
+  "w": 1800,
+  "h": 1218,
   "faces": "left"
  },
  "mg--gloster": {
-  "w": 1200,
-  "h": 580,
-  "field": "#FF8FBF",
+  "w": 1800,
+  "h": 863,
   "faces": "left"
  },
  "mg--hector": {
-  "w": 1200,
-  "h": 672,
-  "field": "#FFB400",
+  "w": 1800,
+  "h": 1048,
   "faces": "left"
  },
  "mg--m9": {
-  "w": 693,
-  "h": 332,
-  "field": "#FFD91A",
+  "w": 1423,
+  "h": 650,
   "faces": "left"
  },
  "mg--windsor": {
-  "w": 1159,
-  "h": 643,
-  "field": "#B7A2FF",
+  "w": 1800,
+  "h": 987,
   "faces": "left"
  },
  "mg--zs-ev": {
-  "w": 1200,
-  "h": 672,
-  "field": "#FF6B5A",
+  "w": 1800,
+  "h": 1004,
   "faces": "left"
  },
  "tata--harrier": {
-  "w": 833,
-  "h": 469,
-  "field": "#FF6B5A",
+  "w": 1658,
+  "h": 931,
   "faces": "left"
  },
  "tata--harrier-ev": {
-  "w": 896,
-  "h": 450,
-  "field": "#C6EE3D",
+  "w": 1786,
+  "h": 983,
   "faces": "left"
  },
  "tata--nexon": {
-  "w": 511,
-  "h": 342,
-  "field": "#FFB400",
-  "faces": "left"
+  "w": 1017,
+  "h": 679,
+  "faces": "right"
  },
  "tata--nexon-ev": {
-  "w": 513,
-  "h": 343,
-  "field": "#5CC8F5",
-  "faces": "left"
+  "w": 1018,
+  "h": 682,
+  "faces": "right"
  },
  "tata--punch-ev": {
-  "w": 601,
-  "h": 345,
-  "field": "#FF8FBF",
-  "faces": "left"
+  "w": 1192,
+  "h": 686,
+  "faces": "right"
  },
  "tata--safari": {
-  "w": 866,
-  "h": 455,
-  "field": "#FF7A33",
+  "w": 1723,
+  "h": 995,
   "faces": "left"
  },
  "tata--sierra": {
-  "w": 721,
-  "h": 396,
-  "field": "#5CC8F5",
+  "w": 1436,
+  "h": 793,
   "faces": "left"
  },
  "tata--sierra-ev": {
-  "w": 743,
-  "h": 406,
-  "field": "#B7A2FF",
+  "w": 1480,
+  "h": 808,
   "faces": "left"
  },
  "toyota--fortuner": {
-  "w": 709,
-  "h": 377,
-  "field": "#6FE0B5",
-  "faces": "left"
+  "w": 1411,
+  "h": 744,
+  "faces": "right"
  },
  "toyota--innova-hycross": {
-  "w": 402,
-  "h": 195,
-  "field": "#6FE0B5",
+  "w": 1594,
+  "h": 772,
   "faces": "left"
  },
  "toyota--urban-cruiser-hyryder": {
-  "w": 396,
-  "h": 191,
-  "field": "#FFB400",
+  "w": 1574,
+  "h": 812,
   "faces": "right"
  },
  "vinfast--vf7": {
-  "w": 769,
-  "h": 384,
-  "field": "#5CC8F5",
-  "faces": "left"
+  "w": 1532,
+  "h": 818,
+  "faces": "right"
  }
 }

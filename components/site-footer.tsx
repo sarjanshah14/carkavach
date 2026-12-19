@@ -8,10 +8,10 @@ const TRAFFIC = ["mahindra--xuv700", "hyundai--i20", "kia--sonet", "mg--comet", 
 
 export function SiteFooter() {
   return (
-    <footer className="mt-24">
+    <footer className="mt-20 md:mt-28">
       <div className="overflow-hidden" aria-hidden="true">
         <div className="traffic flex w-max items-end">
-          {[...TRAFFIC, ...TRAFFIC].map((car, i) => <CarImage key={i} car={car} small className="mr-10 -mb-1 w-40 shrink-0 md:mr-16 md:w-56" />)}
+          {[...TRAFFIC, ...TRAFFIC].map((car, i) => <CarImage key={i} car={car} sizes="224px" className="mr-10 -mb-1 w-40 shrink-0 md:mr-16 md:w-56" />)}
         </div>
       </div>
       <div className="relative bg-stage text-stage-text">

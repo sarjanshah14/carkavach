@@ -14,7 +14,7 @@ function Options({ legend, name, values, value, allowed, onPick }: {
       <legend className="font-semibold">{legend}</legend>
       <div className="mt-2.5 flex flex-wrap gap-2.5">
         {values.map((v) => (
-          <label key={v} className="flex min-h-12 cursor-pointer items-center rounded-xl border-2 border-input font-semibold px-4 py-2 leading-snug hover:border-foreground has-checked:border-foreground has-checked:bg-foreground has-checked:text-white has-focus-visible:outline-2 has-focus-visible:outline-offset-2 has-focus-visible:outline-primary has-disabled:cursor-not-allowed has-disabled:border-border has-disabled:text-muted-foreground has-disabled:line-through">
+          <label key={v} className="flex min-h-12 cursor-pointer items-center rounded-xl border border-input px-4 font-medium py-2 leading-snug hover:border-foreground has-checked:border-foreground has-checked:bg-foreground has-checked:text-white has-focus-visible:outline-2 has-focus-visible:outline-offset-2 has-focus-visible:outline-primary has-disabled:cursor-not-allowed has-disabled:border-border has-disabled:text-muted-foreground has-disabled:line-through">
             <input type="radio" name={name} className="sr-only" checked={v === value} disabled={!allowed(v)} onChange={() => onPick(v)} />
             {v}
           </label>
@@ -53,7 +53,7 @@ export function ProductView({ p }: { p: Product }) {
     "Hi CarKavach, I want to order this:", `${title} (${p.years})`,
     p.note, v.fit && `Version: ${v.fit}`, v.finish && `Finish: ${v.finish}`, `Price: ${rupees(v.price)}`,
   ].filter(Boolean).join("\n"));
-  const buy = "flex items-center justify-center rounded-2xl bg-whatsapp font-bold text-white hover:bg-[#0b6133]";
+  const buy = "flex items-center justify-center rounded-xl bg-whatsapp font-semibold text-white hover:bg-[#0b6133]";
 
   const specs = [
     ["Fits", `${p.brand} ${p.model}, ${p.years}`], ["Covers", p.parts.join(", ")], ["Version", v.fit || p.size && `${p.size} screen`],
@@ -75,8 +75,8 @@ export function ProductView({ p }: { p: Product }) {
           </CarouselContent>
           {p.images.length > 1 && (
             <>
-              <CarouselPrevious className="left-3 size-12 border-2 border-foreground bg-white" />
-              <CarouselNext className="right-3 size-12 border-2 border-foreground bg-white" />
+              <CarouselPrevious className="left-3 size-12 border bg-white" />
+              <CarouselNext className="right-3 size-12 border bg-white" />
             </>
           )}
         </Carousel>
@@ -93,14 +93,14 @@ export function ProductView({ p }: { p: Product }) {
       </div>
 
       <div>
-        <CarImage car={car} className={`relative z-10 mx-auto -mb-3 max-h-44 w-[68%] object-contain object-bottom ${car?.faces === "right" ? "drive-in-right" : "drive-in-left"}`} />
-        <div className="rounded-3xl bg-white p-5 pt-8 md:p-9 md:pt-11">
-        <h1 className="display text-[1.9rem] md:text-5xl">{title.replaceAll("-", "-\u2060")}</h1>
+        <CarImage car={car} className={`relative z-10 mx-auto -mb-3 max-h-40 w-[62%] max-sm:hidden object-contain object-bottom ${car?.faces === "right" ? "drive-in-right" : "drive-in-left"}`} />
+        <div className="rounded-3xl bg-white p-5 pt-6 md:p-9 md:pt-11">
+        <h1 className="display text-[1.7rem] md:text-4xl">{title.replaceAll("-", "-\u2060")}</h1>
         <p className="mt-2 text-lg text-muted-foreground">For {p.years} models{p.note && `, ${p.note.toLowerCase()}`}</p>
 
         <div className="mt-5 border-y py-5" aria-live="polite">
-          <p className="display text-5xl tabular-nums md:text-6xl">{rupees(v.price)}</p>
-          {saving > 0 && <p className="mt-3 flex flex-wrap items-center gap-3 text-lg">{rupees(v.online!)} online <span className="rounded-md bg-[#C6EE3D] px-2.5 py-0.5 font-bold">You save {rupees(saving)}</span></p>}
+          <p className="display text-[2.6rem] tabular-nums md:text-5xl">{rupees(v.price)}</p>
+          {saving > 0 && <p className="mt-3 flex flex-wrap items-center gap-x-3 text-lg">{rupees(v.online!)} online <span className="font-bold text-primary">You save {rupees(saving)}</span></p>}
         </div>
 
         {fits.length > 0 && (
@@ -112,9 +112,9 @@ export function ProductView({ p }: { p: Product }) {
             onPick={(f) => pick(find(v.fit, f))} />
         )}
 
-        <div className="mt-8 grid gap-3 sm:grid-cols-2">
-          <a href={order} target="_blank" rel="noopener" className={`${buy} h-14 px-6 text-lg`}>Order on WhatsApp</a>
-          <a href={p.link} target="_blank" rel="noopener" className="flex h-14 items-center justify-center rounded-2xl border-2 border-foreground px-6 text-lg font-bold hover:bg-muted">See online price</a>
+        <div className="mt-6 grid gap-3 lg:mt-8 lg:grid-cols-2">
+          <a href={order} target="_blank" rel="noopener" className={`${buy} h-14 px-6 text-lg max-lg:hidden`}>Order on WhatsApp</a>
+          <a href={p.link} target="_blank" rel="noopener" className="flex h-14 items-center justify-center rounded-xl border border-foreground px-6 text-lg font-semibold hover:bg-muted">See online price</a>
         </div>
         <p className="mt-3 text-sm text-muted-foreground">
           The online price link opens this product on GearGuard.{v.online ? ` We last checked their price on ${new Date(p.checked + "T00:00:00").toLocaleDateString("en-IN", { day: "numeric", month: "long", year: "numeric" })}.` : ""}
@@ -129,7 +129,7 @@ export function ProductView({ p }: { p: Product }) {
         </div>
       </div>
 
-      <div className="fixed inset-x-0 bottom-0 z-20 flex items-center gap-4 border-t bg-white px-4 py-2.5 pb-[max(0.625rem,env(safe-area-inset-bottom))] lg:hidden">
+      <div data-buy-bar className="fixed inset-x-0 bottom-0 z-20 flex items-center gap-4 border-t bg-white px-4 py-2.5 pb-[max(0.625rem,env(safe-area-inset-bottom))] lg:hidden">
         <p className="display text-2xl tabular-nums">{rupees(v.price)}</p>
         <a href={order} target="_blank" rel="noopener" className={`${buy} h-12 flex-1`}>Order on WhatsApp</a>
       </div>

@@ -40,26 +40,26 @@
 
 :root {
   --background: #ffffff;
-  --foreground: #140b0c;
+  --foreground: #16181b;
   --card: #ffffff;
-  --card-foreground: #1b1113;
+  --card-foreground: #16181b;
   --popover: #ffffff;
-  --popover-foreground: #1b1113;
+  --popover-foreground: #16181b;
   --primary: #b3171d;
   --primary-foreground: #ffffff;
-  --secondary: #f5f1f0;
-  --secondary-foreground: #1b1113;
-  --muted: #f5f1f0;
-  --muted-foreground: #6b5d5e;
-  --accent: #f5f1f0;
-  --accent-foreground: #1b1113;
+  --secondary: #eef0f2;
+  --secondary-foreground: #16181b;
+  --muted: #eef0f2;
+  --muted-foreground: #5a6068;
+  --accent: #eef0f2;
+  --accent-foreground: #16181b;
   --destructive: #b3171d;
-  --border: #ddd6d4;
-  --input: #cfc4c2;
+  --border: #dde0e4;
+  --input: #c3c8ce;
   --ring: #b3171d;
-  --stage: #140b0c;
-  --stage-line: #3b2629;
-  --stage-text: #cdbfc0;
+  --stage: #16181b;
+  --stage-line: #33373c;
+  --stage-text: #b9bec5;
   --whatsapp: #0f7a41;
   --radius: 0.75rem;
 }
@@ -77,6 +77,14 @@
   }
 }
 
+/* Product pages on phones have a fixed order bar; keep the end of the footer clear of it. */
+@media (width < 64rem) {
+  body:has([data-buy-bar]) footer {
+    padding-bottom: 4.5rem;
+    background: var(--stage);
+  }
+}
+
 @utility wrap {
   width: 100%;
   max-width: 1320px;
@@ -85,19 +93,16 @@
 }
 
 @utility display {
-  font-stretch: 122%;
-  font-weight: 800;
-  letter-spacing: -0.03em;
-  line-height: 0.98;
+  font-stretch: 112%;
+  font-weight: 700;
+  letter-spacing: -0.028em;
+  line-height: 1.04;
   text-wrap: balance;
 }
 
-@utility giant {
-  font-stretch: 125%;
-  font-weight: 900;
-  letter-spacing: -0.055em;
-  line-height: 0.82;
-  white-space: nowrap;
+/* The one backdrop: a light grey photo studio, brighter where the car stands. */
+@utility studio {
+  background: radial-gradient(70% 60% at 62% 52%, #fbfcfc, transparent) #e8ebee;
 }
 
 /* Room for the header, which sits on top of each page's first section. */
@@ -134,14 +139,12 @@
 }
 @keyframes drive-out-left { to { transform: translateX(-130vw); } }
 @keyframes drive-out-right { to { transform: translateX(130vw); } }
-@keyframes name-up { from { transform: translateY(105%); } }
 @keyframes traffic { to { transform: translateX(-50%); } }
 
 @utility drive-in-left { animation: drive-in-left 1s cubic-bezier(0.16, 0.84, 0.3, 1) both; }
 @utility drive-in-right { animation: drive-in-right 1s cubic-bezier(0.16, 0.84, 0.3, 1) both; }
 @utility drive-out-left { animation: drive-out-left 0.55s cubic-bezier(0.6, 0, 0.9, 0.4) both; }
 @utility drive-out-right { animation: drive-out-right 0.55s cubic-bezier(0.6, 0, 0.9, 0.4) both; }
-@utility name-up { animation: name-up 0.7s cubic-bezier(0.16, 1, 0.3, 1) both; }
 @utility traffic { animation: traffic 70s linear infinite; }
 
 @media (prefers-reduced-motion: reduce) {

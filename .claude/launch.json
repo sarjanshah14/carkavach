@@ -1,0 +1,1 @@
+{"version":"0.0.1","configurations":[{"name":"carkavach","runtimeExecutable":"python3","runtimeArgs":["-m","http.server","8123","--bind","127.0.0.1","--directory","out"],"port":8123}]}

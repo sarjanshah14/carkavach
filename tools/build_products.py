@@ -40,7 +40,14 @@ FIXES = {
 NAMES = {h: "VF6/VF7" for h in ("vinfast-vf6-car-touch-screen-infotainment-system-guard", "vinfast-vf6-car-touch-screen-infotainment-system-guard-1")}
 # Prices the owner set on 2026-12-21, after the list was printed. Remove these once a newer list has them.
 AC_PANEL_PRICE = 180  # every guard that covers only the AC panel
-PRICES = {"mahindra-xuv-400-instrument-cluster-mid-screen-guard-2025": 300}  # the list had 350 for Glossy and 300 for Matte
+PRICES = {
+    "mahindra-xuv-400-instrument-cluster-mid-screen-guard-2025": 300,  # the list had 350 for Glossy and 300 for Matte
+    "kia-syros-interior-precut-ppf-film-kit": 3500,
+    "mercedes-benz-eqs-interior-precut-ppf-film-kit": 6100,
+    "mahindra-be-6-interior-precut-ppf-film-full-kit": 4050,
+    "tata-punch-ev-full-interior-precut-ppf-film-kit": 3400,
+    "toyota-fortuner-interior-precut-ppf-full-kit": 3400,
+}
 
 
 def read_sheet(path):

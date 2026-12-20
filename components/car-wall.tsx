@@ -31,14 +31,14 @@ export function CarWall({ kinds, title }: { kinds: WallKind[]; title: string }) 
             </div>
           )}
         </div>
-        <div className="no-bar -mx-3 mt-2.5 flex gap-2 overflow-x-auto px-3 md:mt-6 md:mx-0 md:flex-wrap md:px-0" role="group" aria-label="Car company">
+        <div className="mt-2.5 flex flex-wrap gap-1.5 md:mt-6 md:gap-2" role="group" aria-label="Car company">
           <button className={pill} aria-pressed={!brand} onClick={() => setBrand("")}>All companies</button>
           {brands.map(([slug, name]) => <button key={slug} className={pill} aria-pressed={brand === slug} onClick={() => setBrand(slug)}>{name}</button>)}
         </div>
       </div>
       <ul className="wrap mt-3 grid grid-cols-3 gap-2 md:mt-6 md:gap-4 lg:grid-cols-4 xl:grid-cols-5">
         {shown.map((c, i) => (
-          <li key={c.href} className={open ? "" : i >= 15 ? "hidden" : ""}>
+          <li key={c.href} className={open || i < 9 ? "" : i < 15 ? "max-md:hidden" : "hidden"}>
             <Link href={c.href} className="group relative flex aspect-[1/1.1] flex-col overflow-hidden rounded-lg bg-muted p-2 md:rounded-2xl md:aspect-[1.08] md:p-5">
               <span className="text-[0.625rem] leading-tight text-muted-foreground md:text-sm">{c.brand}</span>
               <span className={`line-clamp-2 text-xs leading-tight font-semibold md:font-bold md:tracking-tight ${c.model.length > 12 ? "md:text-base" : "md:text-xl"}`}>{c.model}</span>

@@ -46,17 +46,11 @@ function group(list: Product[], slug: (p: Product) => string, name: (p: Product)
   }
   return [...map.values()];
 }
-export const brandsOf = (from: Kind | Product[]) =>
-  group(typeof from === "string" ? products.filter((p) => p.kind === from) : from, (p) => p.brandSlug, (p) => p.brand);
+export const brandsOf = (kind: Kind) =>
+  group(products.filter((p) => p.kind === kind), (p) => p.brandSlug, (p) => p.brand);
 export const carsOf = (list: Product[]) =>
   group(list, (p) => p.modelSlug, (p) => p.model).sort((a, b) => a.name.localeCompare(b.name));
 export const count = (n: number, word: string) => `${n} ${word}${n === 1 ? "" : "s"}`;
-
-/** One product per company first, so a row isn't twelve Mahindras. */
-export const mixed = (list: Product[]) => {
-  const firsts = list.filter((p, i) => list.findIndex((x) => x.brand === p.brand) === i);
-  return [...firsts, ...list.filter((p) => !firsts.includes(p))];
-};
 
 /** The car that stands for a company: the brightest one we have. */
 const STARS = ["hyundai--exter", "kia--sonet", "mahindra--thar-roxx", "mg--comet", "tata--punch-ev", "toyota--urban-cruiser-hyryder", "maruti-suzuki--grand-vitara"];

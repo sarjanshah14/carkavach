@@ -1,12 +1,10 @@
 import Image from "next/image";
 import Link from "next/link";
 import { CarWall } from "@/components/car-wall";
-import { Finder } from "@/components/finder";
 import { FilmReveal } from "@/components/film-reveal";
 import { ProductRow } from "@/components/product-row";
-import { ScreenOnly } from "@/components/screen-only";
 import { Showroom } from "@/components/showroom";
-import { carOf, KINDS, kindSlugs, lowest, mixed, products, rupees, wallOf } from "@/lib/shop";
+import { carOf, KINDS, kindSlugs, lowest, products, rupees, wallOf } from "@/lib/shop";
 
 const HERO = ["mahindra--thar-roxx", "hyundai--i20", "mahindra--be-6", "mahindra--xuv700", "mg--comet", "mahindra--xuv-3xo", "hyundai--creta", "hyundai--exter"];
 const from = (list: typeof products) => Math.min(...list.map((p) => lowest(p).price));
@@ -38,9 +36,6 @@ export default function Home() {
         </div>
       </Showroom>
 
-      <div className="md:hidden"><Finder /></div>
-
-      <ScreenOnly on="laptop">
       <section className="wrap mt-3 grid grid-cols-2 gap-2.5 md:mt-6 md:gap-5" aria-label="Choose a product">
         <Link href="/screen-guards/" className={`${door} bg-muted`}>
           <div className="relative z-10">
@@ -74,9 +69,8 @@ export default function Home() {
         <FilmReveal />
       </section>
 
-      <ProductRow title="Full interior PPF kits" href="/interior-ppf/" more="See all" items={mixed(products.filter((p) => p.kind === "ppf")).slice(0, 16)} />
+      <ProductRow title="Full interior PPF kits" href="/interior-ppf/" more="See all" items={pickKits()} />
       <ProductRow title="One combo, every screen" href="/screen-guards/" more="See all" items={products.filter((p) => p.kind === "screen" && p.parts.length > 1)} />
-      </ScreenOnly>
 
       <section className="mt-8 md:mt-24">
         <div className="wrap border-t pt-6 md:pt-20">
@@ -100,4 +94,11 @@ export default function Home() {
       </section>
     </>
   );
+}
+
+/** One kit per company first, so the row isn't twelve Mahindras. */
+function pickKits() {
+  const kits = products.filter((p) => p.kind === "ppf");
+  const firsts = kits.filter((p, i) => kits.findIndex((x) => x.brand === p.brand) === i);
+  return [...firsts, ...kits.filter((p) => !firsts.includes(p))].slice(0, 16);
 }

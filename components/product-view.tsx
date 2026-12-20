@@ -65,11 +65,10 @@ export function ProductView({ p }: { p: Product }) {
       <div className="lg:sticky lg:top-6 lg:self-start">
         <Carousel setApi={setApi} aria-label={`Photos of ${title}`} className="relative">
           <CarouselContent className="-ml-0">
-            {/* "-list" photos are small originals from the price list: never stretch them */}
             {p.images.map((file, i) => (
               <CarouselItem key={file} className="pl-0">
                 <Image src={`/products/${file}`} alt={`${title}, photo ${i + 1}`} width={1000} height={1000} priority={i === 0}
-                  className={`aspect-[6/5] w-full rounded-lg bg-white md:aspect-square md:rounded-3xl ${file.includes("-list") ? "object-scale-down" : "object-contain"}`} />
+                  className="aspect-[6/5] w-full rounded-lg bg-white object-contain md:aspect-square md:rounded-3xl" />
               </CarouselItem>
             ))}
             {!p.images.length && <CarouselItem className="pl-0"><div className="grid aspect-[6/5] place-items-center rounded-lg bg-muted text-muted-foreground">Photo coming soon</div></CarouselItem>}
@@ -87,7 +86,7 @@ export function ProductView({ p }: { p: Product }) {
             {p.images.map((file, i) => (
               <button key={file} onClick={() => api?.scrollTo(i)} aria-label={`Show photo ${i + 1}`} aria-current={i === slide}
                 className="size-13 shrink-0 overflow-hidden rounded-md border-2 md:size-20 md:rounded-xl border-transparent aria-[current=true]:border-foreground">
-                <Image src={`/products/${file}`} alt="" width={80} height={80} className="size-full bg-muted object-cover" />
+                <Image src={`/thumbs/${file}`} alt="" width={80} height={80} className="size-full bg-muted object-cover" />
               </button>
             ))}
           </div>

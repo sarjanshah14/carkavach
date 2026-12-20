@@ -3180,14 +3180,14 @@
   "variants": [
    {
     "finish": "Glossy",
-    "fit": "7\" for G \\ V",
+    "fit": "7\" for G, V",
     "price": 300,
     "online": 449,
     "image": "toyota-glanza-touch-screen-guard-2019-2022-3979041.webp"
    },
    {
     "finish": "Matte",
-    "fit": "7\" for G \\ V",
+    "fit": "7\" for G, V",
     "price": 300,
     "online": 449,
     "image": "toyota-glanza-touch-screen-guard-2019-2022-9872277.webp"
@@ -6045,28 +6045,28 @@
   "variants": [
    {
     "finish": "Glossy",
-    "fit": "7\" : Active, Onyx",
+    "fit": "7\" for Active, Onyx",
     "price": 300,
     "online": 449,
     "image": "skoda-kushaq-touch-screen-guard-2024-2025-8143213.webp"
    },
    {
     "finish": "Matte",
-    "fit": "7\" : Active, Onyx",
+    "fit": "7\" for Active, Onyx",
     "price": 300,
     "online": 549,
     "image": "skoda-kushaq-touch-screen-guard-2024-2025-8143213.webp"
    },
    {
     "finish": "Glossy",
-    "fit": "10\" : Ambition, Style, Monte Carlo",
+    "fit": "10\" for Ambition, Style, Monte Carlo",
     "price": 300,
     "online": 449,
     "image": "skoda-kushaq-touch-screen-guard-2024-2025-5684097.webp"
    },
    {
     "finish": "Matte",
-    "fit": "10\" : Ambition, Style, Monte Carlo",
+    "fit": "10\" for Ambition, Style, Monte Carlo",
     "price": 300,
     "online": 549,
     "image": "skoda-kushaq-touch-screen-guard-2024-2025-5684097.webp"
@@ -6220,28 +6220,28 @@
   "variants": [
    {
     "finish": "Glossy",
-    "fit": "7\" : Active",
+    "fit": "7\" for Active",
     "price": 300,
     "online": 449,
     "image": "skoda-kushaq-touch-screen-guard-2021-2023-9385025.webp"
    },
    {
     "finish": "Matte",
-    "fit": "7\" : Active",
+    "fit": "7\" for Active",
     "price": 300,
     "online": 449,
     "image": "skoda-kushaq-touch-screen-guard-2021-2023-9385025.webp"
    },
    {
     "finish": "Glossy",
-    "fit": "8\" : Ambition, Classic, Style",
+    "fit": "8\" for Ambition, Classic, Style",
     "price": 300,
     "online": 449,
     "image": "skoda-kushaq-touch-screen-guard-2021-2023-9738243.webp"
    },
    {
     "finish": "Matte",
-    "fit": "8\" : Ambition, Classic, Style",
+    "fit": "8\" for Ambition, Classic, Style",
     "price": 300,
     "online": 449,
     "image": "skoda-kushaq-touch-screen-guard-2021-2023-9738243.webp"
@@ -6277,28 +6277,28 @@
   "variants": [
    {
     "finish": "Glossy",
-    "fit": "7\" : Active",
+    "fit": "7\" for Active",
     "price": 300,
     "online": 449,
     "image": "skoda-slavia-touch-screen-guard-2021-2022-4854100.webp"
    },
    {
     "finish": "Glossy",
-    "fit": "10\" : Ambition, Style",
+    "fit": "10\" for Ambition, Style",
     "price": 300,
     "online": 449,
     "image": "skoda-slavia-touch-screen-guard-2021-2022-7799532.webp"
    },
    {
     "finish": "Matte",
-    "fit": "7\" : Active",
+    "fit": "7\" for Active",
     "price": 300,
     "online": 449,
     "image": "skoda-slavia-touch-screen-guard-2021-2022-4854100.webp"
    },
    {
     "finish": "Matte",
-    "fit": "10\" : Ambition, Style",
+    "fit": "10\" for Ambition, Style",
     "price": 300,
     "online": 449,
     "image": "skoda-slavia-touch-screen-guard-2021-2022-8301513.webp"
@@ -6821,7 +6821,7 @@
   "variants": [
    {
     "finish": "",
-    "fit": "Default Title",
+    "fit": "",
     "price": 720,
     "online": 1299,
     "image": null
@@ -6856,7 +6856,7 @@
   "variants": [
    {
     "finish": "",
-    "fit": "Default Title",
+    "fit": "",
     "price": 720,
     "online": 1299,
     "image": null
@@ -6890,7 +6890,7 @@
   "variants": [
    {
     "finish": "",
-    "fit": "Default Title",
+    "fit": "",
     "price": 720,
     "online": 1599,
     "image": null
@@ -6926,7 +6926,7 @@
   "variants": [
    {
     "finish": "",
-    "fit": "Default Title",
+    "fit": "",
     "price": 720,
     "online": 1299,
     "image": null
@@ -6962,7 +6962,7 @@
   "variants": [
    {
     "finish": "",
-    "fit": "Default Title",
+    "fit": "",
     "price": 720,
     "online": 1299,
     "image": null
@@ -6998,7 +6998,7 @@
   "variants": [
    {
     "finish": "",
-    "fit": "Default Title",
+    "fit": "",
     "price": 720,
     "online": 1299,
     "image": null
@@ -7034,7 +7034,7 @@
   "variants": [
    {
     "finish": "",
-    "fit": "Default Title",
+    "fit": "",
     "price": 720,
     "online": 1299,
     "image": null
@@ -7070,7 +7070,7 @@
   "variants": [
    {
     "finish": "",
-    "fit": "Default Title",
+    "fit": "",
     "price": 720,
     "online": 1299,
     "image": null
@@ -7106,7 +7106,7 @@
   "variants": [
    {
     "finish": "",
-    "fit": "Default Title",
+    "fit": "",
     "price": 720,
     "online": 1299,
     "image": null

@@ -116,9 +116,11 @@ def finish_of(text):
 
 def fit_of(title):
     """The option text without the finish: screen size and trims."""
+    if title == "Default Title":  # the store's name for "no options"
+        return ""
     t = re.sub(r"\b(glossy|matte|clear|frosted)\b", "", title, flags=re.I)
-    t = re.sub(r'\s*"?\s*-?inch(?:es)?\b:?', '"', t, flags=re.I)
-    t = re.sub(r"\s*[/|]\s*", ", ", t)
+    t = re.sub(r'\s*"?\s*-?inch(?:es)?\b(?:\s*:)?', '"', t, flags=re.I)
+    t = re.sub(r"\s*[/|\\]\s*", ", ", t)
     t = re.sub(r'(\d)"\s*(?:-\s*|,\s*)?(?=[A-Z])', r'\1" for ', t)
     t = re.sub(r"Full Screen\s*-\s*", "Full screen for ", t)
     t = re.sub(r"(?:,\s*)+", ", ", t).strip(" ,-")
@@ -232,6 +234,7 @@ def make(kind, handle, rows, catalog, galleries):
 def selfcheck():
     assert fit_of('8"inch - HTK / HTK+ / Glossy') == '8" for HTK, HTK+', fit_of('8"inch - HTK / HTK+ / Glossy')
     assert parts_of("Hyundai Tucson Instrument Cluster MID Touch Screen Guard") == ["Instrument cluster"]
+    assert fit_of('7"inch : Active / Onyx / Matte') == '7" for Active, Onyx' and fit_of("Default Title") == ""
     assert [years_of(t) for t in ("EV6 [2023-2025]", "Scorpio N [2022-26]", "Venue [2026]", "XUV 500")] == ["2023–2025", "2022–2026", "2026", ""]
     assert parts_of("Kia Sonet AC Vent Screen Guard") == ["AC panel"]
     assert len(parts_of('Kia Sonet Touch Screen Guard Bundle ( 10.25"inch + MID + AC)')) == 3

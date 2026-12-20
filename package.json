@@ -7,7 +7,7 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
-    "products": "python3 tools/build_products.py"
+    "products": "python3 tools/build_products.py && python3 tools/price_list.py"
   },
   "dependencies": {
     "@base-ui/react": "^1.10.0",

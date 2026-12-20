@@ -25,6 +25,8 @@ FIXES = {
     "maruti-suzuki-vitara-brezza-accessories-touch-screen-guard": ("Vitara Brezza", ""),  # listed as Grand Vitara
     "skoda-superb-accessories-touch-screen-guard": ("Superb", ""),  # listed as Slavia
     "bmw-xm-full-touch-screen-infotainment-system-screen-guard": ("XM", ""),  # listed as X3
+    "vinfast-vf6-car-touch-screen-infotainment-system-guard": ("VF7", ""),  # listed as VF6
+    "mahindra-bolero-neo-plus-car-accessories-9inch-touch-system-guard": ("Bolero Neo Plus", ""),  # listed as Bolero Neo
     "urban-cruiser-2023-screen-protector": ("Urban Cruiser", "2023"),
     "citroen-c3-2023": ("C3", "2023–2025"),
     "mahindra-scorpio-n-facelift-screen-guard-2026": ("Scorpio-N Facelift", ""),

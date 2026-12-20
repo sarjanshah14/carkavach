@@ -8,10 +8,10 @@ import { rupees, type Car } from "@/lib/shop";
 
 export type ShowroomCar = { car: Car; brand: string; model: string; offers: { name: string; href: string; price: number }[] };
 
-const SIZES = "(min-width: 1024px) 740px, 60vw";
+const SIZES = "(min-width: 1024px) 740px, (min-width: 768px) 60vw, 1px";
 const FILL = "absolute inset-0 size-full object-contain object-bottom";
 
-/** The message on one side, a car driving into the studio on the other. Tap or swipe to change the car. */
+/** The message on one side, a car driving into the studio on the other. Phones show only the message. */
 export function Showroom({ cars, children }: { cars: ShowroomCar[]; children: React.ReactNode }) {
   const [{ now, before }, setShow] = useState<{ now: number; before: number | null }>({ now: 0, before: null });
   const [playing, setPlaying] = useState(true);
@@ -39,7 +39,7 @@ export function Showroom({ cars, children }: { cars: ShowroomCar[]; children: Re
       <div className="wrap grid items-center gap-x-16 gap-y-2 pb-2.5 lg:gap-y-5 lg:min-h-[min(calc(100svh-6.5rem),46rem)] lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] lg:pb-12">
         <div className="relative z-10 pt-3.5 lg:pt-0">{children}</div>
 
-        <div className="min-w-0">
+        <div className="min-w-0 max-md:hidden">
           <div className="max-lg:grid max-lg:grid-cols-[minmax(0,1.35fr)_minmax(0,1fr)] max-lg:items-center max-lg:gap-4">
           <div className="relative mx-auto aspect-[1.8/1] max-h-[46svh] w-full touch-pan-y lg:aspect-[2/1]"
             onTouchStart={(e) => { touch.current = e.touches[0].clientX; }}

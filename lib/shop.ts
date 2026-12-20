@@ -46,8 +46,8 @@ function group(list: Product[], slug: (p: Product) => string, name: (p: Product)
   }
   return [...map.values()];
 }
-export const brandsOf = (kind: Kind) =>
-  group(products.filter((p) => p.kind === kind), (p) => p.brandSlug, (p) => p.brand);
+export const brandsOf = (from: Kind | Product[]) =>
+  group(typeof from === "string" ? products.filter((p) => p.kind === from) : from, (p) => p.brandSlug, (p) => p.brand);
 export const carsOf = (list: Product[]) =>
   group(list, (p) => p.modelSlug, (p) => p.model).sort((a, b) => a.name.localeCompare(b.name));
 export const count = (n: number, word: string) => `${n} ${word}${n === 1 ? "" : "s"}`;

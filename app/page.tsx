@@ -1,7 +1,9 @@
 import Image from "next/image";
 import Link from "next/link";
 import { CarWall } from "@/components/car-wall";
+import { Finder } from "@/components/finder";
 import { FilmReveal } from "@/components/film-reveal";
+import { LaptopOnly } from "@/components/laptop-only";
 import { ProductRow } from "@/components/product-row";
 import { Showroom } from "@/components/showroom";
 import { carOf, KINDS, kindSlugs, lowest, products, rupees, wallOf } from "@/lib/shop";
@@ -36,6 +38,9 @@ export default function Home() {
         </div>
       </Showroom>
 
+      <div className="md:hidden"><Finder /></div>
+
+      <LaptopOnly>
       <section className="wrap mt-3 grid grid-cols-2 gap-2.5 md:mt-6 md:gap-5" aria-label="Choose a product">
         <Link href="/screen-guards/" className={`${door} bg-muted`}>
           <div className="relative z-10">
@@ -92,6 +97,7 @@ export default function Home() {
           </ol>
         </div>
       </section>
+      </LaptopOnly>
     </>
   );
 }

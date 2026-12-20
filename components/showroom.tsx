@@ -36,7 +36,7 @@ export function Showroom({ cars, children }: { cars: ShowroomCar[]; children: Re
 
   return (
     <section className="studio under-header overflow-hidden">
-      <div className="wrap grid items-center gap-x-10 gap-y-2 pb-2.5 lg:gap-y-5 lg:min-h-[min(calc(100svh-6.5rem),46rem)] lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] lg:pb-12">
+      <div className="wrap grid items-center gap-x-16 gap-y-2 pb-2.5 lg:gap-y-5 lg:min-h-[min(calc(100svh-6.5rem),46rem)] lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] lg:pb-12">
         <div className="relative z-10 pt-3.5 lg:pt-0">{children}</div>
 
         <div className="min-w-0">
@@ -45,9 +45,14 @@ export function Showroom({ cars, children }: { cars: ShowroomCar[]; children: Re
             onTouchStart={(e) => { touch.current = e.touches[0].clientX; }}
             onTouchEnd={(e) => { const d = e.changedTouches[0].clientX - touch.current; if (Math.abs(d) > 40) go((now + (d < 0 ? 1 : cars.length - 1)) % cars.length); }}>
             <div className="absolute inset-x-[8%] -bottom-1 h-[8%] rounded-[50%] bg-foreground/35 blur-lg" aria-hidden="true" />
-            {leaving && <CarImage key={`out-${leaving.key}-${now}`} car={leaving} sizes={SIZES} priority className={`max-lg:hidden ${FILL} ${leaving.faces === "right" ? "drive-out-right" : "drive-out-left"}`} />}
-            <CarImage key={car.key} car={car} alt={`${brand} ${model}`} sizes={SIZES} priority
-              className={`${FILL} ${before === null ? "" : car.faces === "right" ? "lg:drive-in-right" : "lg:drive-in-left"}`} />
+            {/* Soft left edge in the gap beside the headline: cars vanish into it and appear from it, never behind the words. */}
+            <div className="pointer-events-none absolute inset-0 lg:-inset-y-4 lg:-right-[60vw] lg:-left-16 lg:[mask-image:linear-gradient(to_right,transparent,black_4rem)]">
+              <div className="absolute inset-0 lg:inset-y-4 lg:right-[60vw] lg:left-16">
+                {leaving && <CarImage key={`out-${leaving.key}-${now}`} car={leaving} sizes={SIZES} priority className={`max-lg:hidden ${FILL} ${leaving.faces === "right" ? "drive-out-right" : "drive-out-left"}`} />}
+                <CarImage key={car.key} car={car} alt={`${brand} ${model}`} sizes={SIZES} priority
+                  className={`${FILL} ${before === null ? "" : car.faces === "right" ? "lg:drive-in-right" : "lg:drive-in-left"}`} />
+              </div>
+            </div>
           </div>
 
           <div className="lg:mt-7 lg:flex lg:flex-wrap lg:items-baseline lg:justify-between lg:gap-x-6">

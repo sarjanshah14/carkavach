@@ -8,7 +8,7 @@ import { rupees, type Car } from "@/lib/shop";
 export type WallCar = { car?: Car; photo: string; brand: string; brandSlug: string; model: string; href: string; from: number };
 export type WallKind = { slug: string; name: string; cars: WallCar[] };
 
-const pill = "shrink-0 cursor-pointer min-h-9 rounded-full border border-input px-3.5 text-[0.8125rem] font-medium md:min-h-11 md:px-5 md:text-base whitespace-nowrap hover:border-foreground aria-pressed:border-foreground aria-pressed:bg-foreground aria-pressed:text-white";
+const pill = "shrink-0 cursor-pointer min-h-9 rounded-full border border-input px-3.5 text-[0.8125rem] font-medium md:min-h-11 md:px-5 md:text-base whitespace-nowrap hover:border-foreground aria-pressed:border-foreground aria-pressed:bg-foreground aria-pressed:text-background";
 
 /** Every car in the same studio light, filtered by product and company. */
 export function CarWall({ kinds, title }: { kinds: WallKind[]; title: string }) {

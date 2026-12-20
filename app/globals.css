@@ -62,6 +62,34 @@
   --stage-text: #b9bec5;
   --whatsapp: #0f7a41;
   --radius: 0.75rem;
+  --studio: #e8ebee;
+  --studio-light: #fbfcfc;
+  color-scheme: light;
+}
+
+.dark {
+  --background: #0f1113;
+  --foreground: #f1f3f5;
+  --card: #1b1e22;
+  --card-foreground: #f1f3f5;
+  --popover: #1b1e22;
+  --popover-foreground: #f1f3f5;
+  --primary: #ff7a7a;
+  --primary-foreground: #16181b;
+  --secondary: #24282d;
+  --secondary-foreground: #f1f3f5;
+  --muted: #2b3036;
+  --muted-foreground: #a5acb4;
+  --accent: #24282d;
+  --accent-foreground: #f1f3f5;
+  --destructive: #ff7a7a;
+  --border: #2c3136;
+  --input: #474e56;
+  --ring: #ff7a7a;
+  --stage: #1b1e22;
+  --studio: #15181b;
+  --studio-light: #4a525b;
+  color-scheme: dark;
 }
 
 
@@ -104,9 +132,9 @@
   text-wrap: balance;
 }
 
-/* The one backdrop: a light grey photo studio, brighter where the car stands. */
+/* The one backdrop: a grey photo studio, light or dark, brighter where the car stands. */
 @utility studio {
-  background: radial-gradient(70% 60% at 62% 52%, #fbfcfc, transparent) #e8ebee;
+  background: radial-gradient(70% 60% at 62% 52%, var(--studio-light), transparent) var(--studio);
 }
 
 /* Room for the header, which sits on top of each page's first section on larger screens. */

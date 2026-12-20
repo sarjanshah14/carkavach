@@ -12,7 +12,7 @@ export function SiteFooter() {
             <p className="mt-1">Send us the model and year. We will check if a guard or kit is made for it.</p>
           </div>
           <a href={whatsapp("Hi CarKavach, I can't find my car on your website. My car is: ")} target="_blank" rel="noopener"
-            className="flex h-11 items-center rounded-lg bg-white px-5 font-semibold text-foreground hover:bg-white/85 max-sm:w-full max-sm:justify-center md:h-13 md:rounded-xl md:px-7">
+            className="flex h-11 items-center rounded-lg bg-white px-5 font-semibold text-stage hover:bg-white/85 max-sm:w-full max-sm:justify-center md:h-13 md:rounded-xl md:px-7">
             Ask on WhatsApp
           </a>
         </div>

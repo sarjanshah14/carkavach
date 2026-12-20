@@ -44,7 +44,7 @@ export function Showroom({ cars, children }: { cars: ShowroomCar[]; children: Re
           <div className="relative mx-auto aspect-[1.8/1] max-h-[46svh] w-full touch-pan-y lg:aspect-[2/1]"
             onTouchStart={(e) => { touch.current = e.touches[0].clientX; }}
             onTouchEnd={(e) => { const d = e.changedTouches[0].clientX - touch.current; if (Math.abs(d) > 40) go((now + (d < 0 ? 1 : cars.length - 1)) % cars.length); }}>
-            <div className="absolute inset-x-[8%] -bottom-1 h-[8%] rounded-[50%] bg-foreground/35 blur-lg" aria-hidden="true" />
+            <div className="absolute inset-x-[8%] -bottom-1 h-[8%] rounded-[50%] bg-black/35 dark:bg-black/70 blur-lg" aria-hidden="true" />
             {/* Soft left edge in the gap beside the headline: cars vanish into it and appear from it, never behind the words. */}
             <div className="pointer-events-none absolute inset-0 lg:-inset-y-4 lg:-right-[60vw] lg:-left-16 lg:[mask-image:linear-gradient(to_right,transparent,black_4rem)]">
               <div className="absolute inset-0 lg:inset-y-4 lg:right-[60vw] lg:left-16">
@@ -72,13 +72,13 @@ export function Showroom({ cars, children }: { cars: ShowroomCar[]; children: Re
               {cars.map((c, i) => (
                 <li key={c.car.key} className="shrink-0">
                   <button onClick={() => go(i)} aria-label={`Show ${c.brand} ${c.model}`} aria-pressed={i === now}
-                    className="grid h-11 w-16 place-items-center lg:h-14 lg:w-19 rounded-lg px-1.5 opacity-60 transition-opacity hover:opacity-100 aria-pressed:bg-white aria-pressed:opacity-100">
+                    className="grid h-11 w-16 place-items-center lg:h-14 lg:w-19 rounded-lg px-1.5 opacity-60 transition-opacity hover:opacity-100 aria-pressed:bg-card aria-pressed:opacity-100">
                     <CarImage car={c.car} sizes="80px" className="max-h-8 w-full object-contain lg:max-h-11" />
                   </button>
                 </li>
               ))}
             </ul>
-            <button onClick={() => setPlaying(!playing)} aria-label={playing ? "Pause the cars" : "Play the cars"} className="hidden size-11 shrink-0 lg:grid place-items-center rounded-full hover:bg-white">
+            <button onClick={() => setPlaying(!playing)} aria-label={playing ? "Pause the cars" : "Play the cars"} className="hidden size-11 shrink-0 lg:grid place-items-center rounded-full hover:bg-card">
               {playing ? <PauseIcon className="size-4" /> : <PlayIcon className="size-4" />}
             </button>
           </div>

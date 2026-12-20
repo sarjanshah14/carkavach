@@ -14,7 +14,7 @@ export function FilmReveal() {
         <Image src="/hero/cabin-film.webp" alt="The same cabin with the film-covered parts shown in blue" fill className="object-cover object-bottom" />
       </div>
       <div className="pointer-events-none absolute inset-y-0 w-1 -translate-x-1/2 bg-white" style={{ left: `${x}%` }}>
-        <span className="absolute top-1/2 left-1/2 grid size-10 -translate-1/2 place-items-center rounded-full bg-white text-foreground md:size-14"><MoveHorizontalIcon className="size-5 md:size-6" /></span>
+        <span className="absolute top-1/2 left-1/2 grid size-10 -translate-1/2 place-items-center rounded-full bg-white text-stage md:size-14"><MoveHorizontalIcon className="size-5 md:size-6" /></span>
       </div>
       <input type="range" min={0} max={100} value={x} onChange={(e) => setX(Number(e.target.value))} aria-label="Slide to show the film"
         className="absolute inset-0 size-full cursor-ew-resize touch-pan-y opacity-0" />

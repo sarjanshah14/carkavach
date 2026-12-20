@@ -27,7 +27,7 @@ export function Listing({ kind, brand, car }: { kind: KindSlug; brand: string; c
             <span className="display mt-0.5 block text-xl md:mt-2 md:max-w-[11ch] md:text-[min(5.6vw,5.2rem)]">{chosen ? title.replaceAll("-", "\u2060-\u2060") : title}</span>
           </h1>
           {picture && <div className="relative w-32 shrink-0 md:w-[50%]">
-            <div className="absolute inset-x-[6%] -bottom-1 h-[9%] rounded-[50%] bg-foreground/35 blur-sm md:blur-lg" aria-hidden="true" />
+            <div className="absolute inset-x-[6%] -bottom-1 h-[9%] rounded-[50%] bg-black/35 dark:bg-black/70 blur-sm md:blur-lg" aria-hidden="true" />
             <CarImage key={picture.key} car={picture} alt={chosen ? `${b.name} ${title}` : ""} priority sizes="(min-width: 768px) 620px, 128px" className={`relative max-h-20 md:max-h-[20rem] w-full object-contain object-bottom ${picture.faces === "right" ? "md:drive-in-right" : "md:drive-in-left"}`} />
           </div>}
         </div>
@@ -54,9 +54,9 @@ export function Listing({ kind, brand, car }: { kind: KindSlug; brand: string; c
         <p className="mb-3 text-xs text-muted-foreground md:mb-6 md:text-base">{count(items.length, "product")}. Match the year of your car before you order.</p>
         <ProductGrid items={items} />
         {cross && cross.length > 0 && (
-          <Link href={`/${other}/${brand}/${car}/`} className="group mt-8 flex items-center justify-between gap-4 rounded-xl bg-foreground p-4 md:mt-16 md:rounded-3xl text-white md:p-10">
+          <Link href={`/${other}/${brand}/${car}/`} className="group mt-8 flex items-center justify-between gap-4 rounded-xl bg-stage p-4 md:mt-16 md:rounded-3xl text-white md:p-10">
             <span className="text-sm font-semibold md:display md:text-4xl">{KINDS[other].name} for your {title}</span>
-            <span className="shrink-0 rounded-lg bg-white px-3 py-2 text-[0.8125rem] font-semibold md:rounded-xl md:px-5 md:py-3 md:text-lg text-foreground">From {rupees(Math.min(...cross.map((p) => lowest(p).price)))}</span>
+            <span className="shrink-0 rounded-lg bg-white px-3 py-2 text-[0.8125rem] font-semibold md:rounded-xl md:px-5 md:py-3 md:text-lg text-stage">From {rupees(Math.min(...cross.map((p) => lowest(p).price)))}</span>
           </Link>
         )}
       </div>

@@ -1,15 +1,16 @@
 import Link from "next/link";
 import { SearchIcon } from "lucide-react";
 import { Logo } from "@/components/logo";
+import { ThemeToggle } from "@/components/theme-toggle";
 import { KINDS, kindSlugs } from "@/lib/shop";
 
 /** Phones: one slim bar that stays at the top. Larger screens: sits on top of the first section. */
 export function SiteHeader() {
   return (
-    <header className="inset-x-0 top-0 z-30 max-md:sticky max-md:border-b max-md:bg-white md:absolute">
-      <div className="wrap flex items-center gap-3 py-2 md:gap-x-8 md:pt-5">
+    <header className="inset-x-0 top-0 z-30 max-md:sticky max-md:border-b max-md:bg-background md:absolute">
+      <div className="wrap flex items-center gap-2.5 py-2 md:gap-x-8 md:pt-5">
         <Link href="/" aria-label="CarKavach home" className="shrink-0 rounded-md"><Logo /></Link>
-        <form action="/search/" role="search" className="flex h-10 min-w-0 flex-1 overflow-hidden rounded-lg border border-input bg-white focus-within:border-foreground md:mx-auto md:h-12 md:max-w-xl md:rounded-full md:border-foreground/25">
+        <form action="/search/" role="search" className="flex h-10 min-w-0 flex-1 overflow-hidden rounded-lg border border-input bg-card focus-within:border-foreground md:mx-auto md:h-12 md:max-w-xl md:rounded-full md:border-foreground/25">
           <label htmlFor="q" className="sr-only">Search by car</label>
           {/* 16px text: iPhones zoom the page when a smaller field is tapped */}
           <input id="q" name="q" type="search" placeholder="Search your car" autoComplete="off"
@@ -19,6 +20,7 @@ export function SiteHeader() {
         <nav aria-label="Products" className="hidden gap-7 font-semibold md:flex">
           {kindSlugs.map((k) => <Link key={k} href={`/${k}/`} className="py-3 decoration-2 underline-offset-8 hover:underline">{KINDS[k].name}</Link>)}
         </nav>
+        <ThemeToggle />
       </div>
     </header>
   );

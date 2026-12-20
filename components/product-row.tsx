@@ -6,7 +6,7 @@ import { Carousel, CarouselContent, CarouselItem, CarouselNext, CarouselPrevious
 import type { Product } from "@/lib/shop";
 
 export function ProductRow({ title, href, more, items }: { title: string; href?: string; more?: string; items: Product[] }) {
-  const arrow = "static inset-auto my-0 hidden size-12 translate-none border bg-white md:inline-flex";
+  const arrow = "static inset-auto my-0 hidden size-12 translate-none border bg-card dark:bg-card md:inline-flex";
   return (
     <section className="wrap mt-8 md:mt-24">
       <Carousel opts={{ align: "start", slidesToScroll: "auto" }} aria-label={title}>

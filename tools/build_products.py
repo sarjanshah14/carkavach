@@ -36,6 +36,11 @@ FIXES = {
     "aftermarket-blaupunkt-key-largo-970-10-1-android-car-radio-stereo-touch-screen-guard-2023-2026": ("Blaupunkt Key Largo 970", ""),
     "blaupunkt-san-marcos-370-accessories-touch-screen-guard-after-market": ("Blaupunkt San Marcos 370", ""),
 }
+# Both cars have the same screen, so either guard fits both. Each keeps its own page under its own car.
+NAMES = {h: "VF6/VF7" for h in ("vinfast-vf6-car-touch-screen-infotainment-system-guard", "vinfast-vf6-car-touch-screen-infotainment-system-guard-1")}
+# Prices the owner set on 2026-12-21, after the list was printed. Remove these once a newer list has them.
+AC_PANEL_PRICE = 180  # every guard that covers only the AC panel
+PRICES = {"mahindra-xuv-400-instrument-cluster-mid-screen-guard-2025": 300}  # the list had 350 for Glossy and 300 for Matte
 
 
 def read_sheet(path):
@@ -199,11 +204,11 @@ def make(kind, handle, rows, catalog, galleries):
         images += own
         variants.append({"finish": finish_of(v["title"]) if kind == "screen" else "",
                          "fit": fit_of(v["title"]) if kind == "screen" else "",
-                         "price": round(float(row["Price"])),
+                         "price": AC_PANEL_PRICE if parts == ["AC panel"] else PRICES.get(handle, round(float(row["Price"]))),
                          "online": v["price"]["amount"] // 100 if v.get("price") else None,
                          "image": own[0] if own else None})
     variants = [v for i, v in enumerate(variants) if v not in variants[:i]]  # rows the list repeats word for word
-    name = " ".join(x for x in (brand, model, version) if x)
+    name = " ".join(x for x in (brand, NAMES.get(handle, model), version) if x)
     if kind == "ppf":
         what = "full interior PPF kit"
     elif len(parts) > 1:

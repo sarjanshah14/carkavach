@@ -1442,28 +1442,28 @@
    {
     "finish": "Glossy",
     "fit": "8\" for S(O)",
-    "price": 300,
+    "price": 180,
     "online": 299,
     "image": "compatible-screen-protector-9601519.webp"
    },
    {
     "finish": "Glossy",
     "fit": "Full screen for SX, SX TECH, SX(O)",
-    "price": 300,
+    "price": 180,
     "online": 299,
     "image": "hyundai-creta-facelift-ac-vent-screen-guard-2024-2025-2680775.webp"
    },
    {
     "finish": "Matte",
     "fit": "8\" for S(O)",
-    "price": 300,
+    "price": 180,
     "online": 499,
     "image": "compatible-screen-protector-9601519.webp"
    },
    {
     "finish": "Matte",
     "fit": "Full screen for SX, SX TECH, SX(O)",
-    "price": 300,
+    "price": 180,
     "online": 499,
     "image": "hyundai-creta-facelift-ac-vent-screen-guard-2024-2025-2680775.webp"
    }
@@ -1693,14 +1693,14 @@
    {
     "finish": "Glossy",
     "fit": "",
-    "price": 300,
+    "price": 180,
     "online": 299,
     "image": "hyundai-alcazar-ac-vent-screen-guard-2021-2024-3002763.webp"
    },
    {
     "finish": "Matte",
     "fit": "",
-    "price": 300,
+    "price": 180,
     "online": 299,
     "image": "compatible-screen-protector-for-alcazar-3183070.webp"
    }
@@ -2054,7 +2054,7 @@
    {
     "finish": "Glossy",
     "fit": "",
-    "price": 300,
+    "price": 180,
     "online": 299,
     "image": null
    }
@@ -4054,7 +4054,7 @@
    {
     "finish": "Glossy",
     "fit": "",
-    "price": 350,
+    "price": 300,
     "online": 449,
     "image": "mahindra-xuv-400-ev-instrument-cluster-mid-screen-guard-2024-4969293.webp"
    },
@@ -4318,7 +4318,7 @@
    {
     "finish": "Glossy",
     "fit": "",
-    "price": 300,
+    "price": 180,
     "online": 499,
     "image": null
    }
@@ -4551,7 +4551,7 @@
    {
     "finish": "Glossy",
     "fit": "",
-    "price": 300,
+    "price": 180,
     "online": 299,
     "image": null
    }
@@ -5632,14 +5632,14 @@
    {
     "finish": "Glossy",
     "fit": "",
-    "price": 300,
+    "price": 180,
     "online": 299,
     "image": "maruti-suzuki-fronx-ac-panel-screen-guard-2023-2025-8634413.webp"
    },
    {
     "finish": "Matte",
     "fit": "",
-    "price": 300,
+    "price": 180,
     "online": 499,
     "image": "maruti-suzuki-fronx-ac-panel-screen-guard-2023-2025-8634413.webp"
    }
@@ -5674,14 +5674,14 @@
    {
     "finish": "Glossy",
     "fit": "",
-    "price": 300,
+    "price": 180,
     "online": 299,
     "image": "compatible-screen-protector-for-brezza-4047228.webp"
    },
    {
     "finish": "Matte",
     "fit": "",
-    "price": 300,
+    "price": 180,
     "online": 499,
     "image": "compatible-screen-protector-for-brezza-4047228.webp"
    }
@@ -5712,14 +5712,14 @@
    {
     "finish": "Glossy",
     "fit": "",
-    "price": 300,
+    "price": 180,
     "online": 299,
     "image": "maruti-suzuki-baleno-ac-panel-screen-guard-2022-2026-9492001.webp"
    },
    {
     "finish": "Matte",
     "fit": "",
-    "price": 300,
+    "price": 180,
     "online": 299,
     "image": "compatible-screen-protector-for-baleno-4303197.webp"
    }
@@ -5753,14 +5753,14 @@
    {
     "finish": "Glossy",
     "fit": "",
-    "price": 300,
+    "price": 180,
     "online": 299,
     "image": "compatible-screen-protector-for-dzire-2524344.webp"
    },
    {
     "finish": "Matte",
     "fit": "",
-    "price": 300,
+    "price": 180,
     "online": 499,
     "image": "compatible-screen-protector-for-dzire-2524344.webp"
    }
@@ -7404,7 +7404,7 @@
   "model": "VF6",
   "modelSlug": "vf6",
   "years": "2025–2026",
-  "name": "VinFast VF6",
+  "name": "VinFast VF6/VF7",
   "size": "",
   "what": "touch screen guard",
   "parts": [
@@ -7438,7 +7438,7 @@
   "model": "VF7",
   "modelSlug": "vf7",
   "years": "2025–2026",
-  "name": "VinFast VF7",
+  "name": "VinFast VF6/VF7",
   "size": "",
   "what": "touch screen guard",
   "parts": [

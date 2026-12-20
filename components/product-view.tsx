@@ -56,7 +56,7 @@ export function ProductView({ p }: { p: Product }) {
   const buy = "flex items-center justify-center rounded-xl bg-whatsapp font-semibold text-white hover:bg-[#0b6133]";
 
   const specs = [
-    ["Fits", [`${p.brand} ${p.model}`, p.years].filter(Boolean).join(", ")], ["Covers", p.parts.join(", ")], ["Version", v.fit || p.size && `${p.size} screen`],
+    ["Fits", [p.name, p.years].filter(Boolean).join(", ")], ["Covers", p.parts.join(", ")], ["Version", v.fit || p.size && `${p.size} screen`],
     ["Finish", v.finish], ["Car type", p.note],
   ].filter(([, text]) => text);
 

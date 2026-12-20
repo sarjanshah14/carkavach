@@ -26,10 +26,10 @@ export function Listing({ kind, brand, car }: { kind: KindSlug; brand: string; c
             <span className="block text-xs font-medium text-muted-foreground md:text-xl">{KINDS[kind].name} for your {chosen && b.name}</span>
             <span className="display mt-0.5 block text-xl md:mt-2 md:max-w-[11ch] md:text-[min(5.6vw,5.2rem)]">{chosen ? title.replaceAll("-", "\u2060-\u2060") : title}</span>
           </h1>
-          <div className={`relative w-32 shrink-0 ${picture?.soft ? "md:w-[36%]" : "md:w-[50%]"}`}>
+          {picture && <div className="relative w-32 shrink-0 md:w-[50%]">
             <div className="absolute inset-x-[6%] -bottom-1 h-[9%] rounded-[50%] bg-foreground/35 blur-sm md:blur-lg" aria-hidden="true" />
-            <CarImage key={picture?.key} car={picture} alt={chosen ? `${b.name} ${title}` : ""} priority sizes="(min-width: 768px) 620px, 128px" className={`relative max-h-20 md:max-h-[20rem] w-full object-contain object-bottom ${picture?.faces === "right" ? "md:drive-in-right" : "md:drive-in-left"}`} />
-          </div>
+            <CarImage key={picture.key} car={picture} alt={chosen ? `${b.name} ${title}` : ""} priority sizes="(min-width: 768px) 620px, 128px" className={`relative max-h-20 md:max-h-[20rem] w-full object-contain object-bottom ${picture.faces === "right" ? "md:drive-in-right" : "md:drive-in-left"}`} />
+          </div>}
         </div>
       </section>
 

@@ -12,7 +12,7 @@ export type Product = {
 export const products = data as Product[];
 
 /** A cut-out picture of each car, and which way it faces. */
-export type Car = { key: string; w: number; h: number; faces: string; soft?: number }; // soft: made from a small photo, keep it small
+export type Car = { key: string; w: number; h: number; faces: string };
 const cars = carData as Record<string, Omit<Car, "key">>;
 export const carOf = (p: { brandSlug: string; modelSlug: string }): Car | undefined => {
   const key = `${p.brandSlug}--${p.modelSlug}`;
@@ -67,5 +67,5 @@ export function wallOf(kind: KindSlug) {
   })));
   const out = [];
   for (let i = 0; i < Math.max(...lists.map((l) => l.length)); i++) for (const l of lists) if (l[i]) out.push(l[i]);
-  return out;
+  return out.sort((a, b) => Number(!a.car) - Number(!b.car)); // cars with a cut-out picture first
 }

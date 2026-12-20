@@ -20,15 +20,17 @@ CHECKED = "2026-12-20"  # the day the online prices were read
 BRANDS = {"TATA": "Tata", "Vinfast": "VinFast", "Mercedes Benz": "Mercedes-Benz",  # as the makers write them
           "Android Aftermarket": "Android Stereo"}
 MODELS = {"Crysta Z": "Innova Crysta Z", "Hycross": "Innova Hycross", "IX": "iX", "I7": "i7", "WRV": "WR-V", "kona ev": "Kona EV"}
-# Rows whose car name or years in the list don't agree with the product they link to: link -> (model, years)
+# Rows whose car name in the list doesn't agree with the product they link to: link -> (model, years).
+# Years are only needed when the store's title has none; otherwise years_of() copies them from the title.
 FIXES = {
     "maruti-suzuki-vitara-brezza-accessories-touch-screen-guard": ("Vitara Brezza", ""),  # listed as Grand Vitara
     "skoda-superb-accessories-touch-screen-guard": ("Superb", ""),  # listed as Slavia
     "bmw-xm-full-touch-screen-infotainment-system-screen-guard": ("XM", ""),  # listed as X3
     "vinfast-vf6-car-touch-screen-infotainment-system-guard": ("VF7", ""),  # listed as VF6
     "mahindra-bolero-neo-plus-car-accessories-9inch-touch-system-guard": ("Bolero Neo Plus", ""),  # listed as Bolero Neo
-    "urban-cruiser-2023-screen-protector": ("Urban Cruiser", "2023"),
-    "citroen-c3-2023": ("C3", "2023–2025"),
+    "urban-cruiser-2023-screen-protector": ("Urban Cruiser", ""),
+    "citroen-c3-2023": ("C3", ""),
+    "mercedes-benz-gle-accessories-touch-screen-guard": ("GLE", "2019–2026"),  # from the store's page, not its title
     "mahindra-scorpio-n-facelift-screen-guard-2026": ("Scorpio-N Facelift", ""),
     "aftermarket-9inch-android-stereo-touch-screen-guard-2020-2026": ("Universal", ""),
     "aftermarket-blaupunkt-key-largo-970-10-1-android-car-radio-stereo-touch-screen-guard-2023-2026": ("Blaupunkt Key Largo 970", ""),
@@ -143,6 +145,12 @@ def parts_of(title):
     return [p for p, on in (("Touch screen", screen), ("Instrument cluster", cluster), ("AC panel", ac)) if on]
 
 
+def years_of(title):
+    """The years in the store's product title: "[2024-2026]" -> "2024–2026". Empty when it has none."""
+    m = re.search(r"\b(20\d\d)(?:\s*[-–]\s*(?:20)?(\d\d))?\b", title)
+    return "" if not m else f"{m[1]}–20{m[2]}" if m[2] else m[1]
+
+
 def photo(url):
     name = url.split("?")[0].rsplit("/", 1)[-1].rsplit(".", 1)[0]
     return [name + s + ".webp" for s in ("", "--cabin", "--pieces") if (PHOTOS / (name + s + ".webp")).exists()]
@@ -180,6 +188,7 @@ def make(kind, handle, rows, catalog, galleries):
     size = size[1] if size and len(rows) <= 2 and not any(ch.isdigit() for v in matched for ch in v["title"]) else ""
     version = " ".join(w for w in ("N Line" if re.search(r"N[ -]Line", title) else "",
                                    "Plus" if "Hector Plus" in title else "",
+                                   "Hybrid" if "City Hybrid" in title else "",
                                    "Facelift" if "Facelift" in title and "Facelift" not in model else "") if w)
     images = []
     for url in galleries.get(handle, {}).get("images", []) or [m["url"] for m in (store or {}).get("media", [])]:
@@ -202,7 +211,7 @@ def make(kind, handle, rows, catalog, galleries):
     else:
         what = parts[0].lower().replace("ac ", "AC ") + " guard"
     return {"slug": slug(handle), "kind": kind, "brand": brand, "brandSlug": slug(brand), "model": model,
-            "modelSlug": slug(model), "years": years or r["Years"], "name": name, "size": size, "what": what, "parts": parts,
+            "modelSlug": slug(model), "years": years or years_of(title) or r["Years"], "name": name, "size": size, "what": what, "parts": parts,
             "note": {"EPB": "Electronic parking brake", "Hand Brake": "Hand brake",
                      "Automatic Top": "Automatic top model"}.get(note[1], "") if note else "",
             "link": r["Product link"], "checked": CHECKED, "images": list(dict.fromkeys(images)), "variants": variants}
@@ -211,6 +220,7 @@ def make(kind, handle, rows, catalog, galleries):
 def selfcheck():
     assert fit_of('8"inch - HTK / HTK+ / Glossy') == '8" for HTK, HTK+', fit_of('8"inch - HTK / HTK+ / Glossy')
     assert parts_of("Hyundai Tucson Instrument Cluster MID Touch Screen Guard") == ["Instrument cluster"]
+    assert [years_of(t) for t in ("EV6 [2023-2025]", "Scorpio N [2022-26]", "Venue [2026]", "XUV 500")] == ["2023–2025", "2022–2026", "2026", ""]
     assert parts_of("Kia Sonet AC Vent Screen Guard") == ["AC panel"]
     assert len(parts_of('Kia Sonet Touch Screen Guard Bundle ( 10.25"inch + MID + AC)')) == 3
     vs = [{"title": t} for t in ("Glossy / 10.25inch - Luxury", "Glossy / 8inch - Prestige",

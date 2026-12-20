@@ -1,10 +1,14 @@
 "use client";
 
 import { Suspense } from "react";
+import Link from "next/link";
 import { useSearchParams } from "next/navigation";
 import { XIcon } from "lucide-react";
+import { CarImage } from "@/components/car-image";
 import { ProductGrid } from "@/components/product-card";
-import { brandsOf, carsOf, count, products, type Product } from "@/lib/shop";
+import { ProductRow } from "@/components/product-row";
+import { ScreenOnly } from "@/components/screen-only";
+import { brandsOf, carsOf, count, mixed, products, rupees, wallOf, type Product } from "@/lib/shop";
 
 const PARTS: [string, string, (p: Product) => boolean][] = [
   ["screen", "Touch screen", (p) => p.kind === "screen" && p.parts.join() === "Touch screen"],
@@ -13,11 +17,14 @@ const PARTS: [string, string, (p: Product) => boolean][] = [
   ["combo", "Combo sets", (p) => p.parts.length > 1],
   ["ppf", "Interior PPF", (p) => p.kind === "ppf"],
 ];
-const FIRST = 4;
+const FIRST = 6;
+const PPF = mixed(products.filter((p) => p.kind === "ppf")).slice(0, 12);
+const COMBOS = mixed(products.filter((p) => p.parts.length > 1));
+const CARS = wallOf("screen-guards").slice(0, 14); // starts with one car of every company
 
 const chip = "flex min-h-10 cursor-pointer items-center gap-1.5 rounded-full border border-input bg-white px-3 text-sm font-medium aria-pressed:border-foreground aria-pressed:bg-foreground aria-pressed:text-white";
 
-/** The phone home screen: tap a product, a company and a car; what fits shows underneath. The choice lives in the address, so Back brings it back. */
+/** The phone home screen: tap a product, a company and a car; what fits shows underneath. Until a company is picked there is more to browse. The choice lives in the address, so Back brings it back. */
 export function Finder() {
   return <Suspense fallback={<View query="" />}><FromAddress /></Suspense>;
 }
@@ -34,8 +41,7 @@ function View({ query }: { query: string }) {
   const brand = brands.find((b) => b.slug === q.get("company"));
   const cars = brand ? carsOf(brand.items) : [];
   const car = cars.find((c) => c.slug === q.get("car"));
-  // One product per company first, so the opening row isn't all one make.
-  const items = (car ?? brand)?.items ?? [...brands.map((b) => b.items[0]), ...brands.flatMap((b) => b.items.slice(1))];
+  const items = (car ?? brand)?.items ?? mixed(inPart);
   const all = !!car || q.has("all");
 
   const pick = (next: Record<string, string | undefined>) => {
@@ -44,6 +50,7 @@ function View({ query }: { query: string }) {
   };
 
   return (
+    <>
     <section className="wrap" aria-label="Find your product">
       <Choice title="What do you need?">
         {PARTS.map(([id, name, test]) => (
@@ -63,12 +70,44 @@ function View({ query }: { query: string }) {
         </Choice>
       )}
 
+      {!brand && <ScreenOnly on="phone"><CarStrip /></ScreenOnly>}
+
       <p className="mt-6 mb-2.5 text-sm font-semibold" aria-live="polite">{count(items.length, "product")}</p>
       <ProductGrid items={all ? items : items.slice(0, FIRST)} />
       {!all && items.length > FIRST && (
         <button className={`${chip} mx-auto mt-5`} onClick={() => pick({ for: part, company: brand?.slug, all: "1" })}>Show all {items.length}</button>
       )}
     </section>
+    {!brand && !all && (
+      <ScreenOnly on="phone">
+        {part !== "ppf" && <ProductRow title="Interior PPF kits" href="/interior-ppf/" more="See all" items={PPF} />}
+        {part !== "combo" && <ProductRow title="One combo, every screen" items={COMBOS} />}
+      </ScreenOnly>
+    )}
+    </>
+  );
+}
+
+function CarStrip() {
+  return (
+    <nav aria-label="Browse by car" className="mt-6">
+      <div className="flex items-center justify-between">
+        <h2 className="text-sm font-semibold">Browse by car</h2>
+        <Link href="/screen-guards/" className="py-2 text-[0.8125rem] font-semibold underline underline-offset-4">See all</Link>
+      </div>
+      <ul className="no-bar -mx-3 mt-1 flex gap-2 overflow-x-auto px-3">
+        {CARS.map((c) => (
+          <li key={c.href} className="shrink-0">
+            <Link href={c.href} className="flex h-30 w-30 flex-col rounded-lg bg-muted p-2">
+              <span className="text-[0.6875rem] leading-tight text-muted-foreground">{c.brand}</span>
+              <span className="truncate text-[0.8125rem] leading-tight font-semibold">{c.model}</span>
+              <CarImage car={c.car} photo={c.photo} sizes="110px" className="my-auto max-h-12 w-full object-contain" />
+              <span className="text-[0.6875rem] font-medium tabular-nums">From {rupees(c.from)}</span>
+            </Link>
+          </li>
+        ))}
+      </ul>
+    </nav>
   );
 }
 

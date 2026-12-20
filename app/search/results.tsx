@@ -15,13 +15,13 @@ export function Results() {
   return (
     <>
       <section className="studio under-header">
-        <h1 className="wrap display py-6 text-3xl md:py-10 md:text-5xl">{q ? `Results for “${q}”` : "Search for your car"}</h1>
+        <h1 className="wrap display py-3 text-lg md:py-10 md:text-5xl">{q ? `Results for “${q}”` : "Search for your car"}</h1>
       </section>
-      <div className="wrap pt-6">
+      <div className="wrap pt-3 md:pt-6">
       {found.length > 0 ? (
-        <><p className="mt-2 mb-7 text-muted-foreground">{count(found.length, "product")}</p><ProductGrid items={found} /></>
+        <><p className="mb-3 text-xs text-muted-foreground md:mt-2 md:mb-7 md:text-base">{count(found.length, "product")}</p><ProductGrid items={found} /></>
       ) : (
-        <p className="mt-3 text-lg">
+        <p className="mt-3 md:text-lg">
           {q ? "Nothing matched. Check the spelling, or browse " : "Type a car name above, or browse "}
           {kindSlugs.map((k, i) => <span key={k}>{i > 0 && " or "}<Link href={`/${k}/`} className="font-medium text-primary underline underline-offset-4">{KINDS[k].name.toLowerCase().replace("ppf", "PPF")}</Link></span>)}.
         </p>

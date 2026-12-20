@@ -318,5 +318,305 @@
   "w": 1532,
   "h": 818,
   "faces": "right"
+ },
+ "toyota--innova-crysta-z": {
+  "w": 1200,
+  "h": 715,
+  "faces": "left",
+  "soft": 1
+ },
+ "toyota--urban-cruiser": {
+  "w": 1200,
+  "h": 654,
+  "faces": "left",
+  "soft": 1
+ },
+ "toyota--rumion": {
+  "w": 1200,
+  "h": 697,
+  "faces": "left",
+  "soft": 1
+ },
+ "toyota--glanza": {
+  "w": 1200,
+  "h": 596,
+  "faces": "left",
+  "soft": 1
+ },
+ "toyota--fortuner-legender": {
+  "w": 1200,
+  "h": 664,
+  "faces": "left",
+  "soft": 1
+ },
+ "toyota--hilux": {
+  "w": 1200,
+  "h": 705,
+  "faces": "right",
+  "soft": 1
+ },
+ "toyota--vellfire": {
+  "w": 1200,
+  "h": 573,
+  "faces": "left",
+  "soft": 1
+ },
+ "mahindra--xuv300": {
+  "w": 1200,
+  "h": 686,
+  "faces": "left",
+  "soft": 1
+ },
+ "mahindra--tuv-300": {
+  "w": 1200,
+  "h": 759,
+  "faces": "left",
+  "soft": 1
+ },
+ "maruti-suzuki--xl6": {
+  "w": 1200,
+  "h": 632,
+  "faces": "left",
+  "soft": 1
+ },
+ "maruti-suzuki--s-presso": {
+  "w": 1200,
+  "h": 671,
+  "faces": "left",
+  "soft": 1
+ },
+ "maruti-suzuki--ertiga": {
+  "w": 1200,
+  "h": 609,
+  "faces": "left",
+  "soft": 1
+ },
+ "maruti-suzuki--ignis": {
+  "w": 1200,
+  "h": 733,
+  "faces": "left",
+  "soft": 1
+ },
+ "maruti-suzuki--swift": {
+  "w": 1200,
+  "h": 683,
+  "faces": "left",
+  "soft": 1
+ },
+ "maruti-suzuki--s-cross": {
+  "w": 1200,
+  "h": 553,
+  "faces": "left",
+  "soft": 1
+ },
+ "maruti-suzuki--baleno": {
+  "w": 1200,
+  "h": 664,
+  "faces": "left",
+  "soft": 1
+ },
+ "maruti-suzuki--jimny": {
+  "w": 1200,
+  "h": 776,
+  "faces": "left",
+  "soft": 1
+ },
+ "maruti-suzuki--invicto": {
+  "w": 1200,
+  "h": 606,
+  "faces": "left",
+  "soft": 1
+ },
+ "maruti-suzuki--brezza": {
+  "w": 1200,
+  "h": 819,
+  "faces": "left",
+  "soft": 1
+ },
+ "maruti-suzuki--dzire": {
+  "w": 1200,
+  "h": 720,
+  "faces": "left",
+  "soft": 1
+ },
+ "maruti-suzuki--wagon-r": {
+  "w": 1200,
+  "h": 741,
+  "faces": "left",
+  "soft": 1
+ },
+ "maruti-suzuki--vitara-brezza": {
+  "w": 1200,
+  "h": 716,
+  "faces": "left",
+  "soft": 1
+ },
+ "maruti-suzuki--victoris": {
+  "w": 1200,
+  "h": 683,
+  "faces": "left",
+  "soft": 1
+ },
+ "skoda--kushaq": {
+  "w": 1200,
+  "h": 590,
+  "faces": "left",
+  "soft": 1
+ },
+ "skoda--superb": {
+  "w": 1200,
+  "h": 538,
+  "faces": "right",
+  "soft": 1
+ },
+ "skoda--rapid": {
+  "w": 1200,
+  "h": 628,
+  "faces": "left",
+  "soft": 1
+ },
+ "skoda--octavia": {
+  "w": 1200,
+  "h": 571,
+  "faces": "left",
+  "soft": 1
+ },
+ "skoda--slavia": {
+  "w": 1200,
+  "h": 684,
+  "faces": "left",
+  "soft": 1
+ },
+ "skoda--kylaq": {
+  "w": 1200,
+  "h": 644,
+  "faces": "left",
+  "soft": 1
+ },
+ "mercedes-benz--glc": {
+  "w": 1200,
+  "h": 701,
+  "faces": "left",
+  "soft": 1
+ },
+ "citroen--c3": {
+  "w": 1200,
+  "h": 584,
+  "faces": "left",
+  "soft": 1
+ },
+ "honda--elevate": {
+  "w": 1200,
+  "h": 533,
+  "faces": "left",
+  "soft": 1
+ },
+ "honda--amaze": {
+  "w": 1200,
+  "h": 522,
+  "faces": "left",
+  "soft": 1
+ },
+ "honda--city": {
+  "w": 1200,
+  "h": 542,
+  "faces": "left",
+  "soft": 1
+ },
+ "honda--wr-v": {
+  "w": 1200,
+  "h": 780,
+  "faces": "left",
+  "soft": 1
+ },
+ "honda--jazz": {
+  "w": 1200,
+  "h": 720,
+  "faces": "left",
+  "soft": 1
+ },
+ "bmw--x7": {
+  "w": 1200,
+  "h": 656,
+  "faces": "right",
+  "soft": 1
+ },
+ "bmw--x1": {
+  "w": 1200,
+  "h": 551,
+  "faces": "left",
+  "soft": 1
+ },
+ "bmw--xm": {
+  "w": 1200,
+  "h": 556,
+  "faces": "left",
+  "soft": 1
+ },
+ "bmw--x5": {
+  "w": 1200,
+  "h": 555,
+  "faces": "right",
+  "soft": 1
+ },
+ "bmw--m4": {
+  "w": 1200,
+  "h": 499,
+  "faces": "left",
+  "soft": 1
+ },
+ "bmw--m2": {
+  "w": 1200,
+  "h": 481,
+  "faces": "right",
+  "soft": 1
+ },
+ "bmw--i7": {
+  "w": 1200,
+  "h": 550,
+  "faces": "left",
+  "soft": 1
+ },
+ "bmw--ix": {
+  "w": 1200,
+  "h": 566,
+  "faces": "left",
+  "soft": 1
+ },
+ "byd--seal": {
+  "w": 1200,
+  "h": 491,
+  "faces": "left",
+  "soft": 1
+ },
+ "byd--atto-3": {
+  "w": 1200,
+  "h": 648,
+  "faces": "left",
+  "soft": 1
+ },
+ "volkswagen--polo": {
+  "w": 1200,
+  "h": 588,
+  "faces": "left",
+  "soft": 1
+ },
+ "volkswagen--vento": {
+  "w": 1200,
+  "h": 736,
+  "faces": "left",
+  "soft": 1
+ },
+ "volkswagen--ameo": {
+  "w": 1200,
+  "h": 607,
+  "faces": "left",
+  "soft": 1
+ },
+ "vinfast--vf6": {
+  "w": 1200,
+  "h": 573,
+  "faces": "left",
+  "soft": 1
  }
 }

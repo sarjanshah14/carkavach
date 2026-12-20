@@ -1,11 +1,13 @@
-"""Turn the two Excel price lists into data/products.json for the website.
+"""Turn the newest price lists (Excel or PDF) into data/products.json for the website.
 
-Change prices in Excel, save, then run:  npm run products
+Put a newer list in this folder, then run:  npm run products   (PDF lists need poppler's pdftotext)
 Product options and photos come from tools/ucp_catalog.json (the store's official catalog)
 and, when present, tools/galleries.json (extra gallery photos).
 """
+import html
 import json
 import re
+import subprocess
 import zipfile
 from pathlib import Path
 from xml.etree import ElementTree as ET
@@ -15,7 +17,21 @@ PHOTOS = ROOT / "public" / "products"
 NS = {"m": "http://schemas.openxmlformats.org/spreadsheetml/2006/main"}
 CHECKED = "2026-12-20"  # the day the online prices were read
 
-BRANDS = {"TATA": "Tata", "Vinfast": "VinFast", "Mercedes Benz": "Mercedes-Benz"}  # as the makers write them
+BRANDS = {"TATA": "Tata", "Vinfast": "VinFast", "Mercedes Benz": "Mercedes-Benz",  # as the makers write them
+          "Android Aftermarket": "Android Stereo"}
+MODELS = {"Crysta Z": "Innova Crysta Z", "Hycross": "Innova Hycross", "IX": "iX", "I7": "i7", "WRV": "WR-V", "kona ev": "Kona EV"}
+# Rows whose car name or years in the list don't agree with the product they link to: link -> (model, years)
+FIXES = {
+    "maruti-suzuki-vitara-brezza-accessories-touch-screen-guard": ("Vitara Brezza", ""),  # listed as Grand Vitara
+    "skoda-superb-accessories-touch-screen-guard": ("Superb", ""),  # listed as Slavia
+    "bmw-xm-full-touch-screen-infotainment-system-screen-guard": ("XM", ""),  # listed as X3
+    "urban-cruiser-2023-screen-protector": ("Urban Cruiser", "2023"),
+    "citroen-c3-2023": ("C3", "2023–2025"),
+    "mahindra-scorpio-n-facelift-screen-guard-2026": ("Scorpio-N Facelift", ""),
+    "aftermarket-9inch-android-stereo-touch-screen-guard-2020-2026": ("Universal", ""),
+    "aftermarket-blaupunkt-key-largo-970-10-1-android-car-radio-stereo-touch-screen-guard-2023-2026": ("Blaupunkt Key Largo 970", ""),
+    "blaupunkt-san-marcos-370-accessories-touch-screen-guard-after-market": ("Blaupunkt San Marcos 370", ""),
+}
 
 
 def read_sheet(path):
@@ -41,6 +57,34 @@ def read_sheet(path):
             header = cells
         elif any(cells.values()):
             yield int(row.get("r")), {name: cells.get(col, "") for col, name in header.items()}
+
+
+def read_pdf(path):
+    """The same pairs from the printed price list, placing each word by its position in the table."""
+    xml = subprocess.run(["pdftotext", "-bbox", str(path), "-"], capture_output=True, text=True, check=True).stdout
+    word = re.compile(r'<word xMin="([\d.]+)" yMin="([\d.]+)" xMax="[\d.]+" yMax="([\d.]+)">(.*?)</word>')
+    seen = 0
+    for page in xml.split("<page ")[1:]:
+        k = float(re.match(r'width="([\d.]+)"', page)[1]) / 827  # column edges were measured on an 827-wide page
+        words = [(float(x), float(y), (float(y) + float(y2)) / 2, html.unescape(t)) for x, y, y2, t in word.findall(page)]
+        column = lambda x: sum(x >= edge * k for edge in (72, 145, 252, 343, 525, 588))
+        starts = [(mid, int(t)) for x, y, mid, t in words if column(x) == 0 and t.isdigit() and y > 95 * k]
+        cells = {n: [[] for _ in range(7)] for _, n in starts}
+        for x, y, mid, t in words:
+            if starts and starts[0][0] - 40 * k < mid < starts[-1][0] + 40 * k:
+                cells[min(starts, key=lambda s: abs(s[0] - mid))[1]][column(x)].append((round(y, 1), x, t))
+        for _, n in starts:
+            seen += 1
+            if n != seen:
+                raise SystemExit(f"{path.name}: expected row {seen}, found {n}")
+            _, _, model, by, fit, rate, link = (" ".join(t for *_, t in sorted(c)) for c in cells[n])
+            brand, _, years = by.partition(" · ")
+            part, _, rest = fit.partition(" · ")
+            if re.match(r'[\d.]+"', part):  # screen size, then the part it covers, then trims and finish
+                size, (part, _, rest) = part, rest.partition(" · ")
+                rest = f"{size} · {rest}" if rest else size
+            yield n, {"Brand": brand, "Model": model, "Years": re.sub(r"^(\d+)–\1$", r"\1", re.sub(r"\s*–\s*", "–", years)), "Fits": part, "Details": rest,
+                      "Price": rate.lstrip("₹").replace(",", ""), "Product link": link.replace(" ", "")}
 
 
 def slug(s):
@@ -104,7 +148,7 @@ def photo(url):
 
 def make(kind, handle, rows, catalog, galleries):
     for n, r in rows:
-        for col in ("Brand", "Model", "Years", "Price", "Product link"):
+        for col in ("Brand", "Model", "Price", "Product link"):
             if not r.get(col):
                 raise SystemExit(f"{kind} row {n}: '{col}' is empty")
         if not r["Product link"].startswith("https://"):
@@ -126,6 +170,8 @@ def make(kind, handle, rows, catalog, galleries):
         parts = ["Touch screen", "Instrument cluster"]
     brand, model = r["Brand"], r["Model"]
     brand = BRANDS.get(brand, brand)
+    fixed, years = FIXES.get(handle, (model, ""))
+    model = MODELS.get(fixed, fixed)
     model = re.sub(r"\s*\((EPB|Hand Brake|Automatic Top)\)", "", model)
     note = re.search(r"\(?\b(EPB|Hand Brake|Automatic Top)\b", r["Model"] + " " + title)
     size = re.match(r'(\d+(?:\.\d+)?")', r.get("Details", ""))
@@ -145,6 +191,7 @@ def make(kind, handle, rows, catalog, galleries):
                          "price": round(float(row["Price"])),
                          "online": v["price"]["amount"] // 100 if v.get("price") else None,
                          "image": own[0] if own else None})
+    variants = [v for i, v in enumerate(variants) if v not in variants[:i]]  # rows the list repeats word for word
     name = " ".join(x for x in (brand, model, version) if x)
     if kind == "ppf":
         what = "full interior PPF kit"
@@ -153,7 +200,7 @@ def make(kind, handle, rows, catalog, galleries):
     else:
         what = parts[0].lower().replace("ac ", "AC ") + " guard"
     return {"slug": slug(handle), "kind": kind, "brand": brand, "brandSlug": slug(brand), "model": model,
-            "modelSlug": slug(model), "years": r["Years"], "name": name, "size": size, "what": what, "parts": parts,
+            "modelSlug": slug(model), "years": years or r["Years"], "name": name, "size": size, "what": what, "parts": parts,
             "note": {"EPB": "Electronic parking brake", "Hand Brake": "Hand brake",
                      "Automatic Top": "Automatic top model"}.get(note[1], "") if note else "",
             "link": r["Product link"], "checked": CHECKED, "images": list(dict.fromkeys(images)), "variants": variants}
@@ -176,14 +223,14 @@ def main():
     g = ROOT / "tools/galleries.json"
     galleries = json.loads(g.read_text()) if g.exists() else {}
     products = []
-    for kind, pattern in (("screen", "Screen Guards*.xlsx"), ("ppf", "Interior PPF*.xlsx")):
-        files = [f for f in ROOT.glob(pattern) if not f.name.startswith("~$")]
+    for kind, pattern in (("screen", "Screen*Guards*"), ("ppf", "Interior*PPF*")):
+        files = [f for f in ROOT.glob(pattern) if f.suffix in (".xlsx", ".pdf") and not f.name.startswith("~$")]
         if not files:
             raise SystemExit(f"No file matching '{pattern}'")
         newest = max(files, key=lambda f: f.stat().st_mtime)
         print(f"reading {newest.name}")
         groups = {}
-        for n, r in read_sheet(newest):
+        for n, r in (read_pdf if newest.suffix == ".pdf" else read_sheet)(newest):
             groups.setdefault(r["Product link"].rstrip("/").rsplit("/", 1)[-1], []).append((n, r))
         products += [make(kind, h, rows, catalog, galleries) for h, rows in groups.items()]
     assert len({p["slug"] for p in products}) == len(products), "two products share a page address"

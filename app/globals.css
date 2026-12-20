@@ -77,11 +77,15 @@
   }
 }
 
-/* Product pages on phones have a fixed order bar; keep the end of the footer clear of it. */
+/* Keep the end of the footer clear of the phone tab bar, and of the order bar on product pages. */
+@media (width < 48rem) {
+  footer {
+    padding-bottom: calc(3.75rem + env(safe-area-inset-bottom));
+  }
+}
 @media (width < 64rem) {
   body:has([data-buy-bar]) footer {
-    padding-bottom: 4.5rem;
-    background: var(--stage);
+    padding-bottom: calc(4rem + env(safe-area-inset-bottom));
   }
 }
 
@@ -89,7 +93,7 @@
   width: 100%;
   max-width: 1320px;
   margin-inline: auto;
-  padding-inline: clamp(1rem, 3vw, 2rem);
+  padding-inline: clamp(0.75rem, 3vw, 2rem);
 }
 
 @utility display {
@@ -105,9 +109,9 @@
   background: radial-gradient(70% 60% at 62% 52%, #fbfcfc, transparent) #e8ebee;
 }
 
-/* Room for the header, which sits on top of each page's first section. */
+/* Room for the header, which sits on top of each page's first section on larger screens. */
 @utility under-header {
-  padding-top: 8.5rem;
+  padding-top: 0.25rem;
   @media (width >= 48rem) {
     padding-top: 6.5rem;
   }
@@ -139,13 +143,11 @@
 }
 @keyframes drive-out-left { to { transform: translateX(-130vw); } }
 @keyframes drive-out-right { to { transform: translateX(130vw); } }
-@keyframes traffic { to { transform: translateX(-50%); } }
 
 @utility drive-in-left { animation: drive-in-left 1s cubic-bezier(0.16, 0.84, 0.3, 1) both; }
 @utility drive-in-right { animation: drive-in-right 1s cubic-bezier(0.16, 0.84, 0.3, 1) both; }
 @utility drive-out-left { animation: drive-out-left 0.55s cubic-bezier(0.6, 0, 0.9, 0.4) both; }
 @utility drive-out-right { animation: drive-out-right 0.55s cubic-bezier(0.6, 0, 0.9, 0.4) both; }
-@utility traffic { animation: traffic 70s linear infinite; }
 
 @media (prefers-reduced-motion: reduce) {
   * {

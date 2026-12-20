@@ -310,14 +310,14 @@
    {
     "finish": "Glossy",
     "fit": "",
-    "price": 300,
+    "price": 180,
     "online": 199,
     "image": "kia-sonet-facelift-ac-vent-screen-guard-2024-2025-7314101.webp"
    },
    {
     "finish": "Matte",
     "fit": "",
-    "price": 300,
+    "price": 180,
     "online": 199,
     "image": "kia-sonet-facelift-ac-vent-screen-guard-2024-2025-6292129.webp"
    }
@@ -354,7 +354,7 @@
    {
     "finish": "Matte",
     "fit": "",
-    "price": 670,
+    "price": 570,
     "online": 799,
     "image": "kia-ev6-touch-screen-guard-2023-2024-5499715.webp"
    }
@@ -385,14 +385,14 @@
    {
     "finish": "",
     "fit": "HTK, HTK+",
-    "price": 300,
+    "price": 180,
     "online": 299,
     "image": "kia-seltos-ac-vent-guard-9358097.webp"
    },
    {
     "finish": "",
     "fit": "HTX, HTX+, GTX+, GTX+(S), X Line, X Line (S)",
-    "price": 300,
+    "price": 180,
     "online": 299,
     "image": "kia-seltos-ac-vent-guard-9672946.webp"
    }
@@ -438,7 +438,7 @@
    {
     "finish": "",
     "fit": "8\" + 10\" + AC",
-    "price": 500,
+    "price": 400,
     "online": 649,
     "image": "kia-carens-clavis-infotainment-system-screen-guard-2025-2026-5417354.webp"
    }
@@ -652,6 +652,36 @@
     "price": 300,
     "online": 449,
     "image": "compatible-screen-protector-for-sonet-6947616.webp"
+   }
+  ]
+ },
+ {
+  "slug": "kia-sorento-touch-screen-guard",
+  "kind": "screen",
+  "brand": "Kia",
+  "brandSlug": "kia",
+  "model": "Sorento",
+  "modelSlug": "sorento",
+  "years": "2026",
+  "name": "Kia Sorento",
+  "size": "",
+  "what": "touch screen guard",
+  "parts": [
+   "Touch screen"
+  ],
+  "note": "",
+  "link": "https://gearguard.in/products/kia-sorento-touch-screen-guard",
+  "checked": "2026-12-20",
+  "images": [
+   "kia-sorento-touch-screen-guard-list1.webp"
+  ],
+  "variants": [
+   {
+    "finish": "Glossy",
+    "fit": "",
+    "price": 570,
+    "online": null,
+    "image": "kia-sorento-touch-screen-guard-list1.webp"
    }
   ]
  },
@@ -1116,7 +1146,7 @@
    {
     "finish": "Matte",
     "fit": "Full screen for SX, SX TECH, SX(O), SX Premium, King",
-    "price": 570,
+    "price": 500,
     "online": 749,
     "image": "hyundai-creta-facelift-touch-screen-guard-2024-2026-7916800.webp"
    },
@@ -1378,7 +1408,7 @@
    {
     "finish": "Matte",
     "fit": "Full screen for N10",
-    "price": 570,
+    "price": 500,
     "online": 749,
     "image": "hyundai-creta-facelift-n-line-touch-screen-guard-2024-2025-1368201.webp"
    },
@@ -1633,7 +1663,7 @@
    {
     "finish": "Matte",
     "fit": "",
-    "price": 670,
+    "price": 570,
     "online": 699,
     "image": "hyundai-ioniq-5-infotaiment-system-touch-screen-guard-2023-2024-1727032.webp"
    }
@@ -1784,7 +1814,7 @@
    {
     "finish": "Matte",
     "fit": "",
-    "price": 670,
+    "price": 570,
     "online": 699,
     "image": "hyundai-venue-full-touch-screen-guard-with-ac-vent-guard-2026-3567975.webp"
    }
@@ -2099,7 +2129,7 @@
    {
     "finish": "Matte",
     "fit": "Sprint, Shine, Select, Sharp Pro, Savvy Pro",
-    "price": 350,
+    "price": 300,
     "online": 549,
     "image": "mg-astor-touch-screen-guard-2022-2025-9683757.webp"
    }
@@ -2504,6 +2534,581 @@
   ]
  },
  {
+  "slug": "toyota-innova-crysta-z-accessories-touch-screen-guard",
+  "kind": "screen",
+  "brand": "Toyota",
+  "brandSlug": "toyota",
+  "model": "Innova Crysta Z",
+  "modelSlug": "innova-crysta-z",
+  "years": "2016–2019",
+  "name": "Toyota Innova Crysta Z",
+  "size": "",
+  "what": "touch screen guard",
+  "parts": [
+   "Touch screen"
+  ],
+  "note": "",
+  "link": "https://gearguard.in/products/toyota-innova-crysta-z-accessories-touch-screen-guard",
+  "checked": "2026-12-20",
+  "images": [
+   "toyota-innova-crysta-z-accessories-touch-screen-guard-list1.webp"
+  ],
+  "variants": [
+   {
+    "finish": "",
+    "fit": "VX, ZX",
+    "price": 300,
+    "online": null,
+    "image": "toyota-innova-crysta-z-accessories-touch-screen-guard-list1.webp"
+   }
+  ]
+ },
+ {
+  "slug": "toyota-urban-cruiser-hyryder-2022-accessories-touch-screen-guard",
+  "kind": "screen",
+  "brand": "Toyota",
+  "brandSlug": "toyota",
+  "model": "Urban Cruiser Hyryder",
+  "modelSlug": "urban-cruiser-hyryder",
+  "years": "2022–2026",
+  "name": "Toyota Urban Cruiser Hyryder",
+  "size": "",
+  "what": "touch screen guard",
+  "parts": [
+   "Touch screen"
+  ],
+  "note": "",
+  "link": "https://gearguard.in/products/toyota-urban-cruiser-hyryder-2022-accessories-touch-screen-guard",
+  "checked": "2026-12-20",
+  "images": [
+   "toyota-urban-cruiser-hyryder-2022-accessories-touch-screen-guard-list1.webp",
+   "toyota-urban-cruiser-hyryder-2022-accessories-touch-screen-guard-list2.webp"
+  ],
+  "variants": [
+   {
+    "finish": "Glossy",
+    "fit": "7\" for S",
+    "price": 300,
+    "online": null,
+    "image": "toyota-urban-cruiser-hyryder-2022-accessories-touch-screen-guard-list1.webp"
+   },
+   {
+    "finish": "Matte",
+    "fit": "7\" for S",
+    "price": 300,
+    "online": null,
+    "image": "toyota-urban-cruiser-hyryder-2022-accessories-touch-screen-guard-list1.webp"
+   },
+   {
+    "finish": "Glossy",
+    "fit": "9\" for G, V",
+    "price": 300,
+    "online": null,
+    "image": "toyota-urban-cruiser-hyryder-2022-accessories-touch-screen-guard-list2.webp"
+   },
+   {
+    "finish": "Matte",
+    "fit": "9\" for G, V",
+    "price": 300,
+    "online": null,
+    "image": "toyota-urban-cruiser-hyryder-2022-accessories-touch-screen-guard-list2.webp"
+   }
+  ]
+ },
+ {
+  "slug": "toyota-innova-hycross-touch-screen-guard-with-ac-panel-guard-2023-2026",
+  "kind": "screen",
+  "brand": "Toyota",
+  "brandSlug": "toyota",
+  "model": "Innova Hycross",
+  "modelSlug": "innova-hycross",
+  "years": "2023–2026",
+  "name": "Toyota Innova Hycross",
+  "size": "",
+  "what": "combo screen guard",
+  "parts": [
+   "Touch screen",
+   "AC panel"
+  ],
+  "note": "",
+  "link": "https://gearguard.in/products/toyota-innova-hycross-touch-screen-guard-with-ac-panel-guard-2023-2026",
+  "checked": "2026-12-20",
+  "images": [
+   "toyota-innova-hycross-touch-screen-guard-with-ac-panel-guard-2023-2026-list1.webp",
+   "toyota-innova-hycross-touch-screen-guard-with-ac-panel-guard-2023-2026-list2.webp"
+  ],
+  "variants": [
+   {
+    "finish": "Glossy",
+    "fit": "8\" for GX, VX",
+    "price": 300,
+    "online": null,
+    "image": "toyota-innova-hycross-touch-screen-guard-with-ac-panel-guard-2023-2026-list1.webp"
+   },
+   {
+    "finish": "Matte",
+    "fit": "8\" for GX, VX",
+    "price": 300,
+    "online": null,
+    "image": "toyota-innova-hycross-touch-screen-guard-with-ac-panel-guard-2023-2026-list1.webp"
+   },
+   {
+    "finish": "Glossy",
+    "fit": "10.1\" for VX(O), ZX, ZX(O), GX(O)",
+    "price": 350,
+    "online": null,
+    "image": "toyota-innova-hycross-touch-screen-guard-with-ac-panel-guard-2023-2026-list2.webp"
+   },
+   {
+    "finish": "Matte",
+    "fit": "10.1\" for VX(O), ZX, ZX(O)",
+    "price": 350,
+    "online": null,
+    "image": "toyota-innova-hycross-touch-screen-guard-with-ac-panel-guard-2023-2026-list2.webp"
+   }
+  ]
+ },
+ {
+  "slug": "toyota-fortuner-2023-screen-protector",
+  "kind": "screen",
+  "brand": "Toyota",
+  "brandSlug": "toyota",
+  "model": "Fortuner",
+  "modelSlug": "fortuner",
+  "years": "2021–2026",
+  "name": "Toyota Fortuner",
+  "size": "",
+  "what": "touch screen guard",
+  "parts": [
+   "Touch screen"
+  ],
+  "note": "",
+  "link": "https://gearguard.in/products/toyota-fortuner-2023-screen-protector",
+  "checked": "2026-12-20",
+  "images": [
+   "toyota-fortuner-2023-screen-protector-list1.webp"
+  ],
+  "variants": [
+   {
+    "finish": "Glossy",
+    "fit": "",
+    "price": 300,
+    "online": null,
+    "image": "toyota-fortuner-2023-screen-protector-list1.webp"
+   },
+   {
+    "finish": "Matte",
+    "fit": "",
+    "price": 300,
+    "online": null,
+    "image": "toyota-fortuner-2023-screen-protector-list1.webp"
+   }
+  ]
+ },
+ {
+  "slug": "toyota-innova-crysta-z-2023-screen-protector",
+  "kind": "screen",
+  "brand": "Toyota",
+  "brandSlug": "toyota",
+  "model": "Innova Crysta Z",
+  "modelSlug": "innova-crysta-z",
+  "years": "2020–2026",
+  "name": "Toyota Innova Crysta Z",
+  "size": "",
+  "what": "touch screen guard",
+  "parts": [
+   "Touch screen"
+  ],
+  "note": "",
+  "link": "https://gearguard.in/products/toyota-innova-crysta-z-2023-screen-protector",
+  "checked": "2026-12-20",
+  "images": [
+   "toyota-innova-crysta-z-2023-screen-protector-list1.webp"
+  ],
+  "variants": [
+   {
+    "finish": "",
+    "fit": "GX, VX, ZX",
+    "price": 300,
+    "online": null,
+    "image": "toyota-innova-crysta-z-2023-screen-protector-list1.webp"
+   }
+  ]
+ },
+ {
+  "slug": "urban-cruiser-2023-screen-protector",
+  "kind": "screen",
+  "brand": "Toyota",
+  "brandSlug": "toyota",
+  "model": "Urban Cruiser",
+  "modelSlug": "urban-cruiser",
+  "years": "2023",
+  "name": "Toyota Urban Cruiser",
+  "size": "",
+  "what": "touch screen guard",
+  "parts": [
+   "Touch screen"
+  ],
+  "note": "",
+  "link": "https://gearguard.in/products/urban-cruiser-2023-screen-protector",
+  "checked": "2026-12-20",
+  "images": [
+   "urban-cruiser-2023-screen-protector-list1.webp",
+   "urban-cruiser-2023-screen-protector-list2.webp"
+  ],
+  "variants": [
+   {
+    "finish": "Matte",
+    "fit": "7\"",
+    "price": 300,
+    "online": null,
+    "image": "urban-cruiser-2023-screen-protector-list1.webp"
+   },
+   {
+    "finish": "Matte",
+    "fit": "9\"",
+    "price": 300,
+    "online": null,
+    "image": "urban-cruiser-2023-screen-protector-list2.webp"
+   },
+   {
+    "finish": "Glossy",
+    "fit": "7\"",
+    "price": 300,
+    "online": null,
+    "image": "urban-cruiser-2023-screen-protector-list1.webp"
+   },
+   {
+    "finish": "Glossy",
+    "fit": "9\"",
+    "price": 300,
+    "online": null,
+    "image": "urban-cruiser-2023-screen-protector-list2.webp"
+   }
+  ]
+ },
+ {
+  "slug": "toyota-rumio-accessories-touch-screen-guard",
+  "kind": "screen",
+  "brand": "Toyota",
+  "brandSlug": "toyota",
+  "model": "Rumion",
+  "modelSlug": "rumion",
+  "years": "2023–2026",
+  "name": "Toyota Rumion",
+  "size": "",
+  "what": "touch screen guard",
+  "parts": [
+   "Touch screen"
+  ],
+  "note": "",
+  "link": "https://gearguard.in/products/toyota-rumio-accessories-touch-screen-guard",
+  "checked": "2026-12-20",
+  "images": [
+   "toyota-rumio-accessories-touch-screen-guard-list1.webp"
+  ],
+  "variants": [
+   {
+    "finish": "",
+    "fit": "G, V",
+    "price": 300,
+    "online": null,
+    "image": "toyota-rumio-accessories-touch-screen-guard-list1.webp"
+   }
+  ]
+ },
+ {
+  "slug": "toyota-glanza-accessories-touch-screen-guard-2019-2021",
+  "kind": "screen",
+  "brand": "Toyota",
+  "brandSlug": "toyota",
+  "model": "Glanza",
+  "modelSlug": "glanza",
+  "years": "2019–2022",
+  "name": "Toyota Glanza",
+  "size": "",
+  "what": "touch screen guard",
+  "parts": [
+   "Touch screen"
+  ],
+  "note": "",
+  "link": "https://gearguard.in/products/toyota-glanza-accessories-touch-screen-guard-2019-2021",
+  "checked": "2026-12-20",
+  "images": [
+   "toyota-glanza-accessories-touch-screen-guard-2019-2021-list1.webp",
+   "toyota-glanza-accessories-touch-screen-guard-2019-2021-list2.webp"
+  ],
+  "variants": [
+   {
+    "finish": "Glossy",
+    "fit": "7\" for G, V",
+    "price": 300,
+    "online": null,
+    "image": "toyota-glanza-accessories-touch-screen-guard-2019-2021-list1.webp"
+   },
+   {
+    "finish": "Matte",
+    "fit": "7\" for G, V",
+    "price": 300,
+    "online": null,
+    "image": "toyota-glanza-accessories-touch-screen-guard-2019-2021-list2.webp"
+   }
+  ]
+ },
+ {
+  "slug": "toyota-glanza-touch-screen-guard-2023-2026",
+  "kind": "screen",
+  "brand": "Toyota",
+  "brandSlug": "toyota",
+  "model": "Glanza",
+  "modelSlug": "glanza",
+  "years": "2023–2026",
+  "name": "Toyota Glanza",
+  "size": "",
+  "what": "touch screen guard",
+  "parts": [
+   "Touch screen"
+  ],
+  "note": "",
+  "link": "https://gearguard.in/products/toyota-glanza-touch-screen-guard-2023-2026",
+  "checked": "2026-12-20",
+  "images": [
+   "toyota-glanza-touch-screen-guard-2023-2026-list1.webp",
+   "toyota-glanza-touch-screen-guard-2023-2026-list2.webp"
+  ],
+  "variants": [
+   {
+    "finish": "Glossy",
+    "fit": "7\" for G, S",
+    "price": 300,
+    "online": null,
+    "image": "toyota-glanza-touch-screen-guard-2023-2026-list1.webp"
+   },
+   {
+    "finish": "Matte",
+    "fit": "7\" for G, S",
+    "price": 300,
+    "online": null,
+    "image": "toyota-glanza-touch-screen-guard-2023-2026-list1.webp"
+   },
+   {
+    "finish": "Glossy",
+    "fit": "9\" for V",
+    "price": 300,
+    "online": null,
+    "image": "toyota-glanza-touch-screen-guard-2023-2026-list2.webp"
+   },
+   {
+    "finish": "Matte",
+    "fit": "9\" for V",
+    "price": 300,
+    "online": null,
+    "image": "toyota-glanza-touch-screen-guard-2023-2026-list2.webp"
+   }
+  ]
+ },
+ {
+  "slug": "toyota-fortuner-legender-touch-screen-guard-2021-2026",
+  "kind": "screen",
+  "brand": "Toyota",
+  "brandSlug": "toyota",
+  "model": "Fortuner Legender",
+  "modelSlug": "fortuner-legender",
+  "years": "2021–2026",
+  "name": "Toyota Fortuner Legender",
+  "size": "",
+  "what": "touch screen guard",
+  "parts": [
+   "Touch screen"
+  ],
+  "note": "",
+  "link": "https://gearguard.in/products/toyota-fortuner-legender-touch-screen-guard-2021-2026",
+  "checked": "2026-12-20",
+  "images": [
+   "toyota-fortuner-legender-touch-screen-guard-2021-2026-list1.webp"
+  ],
+  "variants": [
+   {
+    "finish": "Glossy",
+    "fit": "",
+    "price": 300,
+    "online": null,
+    "image": "toyota-fortuner-legender-touch-screen-guard-2021-2026-list1.webp"
+   },
+   {
+    "finish": "Matte",
+    "fit": "",
+    "price": 300,
+    "online": null,
+    "image": "toyota-fortuner-legender-touch-screen-guard-2021-2026-list1.webp"
+   }
+  ]
+ },
+ {
+  "slug": "toyota-hilex-touch-screen-guard",
+  "kind": "screen",
+  "brand": "Toyota",
+  "brandSlug": "toyota",
+  "model": "Hilux",
+  "modelSlug": "hilux",
+  "years": "2022–2026",
+  "name": "Toyota Hilux",
+  "size": "",
+  "what": "touch screen guard",
+  "parts": [
+   "Touch screen"
+  ],
+  "note": "",
+  "link": "https://gearguard.in/products/toyota-hilex-touch-screen-guard",
+  "checked": "2026-12-20",
+  "images": [
+   "toyota-hilex-touch-screen-guard-list1.webp",
+   "toyota-hilex-touch-screen-guard-list2.webp"
+  ],
+  "variants": [
+   {
+    "finish": "Glossy",
+    "fit": "",
+    "price": 300,
+    "online": null,
+    "image": "toyota-hilex-touch-screen-guard-list1.webp"
+   },
+   {
+    "finish": "Matte",
+    "fit": "",
+    "price": 300,
+    "online": null,
+    "image": "toyota-hilex-touch-screen-guard-list2.webp"
+   }
+  ]
+ },
+ {
+  "slug": "toyota-vellfire-infotainment-system-touch-screen-guard",
+  "kind": "screen",
+  "brand": "Toyota",
+  "brandSlug": "toyota",
+  "model": "Vellfire",
+  "modelSlug": "vellfire",
+  "years": "2020–2023",
+  "name": "Toyota Vellfire",
+  "size": "",
+  "what": "touch screen guard",
+  "parts": [
+   "Touch screen"
+  ],
+  "note": "",
+  "link": "https://gearguard.in/products/toyota-vellfire-infotainment-system-touch-screen-guard",
+  "checked": "2026-12-20",
+  "images": [
+   "toyota-vellfire-infotainment-system-touch-screen-guard-list1.webp"
+  ],
+  "variants": [
+   {
+    "finish": "Glossy",
+    "fit": "",
+    "price": 300,
+    "online": null,
+    "image": "toyota-vellfire-infotainment-system-touch-screen-guard-list1.webp"
+   },
+   {
+    "finish": "Matte",
+    "fit": "",
+    "price": 300,
+    "online": null,
+    "image": "toyota-vellfire-infotainment-system-touch-screen-guard-list1.webp"
+   }
+  ]
+ },
+ {
+  "slug": "toyota-innova-hycross-ac-panel-glass-guard",
+  "kind": "screen",
+  "brand": "Toyota",
+  "brandSlug": "toyota",
+  "model": "Innova Hycross",
+  "modelSlug": "innova-hycross",
+  "years": "2023–2026",
+  "name": "Toyota Innova Hycross",
+  "size": "",
+  "what": "AC panel guard",
+  "parts": [
+   "AC panel"
+  ],
+  "note": "",
+  "link": "https://gearguard.in/products/toyota-innova-hycross-ac-panel-glass-guard",
+  "checked": "2026-12-20",
+  "images": [
+   "toyota-innova-hycross-ac-panel-glass-guard-list1.webp"
+  ],
+  "variants": [
+   {
+    "finish": "Glossy",
+    "fit": "",
+    "price": 180,
+    "online": null,
+    "image": "toyota-innova-hycross-ac-panel-glass-guard-list1.webp"
+   },
+   {
+    "finish": "Matte",
+    "fit": "",
+    "price": 180,
+    "online": null,
+    "image": "toyota-innova-hycross-ac-panel-glass-guard-list1.webp"
+   }
+  ]
+ },
+ {
+  "slug": "toyota-innova-hycross-touch-screen-guard-2023-2026",
+  "kind": "screen",
+  "brand": "Toyota",
+  "brandSlug": "toyota",
+  "model": "Innova Hycross",
+  "modelSlug": "innova-hycross",
+  "years": "2023–2026",
+  "name": "Toyota Innova Hycross",
+  "size": "",
+  "what": "touch screen guard",
+  "parts": [
+   "Touch screen"
+  ],
+  "note": "",
+  "link": "https://gearguard.in/products/toyota-innova-hycross-touch-screen-guard-2023-2026",
+  "checked": "2026-12-20",
+  "images": [
+   "toyota-innova-hycross-touch-screen-guard-2023-2026-list1.webp",
+   "toyota-innova-hycross-touch-screen-guard-2023-2026-list2.webp"
+  ],
+  "variants": [
+   {
+    "finish": "Glossy",
+    "fit": "8\"",
+    "price": 300,
+    "online": null,
+    "image": "toyota-innova-hycross-touch-screen-guard-2023-2026-list1.webp"
+   },
+   {
+    "finish": "Matte",
+    "fit": "8\"",
+    "price": 300,
+    "online": null,
+    "image": "toyota-innova-hycross-touch-screen-guard-2023-2026-list1.webp"
+   },
+   {
+    "finish": "Glossy",
+    "fit": "10\"",
+    "price": 300,
+    "online": null,
+    "image": "toyota-innova-hycross-touch-screen-guard-2023-2026-list2.webp"
+   },
+   {
+    "finish": "Matte",
+    "fit": "10\"",
+    "price": 300,
+    "online": null,
+    "image": "toyota-innova-hycross-touch-screen-guard-2023-2026-list2.webp"
+   }
+  ]
+ },
+ {
   "slug": "mahindra-xuv-500-accessories-touch-screen-guard",
   "kind": "screen",
   "brand": "Mahindra",
@@ -2757,7 +3362,7 @@
    {
     "finish": "Matte",
     "fit": "Full screen for AX3, AX5, AX7, AX7 Luxury",
-    "price": 570,
+    "price": 500,
     "online": 799,
     "image": "mahindra-xuv-700-touch-screen-guard-2021-2025-4581724.webp"
    }
@@ -3018,7 +3623,7 @@
    {
     "finish": "Matte",
     "fit": "",
-    "price": 350,
+    "price": 300,
     "online": 449,
     "image": "mahindra-xuv-400-ev-instrument-cluster-mid-screen-guard-2024-4969293.webp"
    }
@@ -3093,7 +3698,7 @@
    {
     "finish": "Matte",
     "fit": "",
-    "price": 670,
+    "price": 570,
     "online": 799,
     "image": "mahindra-be-6-touch-screen-guard-2025-2026-4822256.webp"
    }
@@ -3161,9 +3766,39 @@
    {
     "finish": "Matte",
     "fit": "",
-    "price": 900,
+    "price": 720,
     "online": 1199,
     "image": "mahindra-xuv-7xo-full-touch-screen-guard-9794333.webp"
+   }
+  ]
+ },
+ {
+  "slug": "mahindra-scorpio-n-facelift-screen-guard-2026",
+  "kind": "screen",
+  "brand": "Mahindra",
+  "brandSlug": "mahindra",
+  "model": "Scorpio-N Facelift",
+  "modelSlug": "scorpio-n-facelift",
+  "years": "2026",
+  "name": "Mahindra Scorpio-N Facelift",
+  "size": "",
+  "what": "touch screen guard",
+  "parts": [
+   "Touch screen"
+  ],
+  "note": "",
+  "link": "https://gearguard.in/products/mahindra-scorpio-n-facelift-screen-guard-2026",
+  "checked": "2026-12-20",
+  "images": [
+   "mahindra-scorpio-n-facelift-screen-guard-2026-list1.webp"
+  ],
+  "variants": [
+   {
+    "finish": "Glossy",
+    "fit": "",
+    "price": 350,
+    "online": null,
+    "image": "mahindra-scorpio-n-facelift-screen-guard-2026-list1.webp"
    }
   ]
  },
@@ -3436,6 +4071,2531 @@
     "price": 300,
     "online": 299,
     "image": "compatible-screen-protector-for-xuv-700-1148034.webp"
+   }
+  ]
+ },
+ {
+  "slug": "mahindra-scorpio-n-instrument-cluster-screen-guard-2022-2026",
+  "kind": "screen",
+  "brand": "Mahindra",
+  "brandSlug": "mahindra",
+  "model": "Scorpio-N",
+  "modelSlug": "scorpio-n",
+  "years": "2022–2026",
+  "name": "Mahindra Scorpio-N",
+  "size": "",
+  "what": "instrument cluster guard",
+  "parts": [
+   "Instrument cluster"
+  ],
+  "note": "",
+  "link": "https://gearguard.in/products/mahindra-scorpio-n-instrument-cluster-screen-guard-2022-2026",
+  "checked": "2026-12-20",
+  "images": [
+   "mahindra-scorpio-n-instrument-cluster-screen-guard-2022-2026-list1.webp"
+  ],
+  "variants": [
+   {
+    "finish": "Glossy",
+    "fit": "",
+    "price": 300,
+    "online": null,
+    "image": "mahindra-scorpio-n-instrument-cluster-screen-guard-2022-2026-list1.webp"
+   }
+  ]
+ },
+ {
+  "slug": "mahindra-scorpio-n-infotainment-system-instrument-cluster-screen-guard-2022-2026",
+  "kind": "screen",
+  "brand": "Mahindra",
+  "brandSlug": "mahindra",
+  "model": "Scorpio-N",
+  "modelSlug": "scorpio-n",
+  "years": "2022–2026",
+  "name": "Mahindra Scorpio-N",
+  "size": "",
+  "what": "combo screen guard",
+  "parts": [
+   "Touch screen",
+   "Instrument cluster"
+  ],
+  "note": "",
+  "link": "https://gearguard.in/products/mahindra-scorpio-n-infotainment-system-instrument-cluster-screen-guard-2022-2026",
+  "checked": "2026-12-20",
+  "images": [
+   "mahindra-scorpio-n-infotainment-system-instrument-cluster-screen-guard-2022-2026-list1.webp"
+  ],
+  "variants": [
+   {
+    "finish": "Glossy",
+    "fit": "",
+    "price": 350,
+    "online": null,
+    "image": "mahindra-scorpio-n-infotainment-system-instrument-cluster-screen-guard-2022-2026-list1.webp"
+   }
+  ]
+ },
+ {
+  "slug": "mahindra-xuv-300-accessories-touch-screen-guard",
+  "kind": "screen",
+  "brand": "Mahindra",
+  "brandSlug": "mahindra",
+  "model": "XUV300",
+  "modelSlug": "xuv300",
+  "years": "2019–2024",
+  "name": "Mahindra XUV300",
+  "size": "",
+  "what": "touch screen guard",
+  "parts": [
+   "Touch screen"
+  ],
+  "note": "",
+  "link": "https://gearguard.in/products/mahindra-xuv-300-accessories-touch-screen-guard",
+  "checked": "2026-12-20",
+  "images": [
+   "mahindra-xuv-300-accessories-touch-screen-guard-list1.webp"
+  ],
+  "variants": [
+   {
+    "finish": "Glossy",
+    "fit": "",
+    "price": 300,
+    "online": null,
+    "image": "mahindra-xuv-300-accessories-touch-screen-guard-list1.webp"
+   }
+  ]
+ },
+ {
+  "slug": "mahindra-tuv-300-accessories-touch-screen-guard",
+  "kind": "screen",
+  "brand": "Mahindra",
+  "brandSlug": "mahindra",
+  "model": "TUV 300",
+  "modelSlug": "tuv-300",
+  "years": "2019–2020",
+  "name": "Mahindra TUV 300",
+  "size": "",
+  "what": "touch screen guard",
+  "parts": [
+   "Touch screen"
+  ],
+  "note": "",
+  "link": "https://gearguard.in/products/mahindra-tuv-300-accessories-touch-screen-guard",
+  "checked": "2026-12-20",
+  "images": [
+   "mahindra-tuv-300-accessories-touch-screen-guard-list1.webp"
+  ],
+  "variants": [
+   {
+    "finish": "Glossy",
+    "fit": "",
+    "price": 300,
+    "online": null,
+    "image": "mahindra-tuv-300-accessories-touch-screen-guard-list1.webp"
+   }
+  ]
+ },
+ {
+  "slug": "maruti-suzuki-xl6-accessories-touch-screen-guard",
+  "kind": "screen",
+  "brand": "Maruti Suzuki",
+  "brandSlug": "maruti-suzuki",
+  "model": "XL6",
+  "modelSlug": "xl6",
+  "years": "2019–2022",
+  "name": "Maruti Suzuki XL6",
+  "size": "",
+  "what": "touch screen guard",
+  "parts": [
+   "Touch screen"
+  ],
+  "note": "",
+  "link": "https://gearguard.in/products/maruti-suzuki-xl6-accessories-touch-screen-guard",
+  "checked": "2026-12-20",
+  "images": [
+   "maruti-suzuki-xl6-accessories-touch-screen-guard-list1.webp"
+  ],
+  "variants": [
+   {
+    "finish": "",
+    "fit": "7\" for Alpha, Alpha+, Zeta AT, Alpha AT",
+    "price": 300,
+    "online": null,
+    "image": "maruti-suzuki-xl6-accessories-touch-screen-guard-list1.webp"
+   }
+  ]
+ },
+ {
+  "slug": "maruti-suzuki-s-presso-accessories-touch-screen-guard",
+  "kind": "screen",
+  "brand": "Maruti Suzuki",
+  "brandSlug": "maruti-suzuki",
+  "model": "S-Presso",
+  "modelSlug": "s-presso",
+  "years": "2019–2026",
+  "name": "Maruti Suzuki S-Presso",
+  "size": "",
+  "what": "touch screen guard",
+  "parts": [
+   "Touch screen"
+  ],
+  "note": "",
+  "link": "https://gearguard.in/products/maruti-suzuki-s-presso-accessories-touch-screen-guard",
+  "checked": "2026-12-20",
+  "images": [
+   "maruti-suzuki-s-presso-accessories-touch-screen-guard-list1.webp"
+  ],
+  "variants": [
+   {
+    "finish": "",
+    "fit": "7\" for VXi Plus, VXi(O)",
+    "price": 300,
+    "online": null,
+    "image": "maruti-suzuki-s-presso-accessories-touch-screen-guard-list1.webp"
+   }
+  ]
+ },
+ {
+  "slug": "maruti-suzuki-ertiga-accessories-touch-screen-guard",
+  "kind": "screen",
+  "brand": "Maruti Suzuki",
+  "brandSlug": "maruti-suzuki",
+  "model": "Ertiga",
+  "modelSlug": "ertiga",
+  "years": "2022–2026",
+  "name": "Maruti Suzuki Ertiga",
+  "size": "",
+  "what": "touch screen guard",
+  "parts": [
+   "Touch screen"
+  ],
+  "note": "",
+  "link": "https://gearguard.in/products/maruti-suzuki-ertiga-accessories-touch-screen-guard",
+  "checked": "2026-12-20",
+  "images": [
+   "maruti-suzuki-ertiga-accessories-touch-screen-guard-list1.webp"
+  ],
+  "variants": [
+   {
+    "finish": "",
+    "fit": "7\" for ZXi, ZXi Plus",
+    "price": 300,
+    "online": null,
+    "image": "maruti-suzuki-ertiga-accessories-touch-screen-guard-list1.webp"
+   }
+  ]
+ },
+ {
+  "slug": "maruti-suzuki-ignis-accessories-touch-screen-guard-1",
+  "kind": "screen",
+  "brand": "Maruti Suzuki",
+  "brandSlug": "maruti-suzuki",
+  "model": "Ignis",
+  "modelSlug": "ignis",
+  "years": "2020–2026",
+  "name": "Maruti Suzuki Ignis",
+  "size": "",
+  "what": "touch screen guard",
+  "parts": [
+   "Touch screen"
+  ],
+  "note": "",
+  "link": "https://gearguard.in/products/maruti-suzuki-ignis-accessories-touch-screen-guard-1",
+  "checked": "2026-12-20",
+  "images": [
+   "maruti-suzuki-ignis-accessories-touch-screen-guard-1-list1.webp"
+  ],
+  "variants": [
+   {
+    "finish": "",
+    "fit": "7\" for Zeta, Alpha",
+    "price": 300,
+    "online": null,
+    "image": "maruti-suzuki-ignis-accessories-touch-screen-guard-1-list1.webp"
+   }
+  ]
+ },
+ {
+  "slug": "maruti-suzuki-swift-accessories-touch-screen-guard-1",
+  "kind": "screen",
+  "brand": "Maruti Suzuki",
+  "brandSlug": "maruti-suzuki",
+  "model": "Swift",
+  "modelSlug": "swift",
+  "years": "2018–2023",
+  "name": "Maruti Suzuki Swift",
+  "size": "",
+  "what": "touch screen guard",
+  "parts": [
+   "Touch screen"
+  ],
+  "note": "",
+  "link": "https://gearguard.in/products/maruti-suzuki-swift-accessories-touch-screen-guard-1",
+  "checked": "2026-12-20",
+  "images": [
+   "maruti-suzuki-swift-accessories-touch-screen-guard-1-list1.webp"
+  ],
+  "variants": [
+   {
+    "finish": "",
+    "fit": "7\" for ZXi, ZXi Plus",
+    "price": 300,
+    "online": null,
+    "image": "maruti-suzuki-swift-accessories-touch-screen-guard-1-list1.webp"
+   },
+   {
+    "finish": "Matte",
+    "fit": "7\" for ZXi, ZXi Plus",
+    "price": 300,
+    "online": null,
+    "image": "maruti-suzuki-swift-accessories-touch-screen-guard-1-list1.webp"
+   }
+  ]
+ },
+ {
+  "slug": "maruti-suzuki-s-cross-accessories-touch-screen-guard-1",
+  "kind": "screen",
+  "brand": "Maruti Suzuki",
+  "brandSlug": "maruti-suzuki",
+  "model": "S-Cross",
+  "modelSlug": "s-cross",
+  "years": "2021–2022",
+  "name": "Maruti Suzuki S-Cross",
+  "size": "",
+  "what": "touch screen guard",
+  "parts": [
+   "Touch screen"
+  ],
+  "note": "",
+  "link": "https://gearguard.in/products/maruti-suzuki-s-cross-accessories-touch-screen-guard-1",
+  "checked": "2026-12-20",
+  "images": [
+   "maruti-suzuki-s-cross-accessories-touch-screen-guard-1-list1.webp"
+  ],
+  "variants": [
+   {
+    "finish": "",
+    "fit": "7\" for Zeta, Alpha",
+    "price": 300,
+    "online": null,
+    "image": "maruti-suzuki-s-cross-accessories-touch-screen-guard-1-list1.webp"
+   }
+  ]
+ },
+ {
+  "slug": "maruti-suzuki-baleno-facelift-2022-accessories-touch-screen-guard",
+  "kind": "screen",
+  "brand": "Maruti Suzuki",
+  "brandSlug": "maruti-suzuki",
+  "model": "Baleno",
+  "modelSlug": "baleno",
+  "years": "2022–2026",
+  "name": "Maruti Suzuki Baleno Facelift",
+  "size": "",
+  "what": "touch screen guard",
+  "parts": [
+   "Touch screen"
+  ],
+  "note": "",
+  "link": "https://gearguard.in/products/maruti-suzuki-baleno-facelift-2022-accessories-touch-screen-guard",
+  "checked": "2026-12-20",
+  "images": [
+   "maruti-suzuki-baleno-facelift-2022-accessories-touch-screen-guard-list1.webp",
+   "maruti-suzuki-baleno-facelift-2022-accessories-touch-screen-guard-list2.webp"
+  ],
+  "variants": [
+   {
+    "finish": "Glossy",
+    "fit": "7\" for Delta, Zeta",
+    "price": 300,
+    "online": null,
+    "image": "maruti-suzuki-baleno-facelift-2022-accessories-touch-screen-guard-list1.webp"
+   },
+   {
+    "finish": "Glossy",
+    "fit": "9\" for Alpha",
+    "price": 300,
+    "online": null,
+    "image": "maruti-suzuki-baleno-facelift-2022-accessories-touch-screen-guard-list2.webp"
+   },
+   {
+    "finish": "Matte",
+    "fit": "7\" for Delta, Zeta",
+    "price": 300,
+    "online": null,
+    "image": "maruti-suzuki-baleno-facelift-2022-accessories-touch-screen-guard-list1.webp"
+   },
+   {
+    "finish": "Matte",
+    "fit": "9\" for Alpha",
+    "price": 300,
+    "online": null,
+    "image": "maruti-suzuki-baleno-facelift-2022-accessories-touch-screen-guard-list2.webp"
+   }
+  ]
+ },
+ {
+  "slug": "maruti-suzuki-fronx-touch-screen-guard-2023-2026",
+  "kind": "screen",
+  "brand": "Maruti Suzuki",
+  "brandSlug": "maruti-suzuki",
+  "model": "Fronx",
+  "modelSlug": "fronx",
+  "years": "2023–2026",
+  "name": "Maruti Suzuki Fronx",
+  "size": "",
+  "what": "touch screen guard",
+  "parts": [
+   "Touch screen"
+  ],
+  "note": "",
+  "link": "https://gearguard.in/products/maruti-suzuki-fronx-touch-screen-guard-2023-2026",
+  "checked": "2026-12-20",
+  "images": [
+   "maruti-suzuki-fronx-touch-screen-guard-2023-2026-list1.webp",
+   "maruti-suzuki-fronx-touch-screen-guard-2023-2026-list2.webp"
+  ],
+  "variants": [
+   {
+    "finish": "Glossy",
+    "fit": "9\" for Alpha",
+    "price": 300,
+    "online": null,
+    "image": "maruti-suzuki-fronx-touch-screen-guard-2023-2026-list1.webp"
+   },
+   {
+    "finish": "Matte",
+    "fit": "9\" for Alpha",
+    "price": 300,
+    "online": null,
+    "image": "maruti-suzuki-fronx-touch-screen-guard-2023-2026-list1.webp"
+   },
+   {
+    "finish": "Glossy",
+    "fit": "7\" for Delta, Delta Plus, Zeta",
+    "price": 300,
+    "online": null,
+    "image": "maruti-suzuki-fronx-touch-screen-guard-2023-2026-list2.webp"
+   },
+   {
+    "finish": "Matte",
+    "fit": "7\" for Delta, Delta Plus, Zeta",
+    "price": 300,
+    "online": null,
+    "image": "maruti-suzuki-fronx-touch-screen-guard-2023-2026-list2.webp"
+   }
+  ]
+ },
+ {
+  "slug": "maruti-suzuki-baleno-2022-2023-screen-protector",
+  "kind": "screen",
+  "brand": "Maruti Suzuki",
+  "brandSlug": "maruti-suzuki",
+  "model": "Baleno",
+  "modelSlug": "baleno",
+  "years": "2022–2026",
+  "name": "Maruti Suzuki Baleno",
+  "size": "",
+  "what": "touch screen guard",
+  "parts": [
+   "Touch screen"
+  ],
+  "note": "",
+  "link": "https://gearguard.in/products/maruti-suzuki-baleno-2022-2023-screen-protector",
+  "checked": "2026-12-20",
+  "images": [
+   "maruti-suzuki-baleno-2022-2023-screen-protector-list1.webp",
+   "maruti-suzuki-baleno-2022-2023-screen-protector-list2.webp"
+  ],
+  "variants": [
+   {
+    "finish": "Glossy",
+    "fit": "7\" for Zeta",
+    "price": 300,
+    "online": null,
+    "image": "maruti-suzuki-baleno-2022-2023-screen-protector-list1.webp"
+   },
+   {
+    "finish": "Matte",
+    "fit": "7\" for Zeta",
+    "price": 300,
+    "online": null,
+    "image": "maruti-suzuki-baleno-2022-2023-screen-protector-list1.webp"
+   },
+   {
+    "finish": "Glossy",
+    "fit": "9\" for Alpha",
+    "price": 300,
+    "online": null,
+    "image": "maruti-suzuki-baleno-2022-2023-screen-protector-list2.webp"
+   },
+   {
+    "finish": "Matte",
+    "fit": "9\" for Alpha",
+    "price": 300,
+    "online": null,
+    "image": "maruti-suzuki-baleno-2022-2023-screen-protector-list2.webp"
+   }
+  ]
+ },
+ {
+  "slug": "maruti-suzuki-jimny-2023-accessories-touch-screen-guard",
+  "kind": "screen",
+  "brand": "Maruti Suzuki",
+  "brandSlug": "maruti-suzuki",
+  "model": "Jimny",
+  "modelSlug": "jimny",
+  "years": "2023–2026",
+  "name": "Maruti Suzuki Jimny",
+  "size": "",
+  "what": "touch screen guard",
+  "parts": [
+   "Touch screen"
+  ],
+  "note": "",
+  "link": "https://gearguard.in/products/maruti-suzuki-jimny-2023-accessories-touch-screen-guard",
+  "checked": "2026-12-20",
+  "images": [
+   "maruti-suzuki-jimny-2023-accessories-touch-screen-guard-list1.webp",
+   "maruti-suzuki-jimny-2023-accessories-touch-screen-guard-list2.webp"
+  ],
+  "variants": [
+   {
+    "finish": "Glossy",
+    "fit": "7\" for Zeta",
+    "price": 300,
+    "online": null,
+    "image": "maruti-suzuki-jimny-2023-accessories-touch-screen-guard-list1.webp"
+   },
+   {
+    "finish": "Glossy",
+    "fit": "9\" for Alpha",
+    "price": 300,
+    "online": null,
+    "image": "maruti-suzuki-jimny-2023-accessories-touch-screen-guard-list2.webp"
+   },
+   {
+    "finish": "Matte",
+    "fit": "9\" for Alpha",
+    "price": 300,
+    "online": null,
+    "image": "maruti-suzuki-jimny-2023-accessories-touch-screen-guard-list2.webp"
+   },
+   {
+    "finish": "Matte",
+    "fit": "7\" for Zeta",
+    "price": 300,
+    "online": null,
+    "image": "maruti-suzuki-jimny-2023-accessories-touch-screen-guard-list1.webp"
+   }
+  ]
+ },
+ {
+  "slug": "maruti-suzuki-invicto-touch-screen-guard-2023-2026",
+  "kind": "screen",
+  "brand": "Maruti Suzuki",
+  "brandSlug": "maruti-suzuki",
+  "model": "Invicto",
+  "modelSlug": "invicto",
+  "years": "2023–2026",
+  "name": "Maruti Suzuki Invicto",
+  "size": "",
+  "what": "touch screen guard",
+  "parts": [
+   "Touch screen"
+  ],
+  "note": "",
+  "link": "https://gearguard.in/products/maruti-suzuki-invicto-touch-screen-guard-2023-2026",
+  "checked": "2026-12-20",
+  "images": [
+   "maruti-suzuki-invicto-touch-screen-guard-2023-2026-list1.webp",
+   "maruti-suzuki-invicto-touch-screen-guard-2023-2026-list2.webp"
+  ],
+  "variants": [
+   {
+    "finish": "Glossy",
+    "fit": "10.1\" for Alpha Plus",
+    "price": 300,
+    "online": null,
+    "image": "maruti-suzuki-invicto-touch-screen-guard-2023-2026-list1.webp"
+   },
+   {
+    "finish": "Matte",
+    "fit": "10.1\" for Alpha Plus",
+    "price": 300,
+    "online": null,
+    "image": "maruti-suzuki-invicto-touch-screen-guard-2023-2026-list1.webp"
+   },
+   {
+    "finish": "Glossy",
+    "fit": "8\" for Zeta Plus",
+    "price": 300,
+    "online": null,
+    "image": "maruti-suzuki-invicto-touch-screen-guard-2023-2026-list2.webp"
+   },
+   {
+    "finish": "Matte",
+    "fit": "8\" for Zeta Plus",
+    "price": 300,
+    "online": null,
+    "image": "maruti-suzuki-invicto-touch-screen-guard-2023-2026-list2.webp"
+   }
+  ]
+ },
+ {
+  "slug": "maruti-suzuki-brezza-touch-screen-protector-2022-2026",
+  "kind": "screen",
+  "brand": "Maruti Suzuki",
+  "brandSlug": "maruti-suzuki",
+  "model": "Brezza",
+  "modelSlug": "brezza",
+  "years": "2022–2026",
+  "name": "Maruti Suzuki Brezza",
+  "size": "",
+  "what": "touch screen guard",
+  "parts": [
+   "Touch screen"
+  ],
+  "note": "",
+  "link": "https://gearguard.in/products/maruti-suzuki-brezza-touch-screen-protector-2022-2026",
+  "checked": "2026-12-20",
+  "images": [
+   "maruti-suzuki-brezza-touch-screen-protector-2022-2026-list1.webp",
+   "maruti-suzuki-brezza-touch-screen-protector-2022-2026-list2.webp"
+  ],
+  "variants": [
+   {
+    "finish": "Glossy",
+    "fit": "7\" for VXi, ZXi",
+    "price": 300,
+    "online": null,
+    "image": "maruti-suzuki-brezza-touch-screen-protector-2022-2026-list1.webp"
+   },
+   {
+    "finish": "Matte",
+    "fit": "7\" for VXi, ZXi",
+    "price": 300,
+    "online": null,
+    "image": "maruti-suzuki-brezza-touch-screen-protector-2022-2026-list1.webp"
+   },
+   {
+    "finish": "Glossy",
+    "fit": "9\" for ZXi+",
+    "price": 300,
+    "online": null,
+    "image": "maruti-suzuki-brezza-touch-screen-protector-2022-2026-list2.webp"
+   },
+   {
+    "finish": "Matte",
+    "fit": "9\" for ZXi+",
+    "price": 300,
+    "online": null,
+    "image": "maruti-suzuki-brezza-touch-screen-protector-2022-2026-list2.webp"
+   }
+  ]
+ },
+ {
+  "slug": "maruti-suzuki-dzire-accessories-touch-screen-guard-2019-2021",
+  "kind": "screen",
+  "brand": "Maruti Suzuki",
+  "brandSlug": "maruti-suzuki",
+  "model": "Dzire",
+  "modelSlug": "dzire",
+  "years": "2019–2023",
+  "name": "Maruti Suzuki Dzire",
+  "size": "",
+  "what": "touch screen guard",
+  "parts": [
+   "Touch screen"
+  ],
+  "note": "",
+  "link": "https://gearguard.in/products/maruti-suzuki-dzire-accessories-touch-screen-guard-2019-2021",
+  "checked": "2026-12-20",
+  "images": [
+   "maruti-suzuki-dzire-accessories-touch-screen-guard-2019-2021-list1.webp"
+  ],
+  "variants": [
+   {
+    "finish": "Glossy",
+    "fit": "7\" for ZXi, ZXi Plus",
+    "price": 300,
+    "online": null,
+    "image": "maruti-suzuki-dzire-accessories-touch-screen-guard-2019-2021-list1.webp"
+   },
+   {
+    "finish": "Matte",
+    "fit": "7\" for ZXi, ZXi Plus",
+    "price": 300,
+    "online": null,
+    "image": "maruti-suzuki-dzire-accessories-touch-screen-guard-2019-2021-list1.webp"
+   }
+  ]
+ },
+ {
+  "slug": "maruti-suzuki-grand-vitara-screen-protector-2022-2026",
+  "kind": "screen",
+  "brand": "Maruti Suzuki",
+  "brandSlug": "maruti-suzuki",
+  "model": "Grand Vitara",
+  "modelSlug": "grand-vitara",
+  "years": "2022–2026",
+  "name": "Maruti Suzuki Grand Vitara",
+  "size": "",
+  "what": "touch screen guard",
+  "parts": [
+   "Touch screen"
+  ],
+  "note": "",
+  "link": "https://gearguard.in/products/maruti-suzuki-grand-vitara-screen-protector-2022-2026",
+  "checked": "2026-12-20",
+  "images": [
+   "maruti-suzuki-grand-vitara-screen-protector-2022-2026-list1.webp",
+   "maruti-suzuki-grand-vitara-screen-protector-2022-2026-list2.webp"
+  ],
+  "variants": [
+   {
+    "finish": "Glossy",
+    "fit": "7\" for Delta",
+    "price": 300,
+    "online": null,
+    "image": "maruti-suzuki-grand-vitara-screen-protector-2022-2026-list1.webp"
+   },
+   {
+    "finish": "Glossy",
+    "fit": "9\" for Zeta, Alpha, Zeta Plus, Alpha Plus",
+    "price": 300,
+    "online": null,
+    "image": "maruti-suzuki-grand-vitara-screen-protector-2022-2026-list2.webp"
+   },
+   {
+    "finish": "Matte",
+    "fit": "7\" for Delta",
+    "price": 300,
+    "online": null,
+    "image": "maruti-suzuki-grand-vitara-screen-protector-2022-2026-list1.webp"
+   },
+   {
+    "finish": "Matte",
+    "fit": "9\" for Zeta, Alpha, Zeta Plus, Alpha Plus",
+    "price": 300,
+    "online": null,
+    "image": "maruti-suzuki-grand-vitara-screen-protector-2022-2026-list2.webp"
+   }
+  ]
+ },
+ {
+  "slug": "maruti-suzuki-wagon-r-accessories-touch-screen-guard",
+  "kind": "screen",
+  "brand": "Maruti Suzuki",
+  "brandSlug": "maruti-suzuki",
+  "model": "Wagon R",
+  "modelSlug": "wagon-r",
+  "years": "2022–2026",
+  "name": "Maruti Suzuki Wagon R",
+  "size": "",
+  "what": "touch screen guard",
+  "parts": [
+   "Touch screen"
+  ],
+  "note": "",
+  "link": "https://gearguard.in/products/maruti-suzuki-wagon-r-accessories-touch-screen-guard",
+  "checked": "2026-12-20",
+  "images": [
+   "maruti-suzuki-wagon-r-accessories-touch-screen-guard-list1.webp"
+  ],
+  "variants": [
+   {
+    "finish": "Glossy",
+    "fit": "7\" for ZXi, ZXi Plus",
+    "price": 300,
+    "online": null,
+    "image": "maruti-suzuki-wagon-r-accessories-touch-screen-guard-list1.webp"
+   },
+   {
+    "finish": "Matte",
+    "fit": "7\" for ZXi, ZXi Plus",
+    "price": 300,
+    "online": null,
+    "image": "maruti-suzuki-wagon-r-accessories-touch-screen-guard-list1.webp"
+   }
+  ]
+ },
+ {
+  "slug": "maruti-suzuki-baleno-touch-screen-guard-2019",
+  "kind": "screen",
+  "brand": "Maruti Suzuki",
+  "brandSlug": "maruti-suzuki",
+  "model": "Baleno",
+  "modelSlug": "baleno",
+  "years": "2019–2021",
+  "name": "Maruti Suzuki Baleno",
+  "size": "",
+  "what": "touch screen guard",
+  "parts": [
+   "Touch screen"
+  ],
+  "note": "",
+  "link": "https://gearguard.in/products/maruti-suzuki-baleno-touch-screen-guard-2019",
+  "checked": "2026-12-20",
+  "images": [
+   "maruti-suzuki-baleno-touch-screen-guard-2019-list1.webp"
+  ],
+  "variants": [
+   {
+    "finish": "Glossy",
+    "fit": "7\" for Delta",
+    "price": 300,
+    "online": null,
+    "image": "maruti-suzuki-baleno-touch-screen-guard-2019-list1.webp"
+   },
+   {
+    "finish": "Matte",
+    "fit": "7\" for Delta",
+    "price": 300,
+    "online": null,
+    "image": "maruti-suzuki-baleno-touch-screen-guard-2019-list1.webp"
+   }
+  ]
+ },
+ {
+  "slug": "maruti-suzuki-vitara-brezza-accessories-touch-screen-guard",
+  "kind": "screen",
+  "brand": "Maruti Suzuki",
+  "brandSlug": "maruti-suzuki",
+  "model": "Vitara Brezza",
+  "modelSlug": "vitara-brezza",
+  "years": "2016–2022",
+  "name": "Maruti Suzuki Vitara Brezza",
+  "size": "",
+  "what": "touch screen guard",
+  "parts": [
+   "Touch screen"
+  ],
+  "note": "",
+  "link": "https://gearguard.in/products/maruti-suzuki-vitara-brezza-accessories-touch-screen-guard",
+  "checked": "2026-12-20",
+  "images": [
+   "maruti-suzuki-vitara-brezza-accessories-touch-screen-guard-list1.webp"
+  ],
+  "variants": [
+   {
+    "finish": "",
+    "fit": "7\"",
+    "price": 300,
+    "online": null,
+    "image": "maruti-suzuki-vitara-brezza-accessories-touch-screen-guard-list1.webp"
+   }
+  ]
+ },
+ {
+  "slug": "maruti-suzuki-ertiga-touch-screen-guard-2018-2022",
+  "kind": "screen",
+  "brand": "Maruti Suzuki",
+  "brandSlug": "maruti-suzuki",
+  "model": "Ertiga",
+  "modelSlug": "ertiga",
+  "years": "2018–2022",
+  "name": "Maruti Suzuki Ertiga",
+  "size": "",
+  "what": "touch screen guard",
+  "parts": [
+   "Touch screen"
+  ],
+  "note": "",
+  "link": "https://gearguard.in/products/maruti-suzuki-ertiga-touch-screen-guard-2018-2022",
+  "checked": "2026-12-20",
+  "images": [
+   "maruti-suzuki-ertiga-touch-screen-guard-2018-2022-list1.webp"
+  ],
+  "variants": [
+   {
+    "finish": "",
+    "fit": "7\" for ZXi+",
+    "price": 300,
+    "online": null,
+    "image": "maruti-suzuki-ertiga-touch-screen-guard-2018-2022-list1.webp"
+   }
+  ]
+ },
+ {
+  "slug": "maruti-suzuki-swift-infotainment-system-screen-guard-2024-2026",
+  "kind": "screen",
+  "brand": "Maruti Suzuki",
+  "brandSlug": "maruti-suzuki",
+  "model": "Swift",
+  "modelSlug": "swift",
+  "years": "2024–2026",
+  "name": "Maruti Suzuki Swift",
+  "size": "",
+  "what": "touch screen guard",
+  "parts": [
+   "Touch screen"
+  ],
+  "note": "",
+  "link": "https://gearguard.in/products/maruti-suzuki-swift-infotainment-system-screen-guard-2024-2026",
+  "checked": "2026-12-20",
+  "images": [
+   "maruti-suzuki-swift-infotainment-system-screen-guard-2024-2026-list1.webp",
+   "maruti-suzuki-swift-infotainment-system-screen-guard-2024-2026-list2.webp"
+  ],
+  "variants": [
+   {
+    "finish": "Glossy",
+    "fit": "7\" for VXI, VXI(O), ZXI",
+    "price": 300,
+    "online": null,
+    "image": "maruti-suzuki-swift-infotainment-system-screen-guard-2024-2026-list1.webp"
+   },
+   {
+    "finish": "Matte",
+    "fit": "7\" for VXI, VXI(O), ZXI",
+    "price": 300,
+    "online": null,
+    "image": "maruti-suzuki-swift-infotainment-system-screen-guard-2024-2026-list1.webp"
+   },
+   {
+    "finish": "Glossy",
+    "fit": "9\" for ZXI+",
+    "price": 300,
+    "online": null,
+    "image": "maruti-suzuki-swift-infotainment-system-screen-guard-2024-2026-list2.webp"
+   },
+   {
+    "finish": "Matte",
+    "fit": "9\" for ZXI+",
+    "price": 300,
+    "online": null,
+    "image": "maruti-suzuki-swift-infotainment-system-screen-guard-2024-2026-list2.webp"
+   }
+  ]
+ },
+ {
+  "slug": "maruti-suzuki-fronx-ac-panel-screen-guard",
+  "kind": "screen",
+  "brand": "Maruti Suzuki",
+  "brandSlug": "maruti-suzuki",
+  "model": "Fronx",
+  "modelSlug": "fronx",
+  "years": "2023–2026",
+  "name": "Maruti Suzuki Fronx",
+  "size": "",
+  "what": "AC panel guard",
+  "parts": [
+   "AC panel"
+  ],
+  "note": "",
+  "link": "https://gearguard.in/products/maruti-suzuki-fronx-ac-panel-screen-guard",
+  "checked": "2026-12-20",
+  "images": [
+   "maruti-suzuki-fronx-ac-panel-screen-guard-list1.webp"
+  ],
+  "variants": [
+   {
+    "finish": "Glossy",
+    "fit": "",
+    "price": 300,
+    "online": null,
+    "image": "maruti-suzuki-fronx-ac-panel-screen-guard-list1.webp"
+   },
+   {
+    "finish": "Matte",
+    "fit": "",
+    "price": 300,
+    "online": null,
+    "image": "maruti-suzuki-fronx-ac-panel-screen-guard-list1.webp"
+   }
+  ]
+ },
+ {
+  "slug": "maruti-suzuki-brezza-ac-panel-screen-guard-2022-2026",
+  "kind": "screen",
+  "brand": "Maruti Suzuki",
+  "brandSlug": "maruti-suzuki",
+  "model": "Brezza",
+  "modelSlug": "brezza",
+  "years": "2022–2026",
+  "name": "Maruti Suzuki Brezza",
+  "size": "",
+  "what": "AC panel guard",
+  "parts": [
+   "AC panel"
+  ],
+  "note": "",
+  "link": "https://gearguard.in/products/maruti-suzuki-brezza-ac-panel-screen-guard-2022-2026",
+  "checked": "2026-12-20",
+  "images": [
+   "maruti-suzuki-brezza-ac-panel-screen-guard-2022-2026-list1.webp"
+  ],
+  "variants": [
+   {
+    "finish": "Glossy",
+    "fit": "",
+    "price": 300,
+    "online": null,
+    "image": "maruti-suzuki-brezza-ac-panel-screen-guard-2022-2026-list1.webp"
+   },
+   {
+    "finish": "Matte",
+    "fit": "",
+    "price": 300,
+    "online": null,
+    "image": "maruti-suzuki-brezza-ac-panel-screen-guard-2022-2026-list1.webp"
+   }
+  ]
+ },
+ {
+  "slug": "maruti-suzuki-baleno-2023-2024-ac-panel-screen-guard",
+  "kind": "screen",
+  "brand": "Maruti Suzuki",
+  "brandSlug": "maruti-suzuki",
+  "model": "Baleno",
+  "modelSlug": "baleno",
+  "years": "2022–2026",
+  "name": "Maruti Suzuki Baleno",
+  "size": "",
+  "what": "AC panel guard",
+  "parts": [
+   "AC panel"
+  ],
+  "note": "",
+  "link": "https://gearguard.in/products/maruti-suzuki-baleno-2023-2024-ac-panel-screen-guard",
+  "checked": "2026-12-20",
+  "images": [
+   "maruti-suzuki-baleno-2023-2024-ac-panel-screen-guard-list1.webp"
+  ],
+  "variants": [
+   {
+    "finish": "Glossy",
+    "fit": "",
+    "price": 300,
+    "online": null,
+    "image": "maruti-suzuki-baleno-2023-2024-ac-panel-screen-guard-list1.webp"
+   },
+   {
+    "finish": "Matte",
+    "fit": "",
+    "price": 300,
+    "online": null,
+    "image": "maruti-suzuki-baleno-2023-2024-ac-panel-screen-guard-list1.webp"
+   }
+  ]
+ },
+ {
+  "slug": "maruti-suzuki-swift-2024-ac-panel-screen-guard",
+  "kind": "screen",
+  "brand": "Maruti Suzuki",
+  "brandSlug": "maruti-suzuki",
+  "model": "Swift",
+  "modelSlug": "swift",
+  "years": "2024–2026",
+  "name": "Maruti Suzuki Swift",
+  "size": "",
+  "what": "AC panel guard",
+  "parts": [
+   "AC panel"
+  ],
+  "note": "",
+  "link": "https://gearguard.in/products/maruti-suzuki-swift-2024-ac-panel-screen-guard",
+  "checked": "2026-12-20",
+  "images": [
+   "maruti-suzuki-swift-2024-ac-panel-screen-guard-list1.webp"
+  ],
+  "variants": [
+   {
+    "finish": "Glossy",
+    "fit": "",
+    "price": 300,
+    "online": null,
+    "image": "maruti-suzuki-swift-2024-ac-panel-screen-guard-list1.webp"
+   },
+   {
+    "finish": "Matte",
+    "fit": "",
+    "price": 300,
+    "online": null,
+    "image": "maruti-suzuki-swift-2024-ac-panel-screen-guard-list1.webp"
+   }
+  ]
+ },
+ {
+  "slug": "maruti-suzuki-new-dzire-infotainment-system-screen-guard-2024-2026",
+  "kind": "screen",
+  "brand": "Maruti Suzuki",
+  "brandSlug": "maruti-suzuki",
+  "model": "Dzire",
+  "modelSlug": "dzire",
+  "years": "2024–2026",
+  "name": "Maruti Suzuki Dzire",
+  "size": "",
+  "what": "touch screen guard",
+  "parts": [
+   "Touch screen"
+  ],
+  "note": "",
+  "link": "https://gearguard.in/products/maruti-suzuki-new-dzire-infotainment-system-screen-guard-2024-2026",
+  "checked": "2026-12-20",
+  "images": [
+   "maruti-suzuki-new-dzire-infotainment-system-screen-guard-2024-2026-list1.webp",
+   "maruti-suzuki-new-dzire-infotainment-system-screen-guard-2024-2026-list2.webp"
+  ],
+  "variants": [
+   {
+    "finish": "",
+    "fit": "7\" for VXi, ZXi",
+    "price": 300,
+    "online": null,
+    "image": "maruti-suzuki-new-dzire-infotainment-system-screen-guard-2024-2026-list1.webp"
+   },
+   {
+    "finish": "",
+    "fit": "9\" for ZXi+",
+    "price": 300,
+    "online": null,
+    "image": "maruti-suzuki-new-dzire-infotainment-system-screen-guard-2024-2026-list2.webp"
+   }
+  ]
+ },
+ {
+  "slug": "maruti-suzuki-victoris-touch-screen-guard-2025-2026",
+  "kind": "screen",
+  "brand": "Maruti Suzuki",
+  "brandSlug": "maruti-suzuki",
+  "model": "Victoris",
+  "modelSlug": "victoris",
+  "years": "2025–2026",
+  "name": "Maruti Suzuki Victoris",
+  "size": "",
+  "what": "touch screen guard",
+  "parts": [
+   "Touch screen"
+  ],
+  "note": "",
+  "link": "https://gearguard.in/products/maruti-suzuki-victoris-touch-screen-guard-2025-2026",
+  "checked": "2026-12-20",
+  "images": [
+   "maruti-suzuki-victoris-touch-screen-guard-2025-2026-list1.webp",
+   "maruti-suzuki-victoris-touch-screen-guard-2025-2026-list2.webp",
+   "maruti-suzuki-victoris-touch-screen-guard-2025-2026-list3.webp",
+   "maruti-suzuki-victoris-touch-screen-guard-2025-2026-list4.webp"
+  ],
+  "variants": [
+   {
+    "finish": "Glossy",
+    "fit": "7\" for LXI, VXI, ZXI",
+    "price": 300,
+    "online": null,
+    "image": "maruti-suzuki-victoris-touch-screen-guard-2025-2026-list1.webp"
+   },
+   {
+    "finish": "Matte",
+    "fit": "7\" for LXI, VXI, ZXI",
+    "price": 300,
+    "online": null,
+    "image": "maruti-suzuki-victoris-touch-screen-guard-2025-2026-list2.webp"
+   },
+   {
+    "finish": "Glossy",
+    "fit": "10.1\" for ZXI+",
+    "price": 300,
+    "online": null,
+    "image": "maruti-suzuki-victoris-touch-screen-guard-2025-2026-list3.webp"
+   },
+   {
+    "finish": "Matte",
+    "fit": "10.1\" for ZXI+",
+    "price": 300,
+    "online": null,
+    "image": "maruti-suzuki-victoris-touch-screen-guard-2025-2026-list4.webp"
+   }
+  ]
+ },
+ {
+  "slug": "maruti-suzuki-e-vitara-touch-screen-guard-2026",
+  "kind": "screen",
+  "brand": "Maruti Suzuki",
+  "brandSlug": "maruti-suzuki",
+  "model": "e Vitara",
+  "modelSlug": "e-vitara",
+  "years": "2026",
+  "name": "Maruti Suzuki e Vitara",
+  "size": "",
+  "what": "touch screen guard",
+  "parts": [
+   "Touch screen"
+  ],
+  "note": "",
+  "link": "https://gearguard.in/products/maruti-suzuki-e-vitara-touch-screen-guard-2026",
+  "checked": "2026-12-20",
+  "images": [
+   "maruti-suzuki-e-vitara-touch-screen-guard-2026-list1.webp"
+  ],
+  "variants": [
+   {
+    "finish": "Glossy",
+    "fit": "Full screen",
+    "price": 570,
+    "online": null,
+    "image": "maruti-suzuki-e-vitara-touch-screen-guard-2026-list1.webp"
+   }
+  ]
+ },
+ {
+  "slug": "aftermarket-blaupunkt-key-largo-970-10-1-android-car-radio-stereo-touch-screen-guard-2023-2026",
+  "kind": "screen",
+  "brand": "Android Stereo",
+  "brandSlug": "android-stereo",
+  "model": "Blaupunkt Key Largo 970",
+  "modelSlug": "blaupunkt-key-largo-970",
+  "years": "2023–2026",
+  "name": "Android Stereo Blaupunkt Key Largo 970",
+  "size": "",
+  "what": "touch screen guard",
+  "parts": [
+   "Touch screen"
+  ],
+  "note": "",
+  "link": "https://gearguard.in/products/aftermarket-blaupunkt-key-largo-970-10-1-android-car-radio-stereo-touch-screen-guard-2023-2026",
+  "checked": "2026-12-20",
+  "images": [
+   "aftermarket-blaupunkt-key-largo-970-10-1-android-car-radio-stereo-touch-screen-guard-2023-2026-list1.webp",
+   "aftermarket-blaupunkt-key-largo-970-10-1-android-car-radio-stereo-touch-screen-guard-2023-2026-list2.webp"
+  ],
+  "variants": [
+   {
+    "finish": "Glossy",
+    "fit": "10.1\"",
+    "price": 300,
+    "online": null,
+    "image": "aftermarket-blaupunkt-key-largo-970-10-1-android-car-radio-stereo-touch-screen-guard-2023-2026-list1.webp"
+   },
+   {
+    "finish": "Matte",
+    "fit": "10.1\"",
+    "price": 300,
+    "online": null,
+    "image": "aftermarket-blaupunkt-key-largo-970-10-1-android-car-radio-stereo-touch-screen-guard-2023-2026-list2.webp"
+   }
+  ]
+ },
+ {
+  "slug": "blaupunkt-san-marcos-370-accessories-touch-screen-guard-after-market",
+  "kind": "screen",
+  "brand": "Android Stereo",
+  "brandSlug": "android-stereo",
+  "model": "Blaupunkt San Marcos 370",
+  "modelSlug": "blaupunkt-san-marcos-370",
+  "years": "2023–2026",
+  "name": "Android Stereo Blaupunkt San Marcos 370",
+  "size": "",
+  "what": "touch screen guard",
+  "parts": [
+   "Touch screen"
+  ],
+  "note": "",
+  "link": "https://gearguard.in/products/blaupunkt-san-marcos-370-accessories-touch-screen-guard-after-market",
+  "checked": "2026-12-20",
+  "images": [
+   "blaupunkt-san-marcos-370-accessories-touch-screen-guard-after-market-list1.webp",
+   "blaupunkt-san-marcos-370-accessories-touch-screen-guard-after-market-list2.webp"
+  ],
+  "variants": [
+   {
+    "finish": "Glossy",
+    "fit": "",
+    "price": 300,
+    "online": null,
+    "image": "blaupunkt-san-marcos-370-accessories-touch-screen-guard-after-market-list1.webp"
+   },
+   {
+    "finish": "Matte",
+    "fit": "",
+    "price": 300,
+    "online": null,
+    "image": "blaupunkt-san-marcos-370-accessories-touch-screen-guard-after-market-list2.webp"
+   }
+  ]
+ },
+ {
+  "slug": "aftermarket-9inch-android-stereo-touch-screen-guard-2020-2026",
+  "kind": "screen",
+  "brand": "Android Stereo",
+  "brandSlug": "android-stereo",
+  "model": "Universal",
+  "modelSlug": "universal",
+  "years": "2023–2026",
+  "name": "Android Stereo Universal",
+  "size": "",
+  "what": "touch screen guard",
+  "parts": [
+   "Touch screen"
+  ],
+  "note": "",
+  "link": "https://gearguard.in/products/aftermarket-9inch-android-stereo-touch-screen-guard-2020-2026",
+  "checked": "2026-12-20",
+  "images": [
+   "aftermarket-9inch-android-stereo-touch-screen-guard-2020-2026-list1.webp"
+  ],
+  "variants": [
+   {
+    "finish": "Glossy",
+    "fit": "9\"",
+    "price": 300,
+    "online": null,
+    "image": "aftermarket-9inch-android-stereo-touch-screen-guard-2020-2026-list1.webp"
+   }
+  ]
+ },
+ {
+  "slug": "skoda-kushaq-accessories-touch-screen-guard",
+  "kind": "screen",
+  "brand": "Skoda",
+  "brandSlug": "skoda",
+  "model": "Kushaq",
+  "modelSlug": "kushaq",
+  "years": "2024–2026",
+  "name": "Skoda Kushaq",
+  "size": "",
+  "what": "touch screen guard",
+  "parts": [
+   "Touch screen"
+  ],
+  "note": "",
+  "link": "https://gearguard.in/products/skoda-kushaq-accessories-touch-screen-guard",
+  "checked": "2026-12-20",
+  "images": [
+   "skoda-kushaq-accessories-touch-screen-guard-list1.webp",
+   "skoda-kushaq-accessories-touch-screen-guard-list2.webp"
+  ],
+  "variants": [
+   {
+    "finish": "Glossy",
+    "fit": "7\" for Active, Onyx",
+    "price": 300,
+    "online": null,
+    "image": "skoda-kushaq-accessories-touch-screen-guard-list1.webp"
+   },
+   {
+    "finish": "Matte",
+    "fit": "7\" for Active, Onyx",
+    "price": 300,
+    "online": null,
+    "image": "skoda-kushaq-accessories-touch-screen-guard-list1.webp"
+   },
+   {
+    "finish": "Glossy",
+    "fit": "10\" for Ambition, Style, Monte Carlo",
+    "price": 300,
+    "online": null,
+    "image": "skoda-kushaq-accessories-touch-screen-guard-list2.webp"
+   },
+   {
+    "finish": "Matte",
+    "fit": "10\" for Ambition, Style, Monte Carlo",
+    "price": 300,
+    "online": null,
+    "image": "skoda-kushaq-accessories-touch-screen-guard-list2.webp"
+   }
+  ]
+ },
+ {
+  "slug": "skoda-superb-accessories-touch-screen-guard",
+  "kind": "screen",
+  "brand": "Skoda",
+  "brandSlug": "skoda",
+  "model": "Superb",
+  "modelSlug": "superb",
+  "years": "2023–2026",
+  "name": "Skoda Superb",
+  "size": "",
+  "what": "touch screen guard",
+  "parts": [
+   "Touch screen"
+  ],
+  "note": "",
+  "link": "https://gearguard.in/products/skoda-superb-accessories-touch-screen-guard",
+  "checked": "2026-12-20",
+  "images": [
+   "skoda-superb-accessories-touch-screen-guard-list1.webp",
+   "skoda-superb-accessories-touch-screen-guard-list2.webp"
+  ],
+  "variants": [
+   {
+    "finish": "Glossy",
+    "fit": "",
+    "price": 300,
+    "online": null,
+    "image": "skoda-superb-accessories-touch-screen-guard-list1.webp"
+   },
+   {
+    "finish": "Matte",
+    "fit": "",
+    "price": 300,
+    "online": null,
+    "image": "skoda-superb-accessories-touch-screen-guard-list2.webp"
+   }
+  ]
+ },
+ {
+  "slug": "skoda-rapid-accessories-touch-screen-guard-2020-2022",
+  "kind": "screen",
+  "brand": "Skoda",
+  "brandSlug": "skoda",
+  "model": "Rapid",
+  "modelSlug": "rapid",
+  "years": "2020–2022",
+  "name": "Skoda Rapid",
+  "size": "",
+  "what": "touch screen guard",
+  "parts": [
+   "Touch screen"
+  ],
+  "note": "",
+  "link": "https://gearguard.in/products/skoda-rapid-accessories-touch-screen-guard-2020-2022",
+  "checked": "2026-12-20",
+  "images": [
+   "skoda-rapid-accessories-touch-screen-guard-2020-2022-list1.webp",
+   "skoda-rapid-accessories-touch-screen-guard-2020-2022-list2.webp"
+  ],
+  "variants": [
+   {
+    "finish": "",
+    "fit": "6.5\"",
+    "price": 300,
+    "online": null,
+    "image": "skoda-rapid-accessories-touch-screen-guard-2020-2022-list1.webp"
+   },
+   {
+    "finish": "",
+    "fit": "8\"",
+    "price": 300,
+    "online": null,
+    "image": "skoda-rapid-accessories-touch-screen-guard-2020-2022-list2.webp"
+   }
+  ]
+ },
+ {
+  "slug": "skoda-octavia-accessories-touch-screen-guard",
+  "kind": "screen",
+  "brand": "Skoda",
+  "brandSlug": "skoda",
+  "model": "Octavia",
+  "modelSlug": "octavia",
+  "years": "2019–2025",
+  "name": "Skoda Octavia",
+  "size": "",
+  "what": "touch screen guard",
+  "parts": [
+   "Touch screen"
+  ],
+  "note": "",
+  "link": "https://gearguard.in/products/skoda-octavia-accessories-touch-screen-guard",
+  "checked": "2026-12-20",
+  "images": [
+   "skoda-octavia-accessories-touch-screen-guard-list1.webp"
+  ],
+  "variants": [
+   {
+    "finish": "",
+    "fit": "10\"",
+    "price": 300,
+    "online": null,
+    "image": "skoda-octavia-accessories-touch-screen-guard-list1.webp"
+   }
+  ]
+ },
+ {
+  "slug": "skoda-kushaq-touch-screen-guard-2021-2023",
+  "kind": "screen",
+  "brand": "Skoda",
+  "brandSlug": "skoda",
+  "model": "Kushaq",
+  "modelSlug": "kushaq",
+  "years": "2021–2023",
+  "name": "Skoda Kushaq",
+  "size": "",
+  "what": "touch screen guard",
+  "parts": [
+   "Touch screen"
+  ],
+  "note": "",
+  "link": "https://gearguard.in/products/skoda-kushaq-touch-screen-guard-2021-2023",
+  "checked": "2026-12-20",
+  "images": [
+   "skoda-kushaq-touch-screen-guard-2021-2023-list1.webp",
+   "skoda-kushaq-touch-screen-guard-2021-2023-list2.webp"
+  ],
+  "variants": [
+   {
+    "finish": "Glossy",
+    "fit": "7\" for Active",
+    "price": 300,
+    "online": null,
+    "image": "skoda-kushaq-touch-screen-guard-2021-2023-list1.webp"
+   },
+   {
+    "finish": "Matte",
+    "fit": "7\" for Active",
+    "price": 300,
+    "online": null,
+    "image": "skoda-kushaq-touch-screen-guard-2021-2023-list1.webp"
+   },
+   {
+    "finish": "Glossy",
+    "fit": "8\" for Ambition, Classic, Style",
+    "price": 300,
+    "online": null,
+    "image": "skoda-kushaq-touch-screen-guard-2021-2023-list2.webp"
+   },
+   {
+    "finish": "Matte",
+    "fit": "8\" for Ambition, Classic, Style",
+    "price": 300,
+    "online": null,
+    "image": "skoda-kushaq-touch-screen-guard-2021-2023-list2.webp"
+   }
+  ]
+ },
+ {
+  "slug": "skoda-slavia-touch-screen-guard-2021-2022",
+  "kind": "screen",
+  "brand": "Skoda",
+  "brandSlug": "skoda",
+  "model": "Slavia",
+  "modelSlug": "slavia",
+  "years": "2022–2026",
+  "name": "Skoda Slavia",
+  "size": "",
+  "what": "touch screen guard",
+  "parts": [
+   "Touch screen"
+  ],
+  "note": "",
+  "link": "https://gearguard.in/products/skoda-slavia-touch-screen-guard-2021-2022",
+  "checked": "2026-12-20",
+  "images": [
+   "skoda-slavia-touch-screen-guard-2021-2022-list1.webp",
+   "skoda-slavia-touch-screen-guard-2021-2022-list2.webp",
+   "skoda-slavia-touch-screen-guard-2021-2022-list3.webp"
+  ],
+  "variants": [
+   {
+    "finish": "Glossy",
+    "fit": "7\" for Active",
+    "price": 300,
+    "online": null,
+    "image": "skoda-slavia-touch-screen-guard-2021-2022-list1.webp"
+   },
+   {
+    "finish": "Glossy",
+    "fit": "10\" for Ambition, Style",
+    "price": 300,
+    "online": null,
+    "image": "skoda-slavia-touch-screen-guard-2021-2022-list2.webp"
+   },
+   {
+    "finish": "Matte",
+    "fit": "7\" for Active",
+    "price": 300,
+    "online": null,
+    "image": "skoda-slavia-touch-screen-guard-2021-2022-list1.webp"
+   },
+   {
+    "finish": "Matte",
+    "fit": "10\" for Ambition, Style",
+    "price": 300,
+    "online": null,
+    "image": "skoda-slavia-touch-screen-guard-2021-2022-list3.webp"
+   }
+  ]
+ },
+ {
+  "slug": "skoda-kylaq-car-accessories-touch-screen-guard",
+  "kind": "screen",
+  "brand": "Skoda",
+  "brandSlug": "skoda",
+  "model": "Kylaq",
+  "modelSlug": "kylaq",
+  "years": "2025–2026",
+  "name": "Skoda Kylaq",
+  "size": "",
+  "what": "touch screen guard",
+  "parts": [
+   "Touch screen"
+  ],
+  "note": "",
+  "link": "https://gearguard.in/products/skoda-kylaq-car-accessories-touch-screen-guard",
+  "checked": "2026-12-20",
+  "images": [
+   "skoda-kylaq-car-accessories-touch-screen-guard-list1.webp"
+  ],
+  "variants": [
+   {
+    "finish": "Glossy",
+    "fit": "",
+    "price": 300,
+    "online": null,
+    "image": "skoda-kylaq-car-accessories-touch-screen-guard-list1.webp"
+   }
+  ]
+ },
+ {
+  "slug": "mercedes-benz-gle-accessories-touch-screen-guard",
+  "kind": "screen",
+  "brand": "Mercedes-Benz",
+  "brandSlug": "mercedes-benz",
+  "model": "GLE",
+  "modelSlug": "gle",
+  "years": "",
+  "name": "Mercedes-Benz GLE",
+  "size": "",
+  "what": "touch screen guard",
+  "parts": [
+   "Touch screen"
+  ],
+  "note": "",
+  "link": "https://gearguard.in/products/mercedes-benz-gle-accessories-touch-screen-guard",
+  "checked": "2026-12-20",
+  "images": [
+   "mercedes-benz-gle-accessories-touch-screen-guard-list1.webp"
+  ],
+  "variants": [
+   {
+    "finish": "Glossy",
+    "fit": "",
+    "price": 570,
+    "online": null,
+    "image": "mercedes-benz-gle-accessories-touch-screen-guard-list1.webp"
+   },
+   {
+    "finish": "Matte",
+    "fit": "",
+    "price": 570,
+    "online": null,
+    "image": "mercedes-benz-gle-accessories-touch-screen-guard-list1.webp"
+   }
+  ]
+ },
+ {
+  "slug": "mercedes-benz-glc-accessories-touch-screen-guard",
+  "kind": "screen",
+  "brand": "Mercedes-Benz",
+  "brandSlug": "mercedes-benz",
+  "model": "GLC",
+  "modelSlug": "glc",
+  "years": "",
+  "name": "Mercedes-Benz GLC",
+  "size": "",
+  "what": "touch screen guard",
+  "parts": [
+   "Touch screen"
+  ],
+  "note": "",
+  "link": "https://gearguard.in/products/mercedes-benz-glc-accessories-touch-screen-guard",
+  "checked": "2026-12-20",
+  "images": [
+   "mercedes-benz-glc-accessories-touch-screen-guard-list1.webp"
+  ],
+  "variants": [
+   {
+    "finish": "Glossy",
+    "fit": "",
+    "price": 570,
+    "online": null,
+    "image": "mercedes-benz-glc-accessories-touch-screen-guard-list1.webp"
+   },
+   {
+    "finish": "Matte",
+    "fit": "",
+    "price": 570,
+    "online": null,
+    "image": "mercedes-benz-glc-accessories-touch-screen-guard-list1.webp"
+   }
+  ]
+ },
+ {
+  "slug": "citroen-c3-2023",
+  "kind": "screen",
+  "brand": "Citroen",
+  "brandSlug": "citroen",
+  "model": "C3",
+  "modelSlug": "c3",
+  "years": "2023–2025",
+  "name": "Citroen C3",
+  "size": "",
+  "what": "touch screen guard",
+  "parts": [
+   "Touch screen"
+  ],
+  "note": "",
+  "link": "https://gearguard.in/products/citroen-c3-2023",
+  "checked": "2026-12-20",
+  "images": [
+   "citroen-c3-2023-list1.webp"
+  ],
+  "variants": [
+   {
+    "finish": "Glossy",
+    "fit": "",
+    "price": 300,
+    "online": null,
+    "image": "citroen-c3-2023-list1.webp"
+   },
+   {
+    "finish": "Matte",
+    "fit": "",
+    "price": 300,
+    "online": null,
+    "image": "citroen-c3-2023-list1.webp"
+   }
+  ]
+ },
+ {
+  "slug": "honda-elevate-touch-screen-guard-2023-2026",
+  "kind": "screen",
+  "brand": "Honda",
+  "brandSlug": "honda",
+  "model": "Elevate",
+  "modelSlug": "elevate",
+  "years": "2023–2026",
+  "name": "Honda Elevate",
+  "size": "",
+  "what": "touch screen guard",
+  "parts": [
+   "Touch screen"
+  ],
+  "note": "",
+  "link": "https://gearguard.in/products/honda-elevate-touch-screen-guard-2023-2026",
+  "checked": "2026-12-20",
+  "images": [
+   "honda-elevate-touch-screen-guard-2023-2026-list1.webp",
+   "honda-elevate-touch-screen-guard-2023-2026-list2.webp"
+  ],
+  "variants": [
+   {
+    "finish": "Glossy",
+    "fit": "10.25\" for ZX",
+    "price": 300,
+    "online": null,
+    "image": "honda-elevate-touch-screen-guard-2023-2026-list1.webp"
+   },
+   {
+    "finish": "Matte",
+    "fit": "10.25\" for ZX",
+    "price": 300,
+    "online": null,
+    "image": "honda-elevate-touch-screen-guard-2023-2026-list1.webp"
+   },
+   {
+    "finish": "Glossy",
+    "fit": "8\" for V, VX",
+    "price": 300,
+    "online": null,
+    "image": "honda-elevate-touch-screen-guard-2023-2026-list2.webp"
+   },
+   {
+    "finish": "Matte",
+    "fit": "8\" for V, VX",
+    "price": 300,
+    "online": null,
+    "image": "honda-elevate-touch-screen-guard-2023-2026-list2.webp"
+   }
+  ]
+ },
+ {
+  "slug": "honda-amaze-accessories-touch-screen-guard-2021",
+  "kind": "screen",
+  "brand": "Honda",
+  "brandSlug": "honda",
+  "model": "Amaze",
+  "modelSlug": "amaze",
+  "years": "2021–2024",
+  "name": "Honda Amaze",
+  "size": "",
+  "what": "touch screen guard",
+  "parts": [
+   "Touch screen"
+  ],
+  "note": "",
+  "link": "https://gearguard.in/products/honda-amaze-accessories-touch-screen-guard-2021",
+  "checked": "2026-12-20",
+  "images": [
+   "honda-amaze-accessories-touch-screen-guard-2021-list1.webp"
+  ],
+  "variants": [
+   {
+    "finish": "",
+    "fit": "VX",
+    "price": 300,
+    "online": null,
+    "image": "honda-amaze-accessories-touch-screen-guard-2021-list1.webp"
+   }
+  ]
+ },
+ {
+  "slug": "honda-city-touch-screen-guard-2020-2026",
+  "kind": "screen",
+  "brand": "Honda",
+  "brandSlug": "honda",
+  "model": "City",
+  "modelSlug": "city",
+  "years": "2020–2025",
+  "name": "Honda City",
+  "size": "",
+  "what": "touch screen guard",
+  "parts": [
+   "Touch screen"
+  ],
+  "note": "",
+  "link": "https://gearguard.in/products/honda-city-touch-screen-guard-2020-2026",
+  "checked": "2026-12-20",
+  "images": [
+   "honda-city-touch-screen-guard-2020-2026-list1.webp"
+  ],
+  "variants": [
+   {
+    "finish": "",
+    "fit": "S, V, VX, ZX",
+    "price": 300,
+    "online": null,
+    "image": "honda-city-touch-screen-guard-2020-2026-list1.webp"
+   }
+  ]
+ },
+ {
+  "slug": "honda-city-hybrid-touch-screen-guard-2022-2024",
+  "kind": "screen",
+  "brand": "Honda",
+  "brandSlug": "honda",
+  "model": "City",
+  "modelSlug": "city",
+  "years": "2020–2025",
+  "name": "Honda City",
+  "size": "",
+  "what": "touch screen guard",
+  "parts": [
+   "Touch screen"
+  ],
+  "note": "",
+  "link": "https://gearguard.in/products/honda-city-hybrid-touch-screen-guard-2022-2024",
+  "checked": "2026-12-20",
+  "images": [
+   "honda-city-hybrid-touch-screen-guard-2022-2024-list1.webp"
+  ],
+  "variants": [
+   {
+    "finish": "",
+    "fit": "S, V, VX, ZX",
+    "price": 300,
+    "online": null,
+    "image": "honda-city-hybrid-touch-screen-guard-2022-2024-list1.webp"
+   }
+  ]
+ },
+ {
+  "slug": "honda-city-2026-touch-sreen-guard",
+  "kind": "screen",
+  "brand": "Honda",
+  "brandSlug": "honda",
+  "model": "City",
+  "modelSlug": "city",
+  "years": "2026",
+  "name": "Honda City",
+  "size": "",
+  "what": "touch screen guard",
+  "parts": [
+   "Touch screen"
+  ],
+  "note": "",
+  "link": "https://gearguard.in/products/honda-city-2026-touch-sreen-guard",
+  "checked": "2026-12-20",
+  "images": [
+   "honda-city-2026-touch-sreen-guard-list1.webp",
+   "honda-city-2026-touch-sreen-guard-list2.webp"
+  ],
+  "variants": [
+   {
+    "finish": "",
+    "fit": "8\" for SV, V",
+    "price": 300,
+    "online": null,
+    "image": "honda-city-2026-touch-sreen-guard-list1.webp"
+   },
+   {
+    "finish": "",
+    "fit": "10.1\" for ZX, ZX+",
+    "price": 300,
+    "online": null,
+    "image": "honda-city-2026-touch-sreen-guard-list2.webp"
+   }
+  ]
+ },
+ {
+  "slug": "honda-amaze-8-inch-infotainment-system-touch-screen-guard-2024-2026",
+  "kind": "screen",
+  "brand": "Honda",
+  "brandSlug": "honda",
+  "model": "Amaze",
+  "modelSlug": "amaze",
+  "years": "2024–2026",
+  "name": "Honda Amaze",
+  "size": "",
+  "what": "touch screen guard",
+  "parts": [
+   "Touch screen"
+  ],
+  "note": "",
+  "link": "https://gearguard.in/products/honda-amaze-8-inch-infotainment-system-touch-screen-guard-2024-2026",
+  "checked": "2026-12-20",
+  "images": [
+   "honda-amaze-8-inch-infotainment-system-touch-screen-guard-2024-2026-list1.webp"
+  ],
+  "variants": [
+   {
+    "finish": "Glossy",
+    "fit": "",
+    "price": 300,
+    "online": null,
+    "image": "honda-amaze-8-inch-infotainment-system-touch-screen-guard-2024-2026-list1.webp"
+   }
+  ]
+ },
+ {
+  "slug": "honda-wrv-accessories-touch-screen-guard",
+  "kind": "screen",
+  "brand": "Honda",
+  "brandSlug": "honda",
+  "model": "WR-V",
+  "modelSlug": "wr-v",
+  "years": "2020–2023",
+  "name": "Honda WR-V",
+  "size": "",
+  "what": "touch screen guard",
+  "parts": [
+   "Touch screen"
+  ],
+  "note": "",
+  "link": "https://gearguard.in/products/honda-wrv-accessories-touch-screen-guard",
+  "checked": "2026-12-20",
+  "images": [
+   "honda-wrv-accessories-touch-screen-guard-list1.webp"
+  ],
+  "variants": [
+   {
+    "finish": "Glossy",
+    "fit": "",
+    "price": 300,
+    "online": null,
+    "image": "honda-wrv-accessories-touch-screen-guard-list1.webp"
+   }
+  ]
+ },
+ {
+  "slug": "honda-jazz-accessories-touch-screen-guard",
+  "kind": "screen",
+  "brand": "Honda",
+  "brandSlug": "honda",
+  "model": "Jazz",
+  "modelSlug": "jazz",
+  "years": "2020–2026",
+  "name": "Honda Jazz",
+  "size": "",
+  "what": "touch screen guard",
+  "parts": [
+   "Touch screen"
+  ],
+  "note": "",
+  "link": "https://gearguard.in/products/honda-jazz-accessories-touch-screen-guard",
+  "checked": "2026-12-20",
+  "images": [
+   "honda-jazz-accessories-touch-screen-guard-list1.webp"
+  ],
+  "variants": [
+   {
+    "finish": "Glossy",
+    "fit": "",
+    "price": 300,
+    "online": null,
+    "image": "honda-jazz-accessories-touch-screen-guard-list1.webp"
+   }
+  ]
+ },
+ {
+  "slug": "bmw-x7-full-touch-screen-infotainment-system-screen-guard",
+  "kind": "screen",
+  "brand": "BMW",
+  "brandSlug": "bmw",
+  "model": "X7",
+  "modelSlug": "x7",
+  "years": "2022–2026",
+  "name": "BMW X7",
+  "size": "",
+  "what": "touch screen guard",
+  "parts": [
+   "Touch screen"
+  ],
+  "note": "",
+  "link": "https://gearguard.in/products/bmw-x7-full-touch-screen-infotainment-system-screen-guard",
+  "checked": "2026-12-20",
+  "images": [
+   "bmw-x7-full-touch-screen-infotainment-system-screen-guard-list1.webp"
+  ],
+  "variants": [
+   {
+    "finish": "",
+    "fit": "",
+    "price": 720,
+    "online": null,
+    "image": "bmw-x7-full-touch-screen-infotainment-system-screen-guard-list1.webp"
+   }
+  ]
+ },
+ {
+  "slug": "bmw-x1-touch-screen-infotainment-system-screen-guard-2024-2025",
+  "kind": "screen",
+  "brand": "BMW",
+  "brandSlug": "bmw",
+  "model": "X1",
+  "modelSlug": "x1",
+  "years": "2022–2026",
+  "name": "BMW X1",
+  "size": "",
+  "what": "touch screen guard",
+  "parts": [
+   "Touch screen"
+  ],
+  "note": "",
+  "link": "https://gearguard.in/products/bmw-x1-touch-screen-infotainment-system-screen-guard-2024-2025",
+  "checked": "2026-12-20",
+  "images": [
+   "bmw-x1-touch-screen-infotainment-system-screen-guard-2024-2025-list1.webp"
+  ],
+  "variants": [
+   {
+    "finish": "",
+    "fit": "",
+    "price": 720,
+    "online": null,
+    "image": "bmw-x1-touch-screen-infotainment-system-screen-guard-2024-2025-list1.webp"
+   }
+  ]
+ },
+ {
+  "slug": "bmw-xm-full-touch-screen-infotainment-system-screen-guard",
+  "kind": "screen",
+  "brand": "BMW",
+  "brandSlug": "bmw",
+  "model": "XM",
+  "modelSlug": "xm",
+  "years": "2021–2026",
+  "name": "BMW XM",
+  "size": "",
+  "what": "touch screen guard",
+  "parts": [
+   "Touch screen"
+  ],
+  "note": "",
+  "link": "https://gearguard.in/products/bmw-xm-full-touch-screen-infotainment-system-screen-guard",
+  "checked": "2026-12-20",
+  "images": [
+   "bmw-xm-full-touch-screen-infotainment-system-screen-guard-list1.webp"
+  ],
+  "variants": [
+   {
+    "finish": "",
+    "fit": "",
+    "price": 720,
+    "online": null,
+    "image": "bmw-xm-full-touch-screen-infotainment-system-screen-guard-list1.webp"
+   }
+  ]
+ },
+ {
+  "slug": "bmw-x5-car-accessories-touch-screen-infotainment-system-guard",
+  "kind": "screen",
+  "brand": "BMW",
+  "brandSlug": "bmw",
+  "model": "X5",
+  "modelSlug": "x5",
+  "years": "2023–2026",
+  "name": "BMW X5",
+  "size": "",
+  "what": "touch screen guard",
+  "parts": [
+   "Touch screen"
+  ],
+  "note": "",
+  "link": "https://gearguard.in/products/bmw-x5-car-accessories-touch-screen-infotainment-system-guard",
+  "checked": "2026-12-20",
+  "images": [
+   "bmw-x5-car-accessories-touch-screen-infotainment-system-guard-list1.webp"
+  ],
+  "variants": [
+   {
+    "finish": "",
+    "fit": "",
+    "price": 720,
+    "online": null,
+    "image": "bmw-x5-car-accessories-touch-screen-infotainment-system-guard-list1.webp"
+   }
+  ]
+ },
+ {
+  "slug": "bmw-m4-car-accessories-touch-screen-infotainment-system-screen-guard",
+  "kind": "screen",
+  "brand": "BMW",
+  "brandSlug": "bmw",
+  "model": "M4",
+  "modelSlug": "m4",
+  "years": "2020–2026",
+  "name": "BMW M4",
+  "size": "",
+  "what": "touch screen guard",
+  "parts": [
+   "Touch screen"
+  ],
+  "note": "",
+  "link": "https://gearguard.in/products/bmw-m4-car-accessories-touch-screen-infotainment-system-screen-guard",
+  "checked": "2026-12-20",
+  "images": [
+   "bmw-m4-car-accessories-touch-screen-infotainment-system-screen-guard-list1.webp"
+  ],
+  "variants": [
+   {
+    "finish": "",
+    "fit": "",
+    "price": 720,
+    "online": null,
+    "image": "bmw-m4-car-accessories-touch-screen-infotainment-system-screen-guard-list1.webp"
+   }
+  ]
+ },
+ {
+  "slug": "bmw-m2-car-accessories-infotainment-system-touch-screen-guard",
+  "kind": "screen",
+  "brand": "BMW",
+  "brandSlug": "bmw",
+  "model": "M2",
+  "modelSlug": "m2",
+  "years": "2021–2026",
+  "name": "BMW M2",
+  "size": "",
+  "what": "touch screen guard",
+  "parts": [
+   "Touch screen"
+  ],
+  "note": "",
+  "link": "https://gearguard.in/products/bmw-m2-car-accessories-infotainment-system-touch-screen-guard",
+  "checked": "2026-12-20",
+  "images": [
+   "bmw-m2-car-accessories-infotainment-system-touch-screen-guard-list1.webp"
+  ],
+  "variants": [
+   {
+    "finish": "",
+    "fit": "",
+    "price": 720,
+    "online": null,
+    "image": "bmw-m2-car-accessories-infotainment-system-touch-screen-guard-list1.webp"
+   }
+  ]
+ },
+ {
+  "slug": "bmw-xm-car-accessories-infotainment-system-touch-screen-guard",
+  "kind": "screen",
+  "brand": "BMW",
+  "brandSlug": "bmw",
+  "model": "XM",
+  "modelSlug": "xm",
+  "years": "2022–2026",
+  "name": "BMW XM",
+  "size": "",
+  "what": "touch screen guard",
+  "parts": [
+   "Touch screen"
+  ],
+  "note": "",
+  "link": "https://gearguard.in/products/bmw-xm-car-accessories-infotainment-system-touch-screen-guard",
+  "checked": "2026-12-20",
+  "images": [
+   "bmw-xm-car-accessories-infotainment-system-touch-screen-guard-list1.webp"
+  ],
+  "variants": [
+   {
+    "finish": "",
+    "fit": "",
+    "price": 720,
+    "online": null,
+    "image": "bmw-xm-car-accessories-infotainment-system-touch-screen-guard-list1.webp"
+   }
+  ]
+ },
+ {
+  "slug": "bmw-i7-touch-screen-guard-2023-2026",
+  "kind": "screen",
+  "brand": "BMW",
+  "brandSlug": "bmw",
+  "model": "i7",
+  "modelSlug": "i7",
+  "years": "2022–2026",
+  "name": "BMW i7",
+  "size": "",
+  "what": "touch screen guard",
+  "parts": [
+   "Touch screen"
+  ],
+  "note": "",
+  "link": "https://gearguard.in/products/bmw-i7-touch-screen-guard-2023-2026",
+  "checked": "2026-12-20",
+  "images": [
+   "bmw-i7-touch-screen-guard-2023-2026-list1.webp"
+  ],
+  "variants": [
+   {
+    "finish": "",
+    "fit": "",
+    "price": 720,
+    "online": null,
+    "image": "bmw-i7-touch-screen-guard-2023-2026-list1.webp"
+   }
+  ]
+ },
+ {
+  "slug": "bmw-ix-car-accessories-infotainment-system-touch-screen-guard",
+  "kind": "screen",
+  "brand": "BMW",
+  "brandSlug": "bmw",
+  "model": "iX",
+  "modelSlug": "ix",
+  "years": "2021–2026",
+  "name": "BMW iX",
+  "size": "",
+  "what": "touch screen guard",
+  "parts": [
+   "Touch screen"
+  ],
+  "note": "",
+  "link": "https://gearguard.in/products/bmw-ix-car-accessories-infotainment-system-touch-screen-guard",
+  "checked": "2026-12-20",
+  "images": [
+   "bmw-ix-car-accessories-infotainment-system-touch-screen-guard-list1.webp"
+  ],
+  "variants": [
+   {
+    "finish": "",
+    "fit": "",
+    "price": 720,
+    "online": null,
+    "image": "bmw-ix-car-accessories-infotainment-system-touch-screen-guard-list1.webp"
+   }
+  ]
+ },
+ {
+  "slug": "byd-sealion-7-touch-screen-guard-2025-2026",
+  "kind": "screen",
+  "brand": "BYD",
+  "brandSlug": "byd",
+  "model": "Sealion",
+  "modelSlug": "sealion",
+  "years": "2025–2026",
+  "name": "BYD Sealion",
+  "size": "",
+  "what": "touch screen guard",
+  "parts": [
+   "Touch screen"
+  ],
+  "note": "",
+  "link": "https://gearguard.in/products/byd-sealion-7-touch-screen-guard-2025-2026",
+  "checked": "2026-12-20",
+  "images": [
+   "byd-sealion-7-touch-screen-guard-2025-2026-list1.webp",
+   "byd-sealion-7-touch-screen-guard-2025-2026-list2.webp"
+  ],
+  "variants": [
+   {
+    "finish": "",
+    "fit": "Left Dashboard + Infotainment + MID",
+    "price": 720,
+    "online": null,
+    "image": "byd-sealion-7-touch-screen-guard-2025-2026-list1.webp"
+   },
+   {
+    "finish": "",
+    "fit": "Infotainment System",
+    "price": 400,
+    "online": null,
+    "image": "byd-sealion-7-touch-screen-guard-2025-2026-list2.webp"
+   }
+  ]
+ },
+ {
+  "slug": "byd-seal-touch-screen-infotainment-system-with-digital-instrument-cluster-guard",
+  "kind": "screen",
+  "brand": "BYD",
+  "brandSlug": "byd",
+  "model": "Seal",
+  "modelSlug": "seal",
+  "years": "2024–2026",
+  "name": "BYD Seal",
+  "size": "",
+  "what": "combo screen guard",
+  "parts": [
+   "Touch screen",
+   "Instrument cluster"
+  ],
+  "note": "",
+  "link": "https://gearguard.in/products/byd-seal-touch-screen-infotainment-system-with-digital-instrument-cluster-guard",
+  "checked": "2026-12-20",
+  "images": [
+   "byd-seal-touch-screen-infotainment-system-with-digital-instrument-cluster-guard-list1.webp"
+  ],
+  "variants": [
+   {
+    "finish": "Glossy",
+    "fit": "15.6\"",
+    "price": 500,
+    "online": null,
+    "image": "byd-seal-touch-screen-infotainment-system-with-digital-instrument-cluster-guard-list1.webp"
+   }
+  ]
+ },
+ {
+  "slug": "byd-atto-3-touch-screen-12-8inch-infotainment-system-5inch-speedometer-mid-protection-guard",
+  "kind": "screen",
+  "brand": "BYD",
+  "brandSlug": "byd",
+  "model": "Atto 3",
+  "modelSlug": "atto-3",
+  "years": "2022–2026",
+  "name": "BYD Atto 3",
+  "size": "",
+  "what": "combo screen guard",
+  "parts": [
+   "Touch screen",
+   "Instrument cluster"
+  ],
+  "note": "",
+  "link": "https://gearguard.in/products/byd-atto-3-touch-screen-12-8inch-infotainment-system-5inch-speedometer-mid-protection-guard",
+  "checked": "2026-12-20",
+  "images": [
+   "byd-atto-3-touch-screen-12-8inch-infotainment-system-5inch-speedometer-mid-protection-guard-list1.webp"
+  ],
+  "variants": [
+   {
+    "finish": "Glossy",
+    "fit": "12.8\"",
+    "price": 500,
+    "online": null,
+    "image": "byd-atto-3-touch-screen-12-8inch-infotainment-system-5inch-speedometer-mid-protection-guard-list1.webp"
+   }
+  ]
+ },
+ {
+  "slug": "byd-seal-touch-screen-15-6inch-infotainment-system-screen-guard",
+  "kind": "screen",
+  "brand": "BYD",
+  "brandSlug": "byd",
+  "model": "Seal",
+  "modelSlug": "seal",
+  "years": "2024–2026",
+  "name": "BYD Seal",
+  "size": "",
+  "what": "touch screen guard",
+  "parts": [
+   "Touch screen"
+  ],
+  "note": "",
+  "link": "https://gearguard.in/products/byd-seal-touch-screen-15-6inch-infotainment-system-screen-guard",
+  "checked": "2026-12-20",
+  "images": [
+   "byd-seal-touch-screen-15-6inch-infotainment-system-screen-guard-list1.webp"
+  ],
+  "variants": [
+   {
+    "finish": "Glossy",
+    "fit": "15.6\"",
+    "price": 400,
+    "online": null,
+    "image": "byd-seal-touch-screen-15-6inch-infotainment-system-screen-guard-list1.webp"
+   }
+  ]
+ },
+ {
+  "slug": "byd-sealion-7-touch-screen-15-6inch-2025-2026",
+  "kind": "screen",
+  "brand": "BYD",
+  "brandSlug": "byd",
+  "model": "Sealion",
+  "modelSlug": "sealion",
+  "years": "2025–2026",
+  "name": "BYD Sealion",
+  "size": "",
+  "what": "touch screen guard",
+  "parts": [
+   "Touch screen"
+  ],
+  "note": "",
+  "link": "https://gearguard.in/products/byd-sealion-7-touch-screen-15-6inch-2025-2026",
+  "checked": "2026-12-20",
+  "images": [
+   "byd-sealion-7-touch-screen-15-6inch-2025-2026-list1.webp"
+  ],
+  "variants": [
+   {
+    "finish": "Glossy",
+    "fit": "15.6\"",
+    "price": 400,
+    "online": null,
+    "image": "byd-sealion-7-touch-screen-15-6inch-2025-2026-list1.webp"
+   }
+  ]
+ },
+ {
+  "slug": "volkswagen-polo-accessories-touch-screen-guard",
+  "kind": "screen",
+  "brand": "Volkswagen",
+  "brandSlug": "volkswagen",
+  "model": "Polo",
+  "modelSlug": "polo",
+  "years": "2020–2022",
+  "name": "Volkswagen Polo",
+  "size": "",
+  "what": "touch screen guard",
+  "parts": [
+   "Touch screen"
+  ],
+  "note": "",
+  "link": "https://gearguard.in/products/volkswagen-polo-accessories-touch-screen-guard",
+  "checked": "2026-12-20",
+  "images": [
+   "volkswagen-polo-accessories-touch-screen-guard-list1.webp"
+  ],
+  "variants": [
+   {
+    "finish": "Glossy",
+    "fit": "",
+    "price": 300,
+    "online": null,
+    "image": "volkswagen-polo-accessories-touch-screen-guard-list1.webp"
+   }
+  ]
+ },
+ {
+  "slug": "volkswagen-vento-accessories-touch-screen-guard",
+  "kind": "screen",
+  "brand": "Volkswagen",
+  "brandSlug": "volkswagen",
+  "model": "Vento",
+  "modelSlug": "vento",
+  "years": "2019–2022",
+  "name": "Volkswagen Vento",
+  "size": "",
+  "what": "touch screen guard",
+  "parts": [
+   "Touch screen"
+  ],
+  "note": "",
+  "link": "https://gearguard.in/products/volkswagen-vento-accessories-touch-screen-guard",
+  "checked": "2026-12-20",
+  "images": [
+   "volkswagen-vento-accessories-touch-screen-guard-list1.webp"
+  ],
+  "variants": [
+   {
+    "finish": "Glossy",
+    "fit": "",
+    "price": 300,
+    "online": null,
+    "image": "volkswagen-vento-accessories-touch-screen-guard-list1.webp"
+   }
+  ]
+ },
+ {
+  "slug": "volkswagen-ameo-accessories-touch-screen-guard",
+  "kind": "screen",
+  "brand": "Volkswagen",
+  "brandSlug": "volkswagen",
+  "model": "Ameo",
+  "modelSlug": "ameo",
+  "years": "2016–2020",
+  "name": "Volkswagen Ameo",
+  "size": "",
+  "what": "touch screen guard",
+  "parts": [
+   "Touch screen"
+  ],
+  "note": "",
+  "link": "https://gearguard.in/products/volkswagen-ameo-accessories-touch-screen-guard",
+  "checked": "2026-12-20",
+  "images": [
+   "volkswagen-ameo-accessories-touch-screen-guard-list1.webp"
+  ],
+  "variants": [
+   {
+    "finish": "Glossy",
+    "fit": "",
+    "price": 300,
+    "online": null,
+    "image": "volkswagen-ameo-accessories-touch-screen-guard-list1.webp"
+   }
+  ]
+ },
+ {
+  "slug": "vinfast-vf6-car-touch-screen-infotainment-system-guard-1",
+  "kind": "screen",
+  "brand": "VinFast",
+  "brandSlug": "vinfast",
+  "model": "VF6",
+  "modelSlug": "vf6",
+  "years": "2025–2026",
+  "name": "VinFast VF6",
+  "size": "",
+  "what": "touch screen guard",
+  "parts": [
+   "Touch screen"
+  ],
+  "note": "",
+  "link": "https://gearguard.in/products/vinfast-vf6-car-touch-screen-infotainment-system-guard-1",
+  "checked": "2026-12-20",
+  "images": [
+   "vinfast-vf6-car-touch-screen-infotainment-system-guard-1-list1.webp"
+  ],
+  "variants": [
+   {
+    "finish": "Glossy",
+    "fit": "",
+    "price": 350,
+    "online": null,
+    "image": "vinfast-vf6-car-touch-screen-infotainment-system-guard-1-list1.webp"
+   }
+  ]
+ },
+ {
+  "slug": "vinfast-vf6-car-touch-screen-infotainment-system-guard",
+  "kind": "screen",
+  "brand": "VinFast",
+  "brandSlug": "vinfast",
+  "model": "VF6",
+  "modelSlug": "vf6",
+  "years": "2025–2026",
+  "name": "VinFast VF6",
+  "size": "",
+  "what": "touch screen guard",
+  "parts": [
+   "Touch screen"
+  ],
+  "note": "",
+  "link": "https://gearguard.in/products/vinfast-vf6-car-touch-screen-infotainment-system-guard",
+  "checked": "2026-12-20",
+  "images": [
+   "vinfast-vf6-car-touch-screen-infotainment-system-guard-list1.webp"
+  ],
+  "variants": [
+   {
+    "finish": "Glossy",
+    "fit": "",
+    "price": 350,
+    "online": null,
+    "image": "vinfast-vf6-car-touch-screen-infotainment-system-guard-list1.webp"
    }
   ]
  },

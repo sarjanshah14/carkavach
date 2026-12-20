@@ -13,7 +13,7 @@ const get = async (params: Promise<{ slug: string }>) => {
 
 export async function generateMetadata({ params }: PageProps<"/product/[slug]">): Promise<Metadata> {
   const p = await get(params);
-  return { title: `${titleOf(p)} (${p.years})`, description: `${titleOf(p)} for ${p.years} models from ${rupees(lowest(p).price)} in Bhavnagar. Order on WhatsApp.` };
+  return { title: p.years ? `${titleOf(p)} (${p.years})` : titleOf(p), description: `${titleOf(p)}${p.years && ` for ${p.years} models`} from ${rupees(lowest(p).price)} in Bhavnagar. Order on WhatsApp.` };
 }
 
 export default async function ProductPage({ params }: PageProps<"/product/[slug]">) {
@@ -23,7 +23,7 @@ export default async function ProductPage({ params }: PageProps<"/product/[slug]
   const base = `/${kind}/${p.brandSlug}/`;
   return (
     <>
-      <section className="studio under-header pb-6 md:pb-16">
+      <section className="studio under-header pb-3 md:pb-16">
         <Crumbs trail={[[KINDS[kind].name, `/${kind}/`], [p.brand, base], [p.model, `${base}${p.modelSlug}/`]]} />
         <ProductView key={p.slug} p={p} />
       </section>

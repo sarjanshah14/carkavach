@@ -3,24 +3,21 @@ import { SearchIcon } from "lucide-react";
 import { Logo } from "@/components/logo";
 import { KINDS, kindSlugs } from "@/lib/shop";
 
+/** Phones: one slim bar that stays at the top. Larger screens: sits on top of the first section. */
 export function SiteHeader() {
   return (
-    <header className="absolute inset-x-0 top-0 z-30">
-      <div className="wrap flex flex-wrap items-center gap-x-8 gap-y-2 pt-3 md:flex-nowrap md:pt-5">
-        <Link href="/" aria-label="CarKavach home" className="rounded-md"><Logo /></Link>
-        <form action="/search/" role="search" className="order-last flex h-12 w-full overflow-hidden rounded-full border border-foreground/25 bg-white focus-within:border-foreground md:order-none md:mx-auto md:max-w-xl md:flex-1">
+    <header className="inset-x-0 top-0 z-30 max-md:sticky max-md:border-b max-md:bg-white md:absolute">
+      <div className="wrap flex items-center gap-3 py-2 md:gap-x-8 md:pt-5">
+        <Link href="/" aria-label="CarKavach home" className="shrink-0 rounded-md"><Logo /></Link>
+        <form action="/search/" role="search" className="flex h-10 min-w-0 flex-1 overflow-hidden rounded-lg border border-input bg-white focus-within:border-foreground md:mx-auto md:h-12 md:max-w-xl md:rounded-full md:border-foreground/25">
           <label htmlFor="q" className="sr-only">Search by car</label>
+          {/* 16px text: iPhones zoom the page when a smaller field is tapped */}
           <input id="q" name="q" type="search" placeholder="Search your car" autoComplete="off"
-            className="min-w-0 flex-1 px-5 text-base font-medium outline-none placeholder:text-muted-foreground" />
-          <button className="grid w-14 place-items-center text-foreground" aria-label="Search"><SearchIcon className="size-5" /></button>
+            className="min-w-0 flex-1 pl-3 text-base outline-none placeholder:text-sm placeholder:text-muted-foreground md:px-5 md:font-medium md:placeholder:text-base" />
+          <button className="grid w-10 shrink-0 place-items-center text-foreground md:w-14" aria-label="Search"><SearchIcon className="size-4.5 md:size-5" /></button>
         </form>
-        <nav aria-label="Products" className="ml-auto flex gap-5 font-semibold md:ml-0 md:gap-7">
-          {kindSlugs.map((k) => (
-            <Link key={k} href={`/${k}/`} className="py-3 decoration-2 underline-offset-8 hover:underline">
-              <span className="sm:hidden">{k === "interior-ppf" ? "PPF" : "Guards"}</span>
-              <span className="hidden sm:inline">{KINDS[k].name}</span>
-            </Link>
-          ))}
+        <nav aria-label="Products" className="hidden gap-7 font-semibold md:flex">
+          {kindSlugs.map((k) => <Link key={k} href={`/${k}/`} className="py-3 decoration-2 underline-offset-8 hover:underline">{KINDS[k].name}</Link>)}
         </nav>
       </div>
     </header>
